@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-29 06:01",
+  "events": [
+    {
+      "title": "저녁",
+      "start": "2026-11-30T17:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1136,
+  "importantMails": [
+    {
+      "from": "Korean Air",
+      "subject": "[대한항공] 개인정보 이용·제공 내역 및 수집 출처 안내",
+      "summary": "대한항공의 개인정보 이용·제공 내역 및 수집 출처 안내"
+    },
+    {
+      "from": "Discord",
+      "subject": "Discord 정책 개정",
+      "summary": "Discord 서비스 정책이 개정되었습니다"
+    },
+    {
+      "from": "Google",
+      "subject": "Google 계정 데이터 일부를 Groq에 공유하셨습니다",
+      "summary": "Google 계정 데이터가 Groq에 공유되었음을 알림"
+    }
+  ]
+}
