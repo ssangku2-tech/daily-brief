@@ -1,0 +1,187 @@
+{
+  "sessionDate": "2026-11-27",
+  "sessionDateLabel": "2026년 11월 27일(금) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,297.49",
+      "changePct": "+1.60%",
+      "up": true
+    },
+    {
+      "name": "나스닥종합",
+      "price": "24,129.50",
+      "changePct": "+2.31%",
+      "up": true
+    },
+    {
+      "name": "다우존스",
+      "price": "50,774.94",
+      "changePct": "+1.18%",
+      "up": true
+    }
+  ],
+  "news": [
+    {
+      "title": "The Stock Market Is Doing Something for Only the 3rd Time in 156 Years, and History Makes It Clear What Comes Next for Stocks",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV3VLX0s4cXhXcDJiMHRrRml4V3pEQ21hTHI3eHM5T3Jfa09CaDhENGRIc3BFNl9wOFNzOTZlYlZOY0k4dk93aXVGRXpvU2Q5dkxsQUNFMEpsWkZ4ZGdNYmZNM1EzWlhGYW4wd2k4MlNHRU5XU2hoaGFvWFREdVVGYWFValFENUdqbWdSU0wzRFNYcjVVZHVDekpGVG5mUDA?oc=5",
+      "date": "2026-11-29",
+      "source": "Yahoo Finance",
+      "ko": "156년 중 3번째 현상 나타나, 역사적 데이터가 향후 주가 흐름 시사"
+    },
+    {
+      "title": "Wall Street ends higher as battered AI stocks gain in volatile week",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGx5dUNYcGtCM2ZGUXB0RDNfNzF5TkNJNEctdjFiak5JRHExWWZVODg2c3hDcDZCUjdpWGpVYUg2bFE4UE5NQVJZUk52UzZGS082TTJiRWN4MTVxQlNXSTlmWnkzXzlyUzJONjlGSkNzVFNFSUlvRTRXQWxpbC1mQ2llcXRWWEIwZlpnVjBDZy1LcXU0MGc?oc=5",
+      "date": "2026-11-27",
+      "source": "Reuters",
+      "ko": "약세 AI주들이 변동성 큰 한주를 마감하며 월가 상승 견인"
+    },
+    {
+      "title": "Stocks jump to close out an erratic week that was also Wall Street's best in more than a year",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNEZ4RjR1dUlEVXdSakp6NmxmMEZ2ZXVlck5WeTJDV0d0WTkzQ1Y2SS1mTTRSOGpwQlZ5RnVvOGpvaEtNelY1QV9kRE9LZy1BNG9Lck8zZGY4VFc3YWFmdTQwVWFpX2s1aUdMMXpRQWlhTmlXTTVDa0pTR2dVVDIwRmVDRDQxTVJ3eU8wYUNTV2hQSVBucmU2TTdleG0tVmdHendPNThTM09LMDYxbzA2SU50ZG1MdXZJLTl2QkxKYl9md21lcVZYXw?oc=5",
+      "date": "2026-11-28",
+      "source": "KSL",
+      "ko": "변동성 큰 한주를 마감했지만 1년 이상의 최고 주간 수익률 기록"
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$150.49",
+      "change": "+1.19",
+      "changePct": "+0.80%",
+      "up": true,
+      "news": [
+        {
+          "title": "Jensen Huang Is Back. Nvidia’s (NVDA) Bull Case Remains",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNlZGTzVZUW5pNEFCczVoQjZCY1YxNzJqMU5VZE1HT1R3TnZkY0ZpUnl6d1RZd0xUTWdJakpYMDBPZUx1eGNFN3RpakgwY2tiVDdoWS1Ud1pVVS1KY3NLZFRLV1ZoVTZmZV9UWG9YaHJBLW9MY09kMFp4Qk1LLWFGdERCMkp1cndRMGRPVWlBZzVMT2NFdUNxSVhn?oc=5",
+          "date": "2026-11-27",
+          "source": "Yahoo Finance",
+          "ko": "젠슨 황 복귀 후 엔비디아의 강세 사례 분석"
+        },
+        {
+          "title": "NVDA Stock Could Hit A Bottom Next Week As Jensen Huang Faces Congress, Says Analyst — 'I Would Buy It With Both Hands'",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOV1hGSGIydGJTVWhxcFMyb3hWODVCcEVLTlVnMzFTa2NCUVVsektXdzE0c1lGdndPeElRbmt3d3B5UTVPaEdiNXRucExTX29BQi1kUGRmdk43eWlGSkg5TFQ4a244NW5RRm9hUV9ySkNsZV95c3hmYVRvQjJTdGZ1ek9HenNWSk0wU2ROS0VBMExsM0J4U2hR?oc=5",
+          "date": "2026-11-28",
+          "source": "Yahoo Finance",
+          "ko": "분석가, 의회 증언 앞두고 주가 바닥 가능성 평가"
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$57.40",
+      "change": "+2.93",
+      "changePct": "+5.38%",
+      "up": true
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$353.34",
+      "change": "+11.00",
+      "changePct": "+3.21%",
+      "up": true,
+      "news": [
+        {
+          "title": "TSMC: Starting To Look Like A Buy Again (Rating Upgrade) (NYSE:TSM)",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQnd3NWV0Z0NKOFNuTXktdTI0S05UZDluc2V1UVJld3YtZU1oRXpSZFRNSWVZNnhFZlhkOGlUX05zcTY2VTVGcHhJbkVvM1JrYWEyRDVwaHFPWTZvVGpFbUd6NU11cVE4TFVJLVBWdGZvV1ZmSHJWelAwSU1UbjM3MF9KVWFUS0c4MVJRdzljeTg?oc=5",
+          "date": "2026-11-27",
+          "source": "Seeking Alpha",
+          "ko": "TSMC 밸류에이션 개선되며 매수 신호"
+        },
+        {
+          "title": "Trump Is Heading to Arizona to Break Ground on TSMC’s Newest Chip Plant",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbXBCM01wNWZqejdvRVNVNWZwQW1fNWVTb2J2dGo5aFpJZ2lVWmtrNUVvNnZaRThlX3NlYkstSjF3T2JBSy1KRDFILWt2TFJ2cW1mMEpaV3hXVzNieURJODcwNHdtTV8weTlKZWp1c3VIalRIOVZfbHdqOEtNVW04Tl9vR3RFVWJKNEhHUXNwaUdZYXhjNUtQVjZ3WnZkdEFzSnpXQVlNc2RNNk9SRl9WVC1SN0Q?oc=5",
+          "date": "2026-11-27",
+          "source": "24/7 Wall St.",
+          "ko": "트럼프, 애리조나 TSMC 신규 칩 공장 기공식 참석"
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$646.95",
+      "change": "+45.70",
+      "changePct": "+7.60%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$119.50",
+      "change": "+8.36",
+      "changePct": "+7.52%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$129.89",
+      "change": "+8.15",
+      "changePct": "+6.69%",
+      "up": true,
+      "news": [
+        {
+          "title": "Tower Semiconductor Ltd. $TSEM Shares Purchased by Goldman Sachs Group Inc.",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeERFTHZ1cGdGNUducVh0WXJsOEVEejF5V3Fnci04V1hndFRoaHdPQTdTdVlJZ3RuT1hqZ1h2a3FSNE9SckVQMkc0SWE3UlhELWw2dmJYMG5wWTBqM3NydzRVSklNOVVmR3pjRmVhczM0Q3V6UGtHZFFOYlYtZDNtNkxrRFBKSnctd25mSFNqNDVOVUxWTEYzTHhMdllCTXlsYUNlNjVma3l2S3BWei1mVmtnSi1VRW9rY2wySEhGNXVaaTVSY2tVRVpxaXpUZw?oc=5",
+          "date": "2026-11-29",
+          "source": "MarketBeat",
+          "ko": "골드만삭스, 타워세미 주식 매수"
+        }
+      ]
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$172.17",
+      "change": "+8.58",
+      "changePct": "+5.24%",
+      "up": true
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$91.88",
+      "change": "+9.09",
+      "changePct": "+10.98%",
+      "up": true,
+      "news": [
+        {
+          "title": "Anthropic shares extend gains, recovering from post-IPO slump (ANT:NASDAQ)",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUHF4bVZRdnZNQ2dtdkpxam1QUTFuRHM3SWh0a0JrU1RRUnpnbG4wSmVaR0YwQWxISHdDQmloNHJOTVRlVk53c0phZ042WnVRTXdyOFJFR1lObUVRaDEyanpZVXYtLW05WUF4UldldjZsLVdEWVVMYVpiNXFESkxWWE5VSTFUd2htcUxsaHN4Y1Vfb1N2?oc=5",
+          "date": "2026-11-27",
+          "source": "Seeking Alpha",
+          "ko": "앤트로픽 IPO 후 약세에서 회복 중"
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$163.02",
+      "change": "+10.13",
+      "changePct": "+6.63%",
+      "up": true,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5",
+      "date": "2026-11-29",
+      "source": "Wccftech",
+      "ko": "클로드 코드, 모델 학습용 코드에서 더 많은 단계 소비 연구 결과"
+    }
+  ],
+  "summary": "AI 반도체주 급등에 힘입어 나스닥이 2%대 상승. 젠슨 황 복귀와 의회 증언이 시장 관심",
+  "generatedAt": "2026-11-30 06:30",
+  "date": "2026-11-30"
+}
