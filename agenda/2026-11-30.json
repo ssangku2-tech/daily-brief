@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-30 06:01",
+  "events": [
+    {
+      "title": "미용실 09:30",
+      "start": "2026-11-30T09:30:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "저녁",
+      "start": "2026-11-30T17:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "수영",
+      "start": "2026-12-01T11:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "메시징사업팀",
+      "start": "2026-12-01T18:30:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1141,
+  "importantMails": [
+    {
+      "from": "Google Cloud <googlecloud@google.com>",
+      "subject": "Welcome to your Google Cloud Free Trial",
+      "summary": "Google Cloud 무료 평가판 가입 완료 안내"
+    },
+    {
+      "from": "Korean Air <koreanair@email.koreanair.com>",
+      "subject": "[대한항공] 개인정보 이용·제공 내역 및 수집 출처 안내",
+      "summary": "대한항공 개인정보 처리 현황 안내"
+    }
+  ]
+}
