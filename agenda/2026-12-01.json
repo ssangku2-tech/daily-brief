@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-01",
+  "generatedAt": "2026-12-01 06:01",
+  "events": [
+    {
+      "title": "수영",
+      "start": "2026-12-01T11:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "메시징사업팀",
+      "start": "2026-12-01T18:30:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "저녁",
+      "start": "2026-12-02T17:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1152,
+  "importantMails": [
+    {
+      "from": "Google Cloud",
+      "subject": "[가격 변경사항] 2027년 2월부터 Google Workspace API 사용량 한도 변경 및 새로운 AI 정책 적용",
+      "summary": "Google Workspace API 가격 및 한도 변경 안내"
+    },
+    {
+      "from": "Zoom",
+      "subject": "월간 AI 사용 한도가 재설정되었습니다",
+      "summary": "Zoom 월간 AI 사용 한도 초기화 알림"
+    },
+    {
+      "from": "Cloudflare",
+      "subject": "Your password has been changed",
+      "summary": "Cloudflare 계정 비밀번호 변경 확인"
+    },
+    {
+      "from": "서울시청",
+      "subject": "중장년·예비부부까지! 장기안심주택 7,000호 모집",
+      "summary": "장기안심주택 신청 모집 공지"
+    }
+  ]
+}
