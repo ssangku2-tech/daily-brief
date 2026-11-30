@@ -1,0 +1,173 @@
+{
+  "sessionDate": "2026-11-30",
+  "sessionDateLabel": "2026년 11월 30일(월) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,344.73",
+      "changePct": "+0.65%",
+      "up": true
+    },
+    {
+      "name": "나스닥종합",
+      "price": "24,479.21",
+      "changePct": "+1.45%",
+      "up": true
+    },
+    {
+      "name": "다우존스",
+      "price": "50,823.73",
+      "changePct": "+0.10%",
+      "up": true
+    }
+  ],
+  "news": [
+    {
+      "title": "Nasdaq, S&P jumps amid rejuvenated AI trade sentiment",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRHlsX0Z6S3o2dHIwaUtfS0hVWGJMMGhrbFAteUN2OUYxaW1LckpZODZ5Tl9rUHRiMkdYNS1TaW1yTGV5bU5fQ1VHdnpGazRPYTNOOVNrWmltaG9CaHpZZFZ2SU5ma0NOWGJ4aXR4TDgxVDhOVFZYc0N3b3ozODRQS0ZDV3RvTmVDYWdYd1piTjBBT25yX1hSb3IzOEI1a3BZOTdyLTR6TVVud2diT3dxWTc5SGdTVzdicDZWLVVTQ3JXSWNB?oc=5",
+      "date": "2026-11-30",
+      "source": "Investing.com",
+      "ko": "AI 심리 개선으로 나스닥과 S&P 500이 상승. 시장 심리 회복."
+    },
+    {
+      "title": "Wall Street rises as AI rebound continues, though November losses loom",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOXgzR1B3dGpnY09VaFpvYklkVjczZ2l3SUwtSEtHeWdFNkhHdkhkWlJMaWFUSGhIRXZzWU5fUVJldXFTeXJ6Wnl5QjhLOHZob21qOEJCMVZsSEttdnN1eUJyMFZlbFNaNVBwUEtQaFJwOE1JamR0MG42T2o1MzRocVZnRWpLdEliZXptdGU4MjQtdFhTTkdzMjlmd3lOelNSNHhVM2R5c3RONnZLUmgybkdhbTQ5VW9tem82UVViMnRpNGhT?oc=5",
+      "date": "2026-11-30",
+      "source": "The Detroit News",
+      "ko": "AI 반등 이어지는 가운데 11월 누적 손실 여전. 월말 회복장."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$152.55",
+      "change": "+2.06",
+      "changePct": "+1.37%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$59.20",
+      "change": "+1.80",
+      "changePct": "+3.14%",
+      "up": true,
+      "news": [
+        {
+          "title": "Google Reportedly Picks Intel’s EMIB-T Packaging for Its 9th-Gen TPU. Good News for Intel’s Foundry",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTFF3bURQTWtVMkYzTmhKMk9RR0VIQ29MeDNrdTJPdGNPMkEzYjU0a3Mwb3F3c3NZVHc2eUtHOHNYRktmME90aTFrdDVManBFNXR5X3hRTVdDZTVYLWVSMHRSdW8zckhvQXRlNTB6UTNQZ05LNlRBaDZNN0RmYS04M1JmMGlnUjVMMk5xU2ZuYmRfal9RVXJfWEZKTQ?oc=5",
+          "date": "2026-11-30",
+          "source": "Yahoo Finance",
+          "ko": "구글이 인텔의 EMIB-T 패키징을 9세대 TPU에 선택. 파운드리 사업 탄력."
+        }
+      ]
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$365.37",
+      "change": "+12.03",
+      "changePct": "+3.40%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$690.46",
+      "change": "+43.51",
+      "changePct": "+6.73%",
+      "up": true,
+      "news": [
+        {
+          "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5",
+          "date": "2026-11-30",
+          "source": "Yahoo Finance",
+          "ko": "메모리칩 종목들이 황젠선 청문회 앞두고 연일 상승. 업계 관심 집중."
+        }
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$127.46",
+      "change": "+7.96",
+      "changePct": "+6.66%",
+      "up": true,
+      "news": [
+        {
+          "title": "Samsung, SK hynix bet on long-term contracts to weather expected chip demand slowdown",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYml0T1FxeEJZcnN5a2RuWmNZWmpxWGpMS2Zack42dG9BU3ZnMWhCVHNkVnlIRklUREkxeTkwRFg5OG9uWWRCLVJ3WEtmbTlnckFNRE1OREhrOUtBVi1FUzZ5NkJiQnh6Rm1wMV9lSnZHWGs1aDZqdnRyRFJ4MTZ6aG55c1NlOXZ4UWFmaG1yT0toeDRwVVk5LXprY18ybG1IVzJZMi02eTRNaGVLdW1rRHNmdEp6eEJTNnlzWkw0YTJJbFJEZjVpNzZieGpoT1YxaXc?oc=5",
+          "date": "2026-11-30",
+          "source": "Korea JoongAng Daily",
+          "ko": "삼성·SK하이닉스, 칩 수요 둔화에 대비해 장기계약 추진 중."
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$133.69",
+      "change": "+3.80",
+      "changePct": "+2.93%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$168.39",
+      "change": "-3.78",
+      "changePct": "-2.20%",
+      "up": false
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$106.45",
+      "change": "+14.57",
+      "changePct": "+15.86%",
+      "up": true,
+      "news": [
+        {
+          "title": "Anthropic’s CEO Just Warned AI Is Moving Too Fast Again. Should You Buy ANT Stock?",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeUktdVlVNHRDbnZsSjdwTXduYUpHRXhnLVY1dEpQSl90UEZabmNENEhHWDJHTmlHRkNUenE5VFdUZG5Mc21KbFkxSXJvT09DSkVlS0k0b3dYRHhVY0p3SExsU082ekxCclVEMG5ZX0xOQ1M4V2phTEVHMjdyU3M5bHZfSHhBVm1CWF9jNzliQzRVeWlrQkVCY0FucFdxRnI0S3BCU3I5Ym1RWnlHcDJuR0stWXExTmswd3QwM2dJWHA?oc=5",
+          "date": "2026-11-30",
+          "source": "The Motley Fool",
+          "ko": "앤트로픽 CEO, AI 발전 속도가 빨라지고 있다고 경고. 기술 진화 가속화."
+        },
+        {
+          "title": "Anthropic shares skyrocket, what you need to know",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSzJzNXY4VzZEUjg0LXlrSFA5NWZEVWVtZVdNNVpGamx5QXNhaUZYN1dkakJyaTdWcU5CUkVnbTk0TEoySTVHejdTQ0tpbTgwYVM5TjhJcndtS0puREoyTVZkcUczS2VKaDJNZWF1LThnekFPU3E1ZmVxelVTcy0xZWR3MmwzaGNoZ1NVQWotcW9IS2M2dEIxM2IxVjRqeFEycHlTUnVCdGRFSkdyM2c?oc=5",
+          "date": "2026-11-30",
+          "source": "TradingView",
+          "ko": "앤트로픽 주가 급등세 계속. AI 투자 심리 반영."
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$192.42",
+      "change": "+29.40",
+      "changePct": "+18.03%",
+      "up": true,
+      "news": [
+        {
+          "title": "Bloom Energy’s stock could more than double from here, this analyst says",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTTJEcW9VVTdMOEtrNDN5YmhZRENEdUVlVHZGR2tEb2lnWUs2RHBTR3dBaUJ2MlN6S3R3N3FvUHBzVUVjZU5CLTRpNm5lbjJzLVROazhBemh6c2ZMempLOUlhVkQ5TjQ4bl9ya29QVC1LYUJ3UEVQcVdLWkM4ZzNWTDB0NkVTaTFYLVptRTZZTlc3Q1VNWndKMTBQU0FWVW1kN2pUOTl3VVlQTFNUR1NGbF9ZVQ?oc=5",
+          "date": "2026-11-30",
+          "source": "MarketWatch",
+          "ko": "월가 분석가, 블룸에너지 주가가 현 수준에서 2배 이상 오를 수 있다고 평가."
+        }
+      ]
+    }
+  ],
+  "aiNews": [],
+  "summary": "AI 거래 심리 개선으로 나스닥이 주도. 메모리칩과 반도체 강세.",
+  "generatedAt": "2026-12-01 06:30",
+  "date": "2026-12-01"
+}
