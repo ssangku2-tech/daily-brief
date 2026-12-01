@@ -416,7 +416,9 @@ async function main() {
   // 나간다 — WATCH에 이미 들어있으므로 아래 종목별 RSS가 그 몫을 대신한다. aiNews는 앤트로픽 전용.
   const [liveQuotes, marketNewsRaw, anthropicNewsRaw, stockNewsRaw] = await Promise.all([
     fetchLiveIndicesAndStocks(),
-    fetchGoogleNewsRSS('S&P 500 OR Nasdaq OR Dow Jones stock market', 12),
+    // 2026-12-01: 주요 뉴스를 주식·AI·반도체·IT 중심으로 (앱의 실시간 주요 뉴스와 같은 방향).
+    // 앱에서는 앤트로픽 블록이 없어지고 aiNews 는 주요 뉴스에 최대 2건 섞여 나간다(index.html fileNews).
+    fetchGoogleNewsRSS('stock market OR Nasdaq OR semiconductor OR "AI stocks" OR Nvidia OR "tech stocks"', 12),
     fetchGoogleNewsRSS('Anthropic AI', 8),
     Promise.all(WATCH.map(s => fetchGoogleNewsRSS(s.query, 10))),
   ]);

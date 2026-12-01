@@ -494,7 +494,7 @@ let state = {
   agendaDate: null, // 실제로 띄운 일정·메일의 날짜 (오늘 것이 없으면 과거 날짜가 들어온다)
   live: null,       // 접속 시점에 Worker에서 직접 받아온 시세 {indices, stocks, at}
   quoteStatus: 'idle', // 'idle' | 'loading' | 'ok' | 'fail' — 시세만의 상태 (뉴스와 별개)
-  liveNews: null,   // 접속 시점에 Worker 프록시로 받아온 뉴스 {news, aiNews, byTicker, at}
+  liveNews: null,   // 접속 시점에 Worker 프록시로 받아온 뉴스 {news, byTicker, at} — 앤트로픽은 news 에 섞여 있다(2026-12-01)
   newsStatus: 'idle',  // 'idle' | 'loading' | 'ok' | 'fail'
   liveMail: null,   // 접속 시점에 Gmail API 에서 직접 받아온 메일 {unread, mails, at}
   liveEvents: null, // 접속 시점에 Calendar API 에서 직접 받아온 일정 {events, at}
@@ -708,13 +708,32 @@ function quoteFor(list, keyName, keyValue, fallback){
 // RSS 를 끊고 HTML 을 준다).
 // 마켓 피드 하나만 쓰면 하루에 몇 건 안 올라와 5건을 채우려다 일주일 전 기사까지 끌려온다.
 // 그래서 갱신이 잦은 CNBC 대문 피드를 같이 받아 최신순으로 섞는다.
+//
+// 2026-12-01: 주요 뉴스를 "주식·AI·반도체·IT" 중심으로 바꾸고 앤트로픽 블록을 없앴다.
+// 앤트로픽 기사는 따로 보여주지 않고, 최근 것이 있으면 주요 뉴스에 섞어 넣는다.
+//  - focus: false 인 피드(TechCrunch AI)는 주제 자체가 맞으므로 그대로 받고,
+//    focus: true 인 피드(CNBC 기술·대문·마켓)는 정치·사회 기사가 섞이므로 NEWS_FOCUS_RE 에
+//    걸리는 제목만 받는다.
+//  - 앤트로픽 태그 피드는 NEWS_AI_HOURS 안의 기사만, 최대 NEWS_AI_MAX 건까지 섞는다.
+// 2026-12-01 에 네 피드 모두 Worker `?url=` 로 실제 XML 이 오는 것을 확인했다.
 const NEWS_FEEDS = [
-  'https://www.cnbc.com/id/20910258/device/rss/rss.html',    // CNBC 마켓
-  'https://www.cnbc.com/id/100003114/device/rss/rss.html',   // CNBC 주요 뉴스
+  {url:'https://www.cnbc.com/id/19854910/device/rss/rss.html',  source:'CNBC',       focus:true},  // CNBC 기술 (정치 기사가 섞여 온다)
+  {url:'https://techcrunch.com/category/artificial-intelligence/feed/', source:'TechCrunch', focus:false}, // TechCrunch AI
+  {url:'https://www.cnbc.com/id/100003114/device/rss/rss.html', source:'CNBC',       focus:true},  // CNBC 주요 뉴스
+  {url:'https://www.cnbc.com/id/20910258/device/rss/rss.html',  source:'CNBC',       focus:true},  // CNBC 마켓
 ];
 const AI_NEWS_FEED = 'https://techcrunch.com/tag/anthropic/feed/';              // TechCrunch 앤트로픽 태그
 const AI_NEWS_RE = /anthropic|claude/i;   // 태그 피드에도 곁가지 기사가 섞여 들어온다
-const NEWS_MAX = 5, AI_NEWS_MAX = 3, STOCK_NEWS_MAX = 2;
+// 주식·AI·반도체·IT 에 해당하는 제목인지. 일반 피드(정치·사회가 섞인 것)를 거를 때만 쓴다.
+const NEWS_FOCUS_RE = new RegExp([
+  'stock','shares?','market','nasdaq','s&p','\\bdow\\b','wall st','earnings','\\bipo\\b','investor','rally','\\bbull\\b','\\bbear\\b','sell-?off',
+  '\\bfed\\b','rate (?:cut|hike)','inflation','bond yield','treasury',
+  '\\bai\\b','artificial intelligence','openai','anthropic','claude','chatgpt','gemini','llm',
+  'chip','semiconductor','nvidia','tsmc','\\bintel\\b','amd','micron','hynix','samsung','broadcom','qualcomm','asml',
+  'tech','software','cloud','data cent','apple','microsoft','google','alphabet','amazon','\\bmeta\\b','tesla','palantir',
+].join('|'), 'i');
+const NEWS_MAX = 7, STOCK_NEWS_MAX = 2;
+const NEWS_AI_MAX = 2, NEWS_AI_HOURS = 48;
 
 // RSS/Atom 을 받아 {title, link, date, source} 배열로. 파싱은 브라우저 내장 DOMParser 로
 // 한다 — generate.js 는 Node 라 정규식 파서를 직접 짰지만, 여기서는 그럴 이유가 없다.
@@ -782,31 +801,48 @@ async function fetchStockNews(ticker, re){
 async function loadNews(){
   state.newsStatus = 'loading';
   const results = await Promise.all([
-    ...NEWS_FEEDS.map(u => fetchFeed(u, 'CNBC')),
+    ...NEWS_FEEDS.map(f => fetchFeed(f.url, f.source)),
     fetchFeed(AI_NEWS_FEED, 'TechCrunch'),
     ...WATCH.map(s => fetchStockNews(s.ticker, s.re)),
   ]);
-  const general = results.slice(0, NEWS_FEEDS.length).flat();
+  const general = NEWS_FEEDS.flatMap((f, n) =>
+    f.focus ? results[n].filter(it => NEWS_FOCUS_RE.test(it.title)) : results[n]);
   const ai = results[NEWS_FEEDS.length];
   const perStock = results.slice(NEWS_FEEDS.length + 1);
   const byTicker = {};
   WATCH.forEach((s, n) => { if(perStock[n].length) byTicker[s.ticker] = perStock[n]; });
 
+  // 앤트로픽은 최근 기사만 최대 2건 — 주요 뉴스를 앤트로픽이 다 차지하지 않게 한다.
+  const aiCut = Date.now() - NEWS_AI_HOURS * 3600 * 1000;
+  const aiPick = ai.filter(n => AI_NEWS_RE.test(n.title) && n.ts >= aiCut).slice(0, NEWS_AI_MAX);
+
   // 피드는 발행순이 아니라 편집 순서로 온다 — 접속 시점에 받는 값인 만큼 최신순으로
-  // 세워야 "지금 뉴스"라는 표시와 맞는다. 두 피드에 같은 기사가 겹치므로 링크로 중복 제거.
-  const seen = new Set();
-  const news = general
+  // 세워야 "지금 뉴스"라는 표시와 맞는다. 같은 기사가 여러 피드에 겹치므로 링크로,
+  // 같은 사건을 두 매체가 쓴 것은 제목 낱말이 많이 겹치는지로 한 번 더 거른다.
+  const seen = new Set(), kept = [];
+  const news = [...aiPick, ...general]
     .filter(n => !seen.has(n.link) && seen.add(n.link))
     .sort((a, b) => b.ts - a.ts)
+    .filter(n => !kept.some(k => sameStory(k.title, n.title)) && kept.push(n))
     .slice(0, NEWS_MAX);
-  const aiNews = ai.filter(n => AI_NEWS_RE.test(n.title)).slice(0, AI_NEWS_MAX);
 
-  if(news.length || aiNews.length || Object.keys(byTicker).length){
-    state.liveNews = {news, aiNews, byTicker, at: Date.now()};
+  if(news.length || Object.keys(byTicker).length){
+    state.liveNews = {news, byTicker, at: Date.now()};
     state.newsStatus = 'ok';
   } else {
     state.newsStatus = 'fail'; // 직전에 받아둔 state.liveNews 는 지우지 않는다
   }
+}
+
+// 두 제목이 같은 사건인지 — 4글자 이상 낱말의 겹침 비율로 본다. CNBC 와 TechCrunch 가
+// 같은 발표를 각자 쓰는 일이 잦다("Amazon unveils AI-powered word processor…" /
+// "Amazon launches AI-native Docs, Sheets…"). 너무 느슨하면 다른 기사를 지우므로 기준은 0.5.
+function sameStory(a, b){
+  const words = t => new Set(t.toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length >= 4));
+  const A = words(a), B = words(b);
+  if(!A.size || !B.size) return false;
+  let hit = 0; A.forEach(w => { if(B.has(w)) hit++; });
+  return hit / Math.min(A.size, B.size) >= 0.5;
 }
 
 // 아침 브리핑에는 haiku 가 붙여둔 한국어 한 줄(ko)이 있다. 실시간으로 받은 항목 중
@@ -885,7 +921,7 @@ async function translateNews(){
   const items = [];
   const push = list => (list || []).forEach(n => { if(n && !n.koT && needsKo(n.title)) items.push(n); });
   const ln = state.liveNews;
-  if(ln){ push(ln.news); push(ln.aiNews); Object.values(ln.byTicker).forEach(push); }
+  if(ln){ push(ln.news); Object.values(ln.byTicker).forEach(push); }
   const b = state.briefing;
   if(b){ push(b.news); push(b.aiNews); (b.stocks || []).forEach(s => push(s.news)); }
   if(!items.length) return;
@@ -1121,6 +1157,17 @@ function renderIndexStrip(){
   }).join('');
 }
 
+// 실시간 뉴스를 못 받았을 때 아침 파일에서 주요 뉴스를 만든다. 파일은 아직 news/aiNews 를
+// 나눠 담고 있으므로 여기서 합친다(2026-12-01 이전 화면의 앤트로픽 블록 몫). 팔란티어는
+// 2026-08-05 이전 파일의 aiNews 에 섞여 있어 company 로 걸러낸다.
+function fileNews(b){
+  if(!b) return [];
+  const ai = (b.aiNews || []).filter(n => !n.company || n.company === 'Anthropic').slice(0, NEWS_AI_MAX);
+  return [...(b.news || []), ...ai]
+    .sort((x, y) => (y.date || '').localeCompare(x.date || ''))
+    .slice(0, NEWS_MAX);
+}
+
 function renderUSBriefing(b){
   // b: 브리핑 데이터 (없으면 null)
   // 뉴스는 접속 시점 값(state.liveNews)이 우선, 못 받았으면 브리핑 JSON 으로 폴백한다.
@@ -1128,12 +1175,11 @@ function renderUSBriefing(b){
   const ln = state.liveNews;
   const ko = koMapOf(b);
   const withKo = list => (list || []).map(n => (n.ko || !ko.has(n.title)) ? n : {...n, ko: ko.get(n.title)});
-  const newsList  = (ln && ln.news.length)   ? withKo(ln.news)   : ((b && b.news) || []);
-  const aiList    = (ln && ln.aiNews.length) ? withKo(ln.aiNews) : ((b && b.aiNews) || []);
+  const newsList  = (ln && ln.news.length) ? withKo(ln.news) : fileNews(b);
   const stockNews = t => (ln && ln.byTicker[t]) ? withKo(ln.byTicker[t]) : null;
   // 브리핑 파일 자체가 없어도 실시간 뉴스만으로 카드를 채울 수 있어야 한다 —
   // 새벽에 크론이 밀렸을 때 "아무것도 없는 화면" 대신 지금 뉴스라도 보이게.
-  if(!b && ln && (newsList.length || aiList.length)) b = {};
+  if(!b && ln && newsList.length) b = {};
 
   let inner;
   if(!b){
@@ -1217,21 +1263,8 @@ function renderUSBriefing(b){
     const news = newsItems
       ? `<div class="block"><div class="block-label">주요 뉴스</div>${newsItems}</div>` : '';
 
-    // 3) 앤트로픽 뉴스 — 별도 카드 대신 이 카드의 마지막 블록. 팔란티어는 위 관심 종목의
-    // 종목별 뉴스로 옮겼으므로 여기서는 뺀다(2026-08-05 이전 파일에는 aiNews 안에 Palantir
-    // 항목이 섞여 있어 company 로 걸러낸다). 2)와 동일하게 link 유무로 신·구 스키마를 분기.
-    const aiNewsItems = aiList
-      .filter(n => !n.company || n.company === 'Anthropic')
-      .map(n => `
-      <div class="news-item">
-        <div class="news-title">${n.link ? `<a href="${esc(n.link)}" target="_blank" rel="noopener" title="${esc(n.title)}">${esc(n.koT || n.title)}</a>` : esc(n.koT || n.title)}</div>
-        ${(n.ko || n.body) ? `<div class="news-body">${esc(n.ko || n.body)}</div>` : ''}
-        ${(n.source || n.date) ? `<div class="news-date">${esc([n.source, n.date].filter(Boolean).join(' · '))}</div>` : ''}
-      </div>`).join('');
-    const aiNews = aiNewsItems
-      ? `<div class="block"><div class="block-label">앤트로픽</div>${aiNewsItems}</div>` : '';
-
-    inner = stale + summary + stocks + news + aiNews;
+    // (2026-12-01) 앤트로픽 블록은 없앴다 — 앤트로픽 기사는 위 주요 뉴스에 섞여 들어간다.
+    inner = stale + summary + stocks + news;
   }
 
   // 카드 헤더 서브텍스트. 뉴스를 실시간으로 받았다면 그 기준 시각이 사실에 맞는 표기다
