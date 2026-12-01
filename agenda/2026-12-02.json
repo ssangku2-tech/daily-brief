@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-02",
+  "generatedAt": "2026-12-02 06:01",
+  "events": [
+    {
+      "title": "수영",
+      "start": "2026-12-03T11:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1158,
+  "importantMails": [
+    {
+      "from": "Spotify <no-reply@legal.spotify.com>",
+      "subject": "Spotify Premium에 오신 것을 환영합니다.",
+      "summary": "Spotify Premium 가입 완료 알림"
+    },
+    {
+      "from": "Cloudflare <noreply@notify.cloudflare.com>",
+      "subject": "[Notice] Cloudflare Observability pricing changes starting December 1, 2026",
+      "summary": "클라우드플레어 옵저버빌리티 요금제 변경 안내"
+    },
+    {
+      "from": "Google Cloud <CloudPlatform-noreply@google.com>",
+      "subject": "[가격 변경사항] 2027년 2월부터 Google Workspace API 사용량 한도 변경 및 새로운 AI 정책 적용",
+      "summary": "구글 워크스페이스 API 정책 및 요금 변경 안내"
+    },
+    {
+      "from": "Zoom <billing@zoom.us>",
+      "subject": "월간 AI 사용 한도가 재설정되었습니다",
+      "summary": "Zoom AI 월간 사용 한도 초기화 알림"
+    }
+  ]
+}
