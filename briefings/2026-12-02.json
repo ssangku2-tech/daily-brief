@@ -1,0 +1,199 @@
+{
+  "sessionDate": "2026-12-01",
+  "sessionDateLabel": "2026년 12월 1일(화) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,404.20",
+      "changePct": "+0.81%",
+      "up": true
+    },
+    {
+      "name": "나스닥종합",
+      "price": "24,800.05",
+      "changePct": "+1.31%",
+      "up": true
+    },
+    {
+      "name": "다우존스",
+      "price": "50,935.33",
+      "changePct": "+0.22%",
+      "up": true
+    }
+  ],
+  "news": [
+    {
+      "title": "Americans Are More Exposed to the Stock Market Than Ever Before",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAwajBpX0pHSkQ3RFZLUTFTZlN4Um0xdWFJOEhJd0ZaT2VYQmVpeEEtWVBqdVZ2YnVyNkUzTC1pMm9mSGd2ZGFwQkZWd25iSHZRV1lYZUpFM2tnVTU3VjNsSXctWTRMM2tuT1BIMk1IX1ZHN2tt?oc=5",
+      "date": "2026-12-01",
+      "source": "WSJ",
+      "ko": "미국인의 주식 보유 수준이 역사상 최고조에 도달했다."
+    },
+    {
+      "title": "China’s communists have too much faith in the stock market",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXcwQTZONGlCYlpoT1JxYU5aZThMb3lXSzhPQ1c0d21jUE0yUkhvbThuVW11WC1Tei02alRYa2lHRk1fSVQxNXpjblc1QTRjekxjbXE1ekdvQ0VzZm56VlRKWXAyWUNqVTdHeEhhNDQxU0kwbC1hRHNzZlRNVVc5dW05QW9XeTVGUWVBVGliTjJmMjRyZzJpYzZrcW9KWlZRMF9QMnpJa1VFMThSTWJzM05nTHp0ZjA?oc=5",
+      "date": "2026-12-01",
+      "source": "The Economist",
+      "ko": "중국 정부가 주식시장에 과도한 신뢰를 갖고 있다는 우려가 제기된다."
+    },
+    {
+      "title": "Nvidia Gains on Trump’s Government Stake Plan as Huang Heads to Washington",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8yblplQUFzOFZfc3RlSnNVTnlDWU4xcnd5S2drd2FzQThWTGRwOThWWDI4TFBaSUNUUlRhWUQ1YmVUcTB5QWF4Zkc1U2RVNFdPdEFPaV96QlRTQ08tZEJCRllfZ3kyVDBicTRJaXhWcktjbmk4OVVpaUtnRC0?oc=5",
+      "date": "2026-12-01",
+      "source": "Barron's",
+      "ko": "트럼프 정부의 정부지분 계획이 나오면서 황젠순 CEO의 워싱턴 방문과 맞물려 엔비디아 상승을 견인했다."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$156.67",
+      "change": "+4.12",
+      "changePct": "+2.70%",
+      "up": true,
+      "news": [
+        {
+          "title": "NVDA Stock Surges 3% as Nvidia Teams Up With SpaceX to Bring AI Supercomputers to Space",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM1BEM25aRWJRYkFwMmlfb1dPNGVMMGl1NmdIMk03SklpUlRHdFgxZ2Etdy1hVnpncTJ4dkRMMFA5Yndvd2FybW5WajJRZDBld3lzUE5KQ1JiNzNSOXVfcXBrSFFVVEhnZF9nZlZaTTJnT2tHUjBjTGJqbWhXYVBRVnowanpCRDJXc0FiMFU3eVlONzNUWkVROGRUcFdrcHhva1dvVjJfV284eU52MTJ3THJlSnVlNHV6OFR3a011UnYxa2Y0czE0VUsyVmQyXzQ3X3RiUFJn?oc=5",
+          "date": "2026-12-01",
+          "source": "Benzinga",
+          "ko": "엔비디아가 SpaceX와 협력해 우주 AI 슈퍼컴퓨터 프로젝트를 추진한다."
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$62.54",
+      "change": "+3.34",
+      "changePct": "+5.64%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$378.32",
+      "change": "+12.95",
+      "changePct": "+3.54%",
+      "up": true,
+      "news": [
+        {
+          "title": "The New Tariffs Spare Taiwan's Chips. What It Means for Taiwan Semiconductor and Apple Stock",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRVNlNTlfUXdPMloxRVBId2RGMHVmREdyNFpSc2JVVXRzbGFVSzdIWkVmRXBhNlREbTJhdXdiSThCQTRGd0ZhVjE2QlBRbTFNVnhnYTMwM25ZbV9xVHQ2VURjcEtpbE51aWFpZS16WjRGNEg4aDdONURvR21JUmRIVU9IcWpBeFNpdFhYOWJybHRIUmFLSmNvSGRidFE4eGtYOXQ5QzJRY29BdmFxMkVNMWdfMm5HdzZhTE5nYWplUlVOZm9zdWpxVlUtN3ZwNlU?oc=5",
+          "date": "2026-12-01",
+          "source": "24/7 Wall St.",
+          "ko": "신규 관세 정책이 대만 반도체를 직접적으로 영향을 주지 않을 것으로 예상된다."
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$731.58",
+      "change": "+41.12",
+      "changePct": "+5.96%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$133.98",
+      "change": "+6.52",
+      "changePct": "+5.12%",
+      "up": true,
+      "news": [
+        {
+          "title": "SK Hynix’s DRAM Revenue Is Growing Four Times Faster Than Micron’s Amid AI Boom",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbWpvVFd5M09ZbE9LMVFpcDY0bXB4ZU9oaWxEd0YtV0dQT1NOb2NVNThVS1FXSmpYLW1EVGhMQ1cxMXZHbHFXYThxbEVmUWpnT0lSd0NPUWJ0SmhLZkxJMExzVEt3QVJ0UGt0YTFDYVl2NldmNWs5NzVzbUxrcWdZMkhaSnRNd2hMXzhCcmJpUDNkYXJtekJNcGNQaw?oc=5",
+          "date": "2026-12-01",
+          "source": "Benzinga",
+          "ko": "SK하이닉스의 DRAM 수익이 AI 붐 속에 마이크론보다 4배 빠르게 성장 중이다."
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$148.43",
+      "change": "+14.74",
+      "changePct": "+11.03%",
+      "up": true,
+      "news": [
+        {
+          "title": "Tower Semiconductor (NASDAQ:TSEM) Gains 4% Pre-Market on a USD 3 Billion Japan Build-Out and Raised 2028 Targets",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQdjBnQUFTRFNkaThsMlRwTk1XdTNYbFVyeXJPQVl6ZW85QmhsTHd5eFRNZFlDaHJFVml0eHpMWjRIUkZFYkc5RWx6R2lkUXRhdWtGaEpDdWFOWm9oRkpmMVJqbVMzMjFQaFJYTXIwYW1UQjBfbXJGazVibWlzcU5PQzBhMTNMOURRQXR0UlNjZGhfa3JtZFBEZVFaVmdZdHcwYjJoU2Fac19qZzlNeXBNN3RvMUdOVGNveVBkU0Voa1Uzc0MyVEJncHZJZ2J6YzdReGhza25iWkpTQVFMZXZDMg?oc=5",
+          "date": "2026-12-01",
+          "source": "Kalkine",
+          "ko": "타워세미가 일본에 30억 달러 규모 공장 건설을 발표하고 2028년 목표를 상향했다."
+        }
+      ]
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$180.55",
+      "change": "+12.16",
+      "changePct": "+7.22%",
+      "up": true,
+      "news": [
+        {
+          "title": "Palantir Stock Jumps After Landing Five-Year AI Deal with Italian Drug Manufacturer",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRDJsWl9xQUljM2FNWlpaRGtPbWZvQ1lXbE96ZHAtbm9PZk5LQkJtLWNXbVFvN2ZZOHIzbWYwbG1sSGNNUnBvcTM3anRuSmlWaEVIRVVZMm80VHd0UHNLYXBLMUN6TUs2S0h6d0ZUODZzeWxZbFZobmNadVE2TWtzVms5b2R4eC1iWWpUUE1feDJSaDdGckg2TENMOWNoS0Rxa2daLUxBQkhJR0txb3kyTW9Saw?oc=5",
+          "date": "2026-12-01",
+          "source": "TipRanks",
+          "ko": "팔란티어가 이탈리아 제약사와 5년 AI 계약을 체결했다."
+        }
+      ]
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$110.76",
+      "change": "+4.31",
+      "changePct": "+4.05%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$227.22",
+      "change": "+34.80",
+      "changePct": "+18.09%",
+      "up": true,
+      "news": [
+        {
+          "title": "Bloom Energy stock jumps on report that SpaceX plans fuel cells for Texas AI data center",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQenFFU3N0WTlzTDdneFp6b3E1eE05Uk1mdGlqTHY2UGNsX1VaSVFxTElxdkc0bWRlV0o4RXFQaTNKNGxya21pTHpyV296MkpqUzE2RlQ2eXpfRjI1Z05FUlRoak9UMFI1dzhKSkVMVWR0Q1JtR01SYkdLek9UUE40c2RIMHBhWXNBd0VadDlha19YdkJINkg2THBjM0JKN2phSVpNVV9YN2xwN3JDOHBvczZvQlVSNVRtZ1RxM0c0WEh3dFZmSGgtMkJ6ZFNNSnlsRlU4bjdYS0oyWWk3ck1IOEhHRm1wUVk?oc=5",
+          "date": "2026-12-01",
+          "source": "Yahoo Finance",
+          "ko": "SpaceX가 텍사스 AI 데이터센터에 블룸에너지의 연료전지 사용을 검토 중이다."
+        }
+      ]
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdW56dV9XN2ZLMTdoMG1oLTdCWm55YzFRWXctUkJaYkZta2hoY0hYbUJacXVUc3B5akw0UTV1M1l2VTZSZ0h6YzNhNU13WHVvTmlsUkJEUFVWckU4TW80dlc4OWpab2M3NHFFVmJlb0dDZmhQZjF6VWhSVnJVMmJsaWhfNFNEQm1Vb244djFFbnJvTzBZTWRJbDRCVDl3cmhqbTMwV2Z1TlQ1Z2ZScmVnWA?oc=5",
+      "date": "2026-12-01",
+      "source": "WSJ",
+      "ko": "앤트로픽의 AI가 양자내성 암호화 표준의 보안 결함을 발견했다."
+    },
+    {
+      "company": "Anthropic",
+      "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdnhERzVydWNmUEFGN2g4LWdoTVFnSlgyVFg0WXprelF2UFd6UTZiaHpHY3hGZ0xkdUhDd3hhdkRTcnJ0YldTcGsxa3F0MnBMRkVMSTMyczFzVVFhN1JHSGxMTXoySFBSWUJwTXFnam1JbXFtRU1QQlpjY24xY3p6bUgwZFZSb05l0gGOAUFVX3lxTE9zN1hkTzRKZGIxYXFGNzFqV2lxd3YwT1ozZjJuclZ6aFA4TDl2MEE3V0huNmd2aWFNWUtuc0N5eVQ3ekJFOC12XzNWZkJqcnY2dk5nRHQtT3JrVzU4QzdCdmx1cFBIUE5fcEVFVmxPUWVvNU9aYi1ySkRRNjJORkYxdW5tSlFRUEgtQTVpY1E?oc=5",
+      "date": "2026-11-30",
+      "source": "CNBC",
+      "ko": "짐 크래머가 앤트로픽의 주가 반등이 시장 판도를 바꾼다고 평가했다."
+    }
+  ],
+  "summary": "AI·반도체 강세로 나스닥 1% 이상 올랐고, 트럼프 정부와 SpaceX 뉴스가 엔비디아와 블룸에너지를 부상시켰다.",
+  "generatedAt": "2026-12-02 06:31",
+  "date": "2026-12-02"
+}
