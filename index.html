@@ -6,6 +6,9 @@
 <meta name="theme-color" content="#0b1020">
 <title>My Agent</title>
 <link rel="manifest" href="manifest.json">
+<!-- 본문 글꼴: Pretendard (무료, 한글·숫자 폭이 고르게 디자인됨). 받지 못하면 시스템 글꼴로 그대로 뜬다 -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
   /* ===== 디자인 토큰 ===== */
   :root{
@@ -19,39 +22,68 @@
     --up:#ff7a6e;          /* 상승 = 빨강 (한국 관습). 어두운 네이비 위에서 읽히도록 밝게 */
     --down:#6aa4ff;        /* 하락 = 파랑. --up 과 밝기를 맞춘다 */
     --amber:#f0b429;       /* 포인트 (갱신 시각·강조) */
-    --radius:16px;
-    --radius-sm:10px;
+    /* 디지털 톤 (2026-12-01): 보라·청록 두 가지 빛을 브랜드 색으로 쓴다.
+       상승(빨강)·하락(파랑)과 겹치지 않는 색상대를 골랐다 — 상태색으로 오독되면 안 된다. */
+    --accent:#9b8cff;      /* 보라: 카드 아이콘·포커스 */
+    --accent-2:#3ee0c8;    /* 청록: 실시간 표시·보조 빛 */
+    --glow-1:rgba(124,108,255,.20); /* 배경 오로라(보라) */
+    --glow-2:rgba(62,224,200,.10);  /* 배경 오로라(청록) */
+    --glass:rgba(20,26,46,.72);     /* 반투명 카드 면 */
+    --glass-hi:rgba(255,255,255,.06); /* 카드 윗면 하이라이트 */
+    --line-soft:rgba(255,255,255,.07);
+    --press:#232c50;       /* 눌렀을 때 배경 */
+    --up-bg:rgba(255,122,110,.10);
+    --down-bg:rgba(106,164,255,.10);
+    --ico-bg:rgba(155,140,255,.14);
+    --ico-line:rgba(155,140,255,.25);
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --radius:18px;
+    --radius-sm:12px;
   }
   *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{margin:0;padding:0}
   body{
     background:var(--bg);
     color:var(--tx);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;
+    font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR",sans-serif;
     line-height:1.5;
+    /* 숫자 폭을 고정해 시세·시각이 갱신돼도 글자가 좌우로 흔들리지 않게 한다 */
+    font-variant-numeric:tabular-nums;
+    letter-spacing:-.01em;
     padding:env(safe-area-inset-top) 0 calc(env(safe-area-inset-bottom) + 24px);
     -webkit-font-smoothing:antialiased;
+  }
+  /* 화면 위쪽의 은은한 오로라 빛 두 개 — 고정 배경이라 스크롤해도 따라오지 않는다 */
+  body::before{
+    content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;
+    background:
+      radial-gradient(60% 40% at 15% 0%,var(--glow-1),transparent 70%),
+      radial-gradient(50% 35% at 95% 8%,var(--glow-2),transparent 70%);
   }
   .wrap{max-width:520px;margin:0 auto;padding:0 16px}
 
   /* ===== 헤더 ===== */
   header{padding:20px 0 10px}
   /* 오늘 날짜가 헤더에서 가장 먼저 눈에 들어와야 하므로 가장 큰 글씨로 둔다 */
-  .date-big{font-size:28px;font-weight:800;letter-spacing:-.5px}
+  .date-big{font-size:28px;font-weight:800;letter-spacing:-.04em;line-height:1.2}
   .greeting-row{
     display:flex;align-items:center;gap:8px;
     margin-top:4px;font-size:13px;color:var(--tx-dim)
   }
   .app-ver{
-    margin-left:auto;font-size:11px;color:var(--tx-dim);
-    border:1px solid var(--line);border-radius:20px;padding:2px 8px
+    margin-left:auto;font-size:10px;font-weight:600;letter-spacing:.08em;color:var(--accent);
+    background:var(--ico-bg);border:1px solid var(--ico-line);border-radius:20px;padding:2px 8px;
+    font-family:var(--mono)
   }
   /* 날씨는 알약형 배지로 감싸 인사말 줄과 분리한다. 지역명·현재기온은 헤더에서 날짜 다음으로
      자주 보는 정보라 다른 보조 텍스트보다 확실히 크게 둔다(최고/최저만 한 단계 작게). */
   .weather-pill{
     display:inline-flex;align-items:center;gap:9px;flex-wrap:wrap;
-    margin-top:10px;color:var(--tx);
-    background:var(--bg-card-2);border-radius:22px;padding:9px 16px
+    margin-top:12px;color:var(--tx);
+    background:var(--glass);border:1px solid var(--line-soft);
+    box-shadow:inset 0 1px 0 var(--glass-hi);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    border-radius:22px;padding:9px 16px
   }
   .weather-ico{font-size:24px;line-height:1}
   .weather-place{font-size:17px;font-weight:700;letter-spacing:-.3px}
@@ -66,37 +98,59 @@
   }
   .updated .dot{width:5px;height:5px;border-radius:50%;background:var(--tx-faint);flex-shrink:0}
   /* --up(빨강)은 이 앱에서 "상승"을 뜻하는 색이라 상태 표시에 쓰면 오독된다 — 포인트색을 쓴다 */
-  .updated .dot.on{background:var(--amber)}
+  /* 실시간으로 받았을 때는 점이 청록빛으로 천천히 맥박친다 */
+  .updated .dot.on{background:var(--accent-2);animation:live 2.4s ease-out infinite}
+  @keyframes live{0%{box-shadow:0 0 0 0 rgba(62,224,200,.55)}80%,100%{box-shadow:0 0 0 6px rgba(62,224,200,0)}}
+  @media (prefers-reduced-motion:reduce){.updated .dot.on{animation:none}}
 
   /* ===== 지수 스트립 (카드를 펼치지 않아도 항상 보이는 3개 지수) ===== */
   .idx-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+  /* 오른 지수는 빨강, 내린 지수는 파랑 빛이 칩 아래쪽에서 은은하게 올라오고 밑줄이 붙는다 */
   .idx-chip{
-    background:var(--bg-card);border:1px solid var(--line);
-    border-radius:12px;padding:9px 10px;min-width:0
+    position:relative;overflow:hidden;
+    background:var(--glass);border:1px solid var(--line-soft);
+    box-shadow:inset 0 1px 0 var(--glass-hi);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
+    border-radius:14px;padding:10px 11px;min-width:0
   }
+  .idx-chip.up{background:linear-gradient(180deg,var(--glass) 35%,var(--up-bg))}
+  .idx-chip.down{background:linear-gradient(180deg,var(--glass) 35%,var(--down-bg))}
+  .idx-chip::after{content:'';position:absolute;left:11px;right:11px;bottom:0;height:2px;border-radius:2px}
+  .idx-chip.up::after{background:var(--up);opacity:.7}
+  .idx-chip.down::after{background:var(--down);opacity:.7}
   .idx-chip .nm{
-    font-size:11px;color:var(--tx-dim);
+    font-size:11px;font-weight:600;color:var(--tx-dim);letter-spacing:.02em;
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis
   }
-  .idx-chip .pr{font-size:15px;font-weight:700;letter-spacing:-.3px;margin-top:2px}
+  .idx-chip .pr{font-size:15px;font-weight:700;letter-spacing:-.02em;margin-top:2px;color:var(--tx)}
   .idx-chip .pc{font-size:12px;font-weight:700;margin-top:1px}
 
   /* ===== 섹션 카드 ===== */
+  /* 반투명 유리 카드 — 뒤의 오로라 빛이 살짝 비치고, 윗면에 얇은 하이라이트가 있다 */
   .card{
-    background:var(--bg-card);
-    border:1px solid var(--line);
+    background:var(--glass);
+    border:1px solid var(--line-soft);
+    box-shadow:inset 0 1px 0 var(--glass-hi),0 8px 24px rgba(0,0,0,.25);
+    -webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);
     border-radius:var(--radius);
-    margin-top:10px;
+    margin-top:12px;
     overflow:hidden;
   }
   .card-head{
     display:flex;align-items:center;gap:8px;flex-wrap:nowrap;
-    padding:12px 16px;border-bottom:1px solid var(--line);
+    padding:12px 12px 12px 12px;border-bottom:1px solid var(--line-soft);
     cursor:pointer;user-select:none
   }
-  .card-head .ico{font-size:18px;flex-shrink:0}
+  .card-head:focus-visible{outline:2px solid var(--accent);outline-offset:-2px;border-radius:var(--radius)}
+  /* 카드 아이콘: 기기마다 모양이 다른 이모지 대신, 같은 굵기의 선 아이콘을 보라빛 타일에 담는다 */
+  .card-head .ico{
+    flex-shrink:0;width:30px;height:30px;border-radius:9px;
+    display:flex;align-items:center;justify-content:center;
+    background:var(--ico-bg);border:1px solid var(--ico-line);color:var(--accent)
+  }
+  .card-head .ico svg{width:17px;height:17px}
   /* 제목은 카드 헤더가 좁아져도 줄바꿈되지 않고 한 줄을 유지한다 */
-  .card-head .title{font-size:15px;font-weight:600;white-space:nowrap;flex-shrink:0}
+  .card-head .title{font-size:15px;font-weight:700;letter-spacing:-.02em;white-space:nowrap;flex-shrink:0}
   /* sub 는 제목보다 뒤로 밀리는 쪽이라 좁을 때 줄바꿈 대신 말줄임표로 처리 */
   .card-head .head-right{
     margin-left:auto;display:flex;align-items:center;gap:8px;min-width:0;overflow:hidden
@@ -106,7 +160,12 @@
     white-space:nowrap;overflow:hidden;text-overflow:ellipsis
   }
   /* 접기/펼치기 상태를 한눈에 알아볼 수 있도록 화살표를 크게 둔다 */
-  .card-head .chevron{font-size:26px;line-height:1;color:var(--tx-dim);flex-shrink:0}
+  .card-head .chevron{
+    flex-shrink:0;width:26px;height:26px;border-radius:50%;color:var(--tx-dim);
+    display:flex;align-items:center;justify-content:center;transform:rotate(-90deg);transition:transform .2s ease
+  }
+  .card-head .chevron svg{width:18px;height:18px}
+  .card-head .chevron.open{transform:none}
   .card-body{padding:14px 16px}
 
   /* ===== 빈 상태 (1단계 핵심) ===== */
@@ -120,7 +179,8 @@
   /* ===== 오늘의 한 줄 (haiku가 쓴 한 문장) ===== */
   .summary{
     font-size:14px;line-height:1.6;font-weight:600;color:var(--tx);
-    background:var(--bg-card-2);border-radius:var(--radius-sm);
+    background:linear-gradient(135deg,rgba(155,140,255,.13),rgba(62,224,200,.05)),var(--bg-card-2);
+    border:1px solid var(--ico-line);border-radius:var(--radius-sm);
     padding:12px 14px;margin-bottom:12px
   }
 
@@ -135,8 +195,13 @@
   .block{margin-top:14px}
   .block:first-child{margin-top:6px}
   .block-label{
-    font-size:12px;font-weight:600;color:var(--tx-dim);
-    text-transform:uppercase;letter-spacing:.5px;margin-bottom:6px
+    display:flex;align-items:center;gap:7px;
+    font-size:12px;font-weight:700;color:var(--tx-dim);
+    text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px
+  }
+  .block-label::before{
+    content:'';width:3px;height:11px;border-radius:2px;flex-shrink:0;
+    background:linear-gradient(180deg,var(--accent),var(--accent-2))
   }
 
   /* ===== 등락률 (관심 종목 행에서 공용) ===== */
@@ -151,13 +216,14 @@
   /* 구분선으로 나열하면 종목마다 뉴스 2줄이 붙는 순간 어디까지가 한 종목인지 흐려진다.
      그래서 종목별로 배경을 깐 블록으로 묶고, 뉴스는 점 불릿 + 2줄 말줄임으로 눌러둔다. */
   .stk{
-    background:var(--bg-card-2);border-radius:var(--radius-sm);
+    background:var(--bg-card-2);border:1px solid var(--line-soft);border-radius:var(--radius-sm);
     padding:10px 12px;margin-top:8px
   }
   .stk:first-child{margin-top:0}
-  .stk-top{display:flex;align-items:baseline;justify-content:space-between;gap:10px}
-  .stk-name{font-size:14px;font-weight:600;min-width:0}
-  .stk-name .tkr{font-size:11px;font-weight:500;color:var(--tx-dim);margin-left:5px}
+  .stk-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+  /* 360px 폭에서 이름이 두 줄로 꺾이면 블록이 들쭉날쭉해진다 — 넘치면 티커 쪽부터 말줄임 */
+  .stk-name{font-size:14px;font-weight:700;letter-spacing:-.02em;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .stk-name .tkr{font-size:10px;font-weight:600;color:var(--tx-dim);margin-left:6px;letter-spacing:.04em;font-family:var(--mono)}
   /* 현재가 · 등락 금액 · 등락률 세 값이 한 줄에 들어가야 하므로 간격은 6px 까지만 준다 */
   .stk-vals{display:flex;gap:6px;align-items:baseline;white-space:nowrap;flex-shrink:0}
   .stk-price{font-size:14px;font-weight:600}
@@ -297,7 +363,7 @@
     background:var(--bg-card-2);border-radius:var(--radius-sm);
     padding:14px 16px
   }
-  .jump:active{background:#232c50}
+  .jump:active{background:var(--press)}
   .jump-main{flex:1;min-width:0}
   .jump-title{font-size:14px;font-weight:600;color:var(--tx)}
   .jump-sub{font-size:12px;color:var(--tx-dim);margin-top:2px}
@@ -308,12 +374,12 @@
      그래서 버튼 자체가 마지막 갱신 시각을 함께 들고 있어야 눌러야 할지 판단할 수 있다. */
   .refresh{
     display:block;width:100%;margin-top:18px;
-    background:var(--bg-card-2);color:var(--tx);
-    border:1px solid var(--line);border-radius:var(--radius-sm);
+    background:linear-gradient(135deg,rgba(155,140,255,.16),rgba(62,224,200,.08)),var(--bg-card-2);color:var(--tx);
+    border:1px solid var(--ico-line);border-radius:var(--radius-sm);
     padding:11px 13px;font-size:14px;font-weight:600;cursor:pointer;
     font-family:inherit;line-height:1.35
   }
-  .refresh:active{background:#232c50}
+  .refresh:active{background:var(--press)}
   .refresh:disabled{opacity:.6;cursor:default}
   .refresh .rf-sub{display:block;font-size:11px;font-weight:500;color:var(--tx-dim);margin-top:2px}
 
@@ -324,7 +390,7 @@
     border:1px solid var(--line);border-radius:var(--radius-sm);
     padding:11px;font-size:13px;font-weight:600;font-family:inherit;cursor:pointer
   }
-  .push-btn:active{background:#232c50}
+  .push-btn:active{background:var(--press)}
   .push-msg{font-size:11px;line-height:1.5;color:var(--tx-dim)}
   .push-warn{color:var(--amber);font-weight:600}
   /* 설정이 끝난 뒤의 기본 모습 — 상태 한 줄과 펼치기 링크만 남는다 */
@@ -991,6 +1057,18 @@ function toggleCard(id, defaultOpen){
 }
 // 카드 하나(헤더 + 접히는 본문)를 조립한다. title 은 항상 고정 문자열만 넘기고,
 // sub 는 호출부에서 이미 esc() 를 거친 문자열이어야 한다(다른 렌더러들과 동일한 관례).
+// 카드 헤더 아이콘 (선 굵기 1.8 로 통일한 SVG). 이모지는 기기마다 모양·크기가 달라
+// 화면이 들쭉날쭉해 보여서 바꿨다 — 키는 cardShell 의 id 와 같다.
+const svgIco = d => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
+const CARD_ICONS = {
+  us: svgIco('<path d="M3 17l5-5 4 4 8-8"/><path d="M15 8h5v5"/>'),
+  schedule: svgIco('<rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/>'),
+  mail: svgIco('<rect x="3" y="5.5" width="18" height="13" rx="3"/><path d="M4 7.5l8 6 8-6"/>'),
+  learning: svgIco('<path d="M3 7l9-4 9 4-9 4-9-4z"/><path d="M7 9.5V15c0 1.5 2.5 3 5 3s5-1.5 5-3V9.5"/>'),
+  assets: svgIco('<rect x="3" y="6" width="18" height="13" rx="3"/><path d="M16 12.5h2"/><path d="M3 10h13a2 2 0 0 1 2 2v1"/>'),
+};
+const CHEVRON = svgIco('<path d="M6 9l6 6 6-6"/>');
+
 function cardShell(id, icon, title, sub, bodyHtml, defaultOpen){
   const open = isCardOpen(id, defaultOpen);
   return `
@@ -998,11 +1076,11 @@ function cardShell(id, icon, title, sub, bodyHtml, defaultOpen){
       <div class="card-head" role="button" tabindex="0"
         onclick="toggleCard('${id}', ${defaultOpen})"
         onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleCard('${id}', ${defaultOpen})}">
-        <span class="ico">${icon}</span>
+        <span class="ico">${CARD_ICONS[id] || icon}</span>
         <span class="title">${title}</span>
         <span class="head-right">
           ${sub ? `<span class="sub">${sub}</span>` : ''}
-          <span class="chevron">${open ? '▾' : '▸'}</span>
+          <span class="chevron${open ? ' open' : ''}">${CHEVRON}</span>
         </span>
       </div>
       ${open ? `<div class="card-body">${bodyHtml}</div>` : ''}
@@ -1028,7 +1106,7 @@ function renderIndexStrip(){
     const cls = r.up === true ? 'up' : r.up === false ? 'down' : 'flat';
     const mark = r.up === true ? '▲' : r.up === false ? '▼' : '·';
     return `
-      <div class="idx-chip">
+      <div class="idx-chip ${cls}">
         <div class="nm">${esc(r.short || r.name)}</div>
         <div class="pr">${esc(r.price)}</div>
         <div class="pc ${cls}">${mark} ${esc(r.changePct)}</div>

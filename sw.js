@@ -1,4 +1,4 @@
-const CACHE='daily-brief-v47';
+const CACHE='daily-brief-v48';
 // 구독 교체 자국을 남겨두는 별도 캐시. 배포 때마다 지워지면 안 되므로 activate 의
 // 삭제 대상에서 제외한다 (index.html 이 걷어간 뒤 스스로 비운다).
 const DIAG='push-diag-v1';
@@ -168,7 +168,7 @@ self.addEventListener('fetch',e=>{
   // 그대로 나오므로 반드시 캐시 우회 대상이어야 한다.
   // accounts.google.com = 구글 로그인 스크립트/토큰, googleapis.com = Gmail·Calendar API
   // (실시간 메일·일정)와 translate.googleapis.com (뉴스 제목 번역) 양쪽을 함께 덮는다.
-  if(url.includes('workers.dev')||url.includes('open-meteo.com')||url.includes('bigdatacloud.net')||url.includes('accounts.google.com')||url.includes('googleapis.com')||url.includes('fonts.g')||url.includes('gstatic.com')){return}
+  if(url.includes('workers.dev')||url.includes('open-meteo.com')||url.includes('bigdatacloud.net')||url.includes('accounts.google.com')||url.includes('googleapis.com')||url.includes('fonts.g')||url.includes('cdn.jsdelivr.net')||url.includes('gstatic.com')){return}
   // 매일 갱신되는 브리핑/일정·메일·급변동 알림은 네트워크 우선(실패 시 캐시) —
   // 오프라인에서 어제 것이라도 보이게. (alerts/ 는 지금은 서비스워커가 직접 읽어서
   // 이 핸들러를 타지 않지만, 나중에 페이지가 읽게 되면 캐시된 낡은 알림을 보게 된다)
