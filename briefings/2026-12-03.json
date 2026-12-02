@@ -1,0 +1,175 @@
+{
+  "sessionDate": "2026-12-02",
+  "sessionDateLabel": "2026년 12월 2일(수) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,404.90",
+      "changePct": "+0.01%",
+      "up": true
+    },
+    {
+      "name": "나스닥종합",
+      "price": "24,653.47",
+      "changePct": "-0.59%",
+      "up": false
+    },
+    {
+      "name": "다우존스",
+      "price": "51,309.35",
+      "changePct": "+0.73%",
+      "up": true
+    }
+  ],
+  "news": [
+    {
+      "title": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYk9nVkhPY25TZERJT1hiT3JwbENQbUVyS3JfMVVmTXIwdS0yekthVnZ2NGtSS3FFNFdBVm9vQ3MxU3o3VkxNTW9NLTlDeUFCN2MxS2h4aVE3RHJfMGRjY1hldDFJeEVsOTZ1ZjhfSjNOdmVydWJ3TXpNenAyWmRheTZUb1lyaFBqR0hqNmU3X1RsRXZq?oc=5",
+      "date": "2026-12-02",
+      "source": "Bloomberg.com",
+      "ko": "칩메이커들의 급등 추세가 꺾이면서 미국 증시 혼조 마감."
+    },
+    {
+      "title": "President Trump Wants the Government to Buy Nvidia Stock. Here's What Happened to Intel After It Did.",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNWx2Zkl4SGlaWkFjVEpmNWlGaDByN013UWE1TFprV1dpMDZ1RXNSSmU4QnhUaTZkZ0xLYmVoUkd1S0NYeWtsYTh6M2ltd1RJOGVrLS1aV2hkNnZ2UXBWSHo5Sm5NVGxWcnZCcHBXX1NxUy1mWncyNDdjYUsyQmZMS0pkRjgwNVFSMmJDTWlqaVJORTIycXJDai1IdmJqTFNiNlRzTWQzUkdRU25KRllfOGVfU21DM1R4b3UyLWp0TWtNSExEOWVUY1VnRjJya1FzYmJEVVR3TFVoUQ?oc=5",
+      "date": "2026-12-02",
+      "source": "The Motley Fool",
+      "ko": "과거 미국 정부가 인텔에 투자했을 때의 성과를 돌아보는 역사적 사례 검토."
+    },
+    {
+      "title": "Nvidia’s Washington Problem Isn’t Over as the Stock Falls",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBzeTNLMXhoX0hFX182OFVickRUNmlJN0ktY1RtY0lMdm1xQUNuUnBvY2Ftb1NacHVMd2g4aUpxdUt6cUpjQ1l0djlPQW5wWHNfWTR0ZWtpNlFFZklxeUtTSnJvdjBzcGdpWEwxY2lXRkpuUXhocHZNbw?oc=5",
+      "date": "2026-12-02",
+      "source": "Barron's",
+      "ko": "엔비디아 주가 하락은 미국 정부의 규제 우려와 연관된 상황 계속."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$151.53",
+      "change": "-4.89",
+      "changePct": "-3.13%",
+      "up": false,
+      "news": [
+        {
+          "title": "Nvidia Shares Fall After Report of DOJ Subpoenas as Lawmakers Prepare Wider Chip Export Investigation",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMVdwRkVucWJud0g2d3g4UVprOWRJbm5Ddl9yR243NXplTWNMbzU1WjBIMXBnRlE1WV9FM1JJX3U0Vml6YXI4RG5DeWsyQ2xkVjE1MjBOQkFNSHBaSjA0UFNyYVZ1cUNSY0dUVE9JZG43NUhqTWFMRTNxR081NGFVR2Qyb0NpTWdQdmZTcTdEcm1mYkFG?oc=5",
+          "date": "2026-12-02",
+          "source": "Yahoo Finance",
+          "ko": "미 법무부 소환장 보도 이후 엔비디아 주가 추가 하락, 칩 수출 규제 조사 확대."
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$60.12",
+      "change": "-2.42",
+      "changePct": "-3.87%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$370.38",
+      "change": "-7.94",
+      "changePct": "-2.10%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$728.18",
+      "change": "-3.40",
+      "changePct": "-0.46%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$132.39",
+      "change": "-1.59",
+      "changePct": "-1.19%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$139.49",
+      "change": "-8.94",
+      "changePct": "-6.03%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$182.83",
+      "change": "+2.28",
+      "changePct": "+1.26%",
+      "up": true,
+      "news": [
+        {
+          "title": "Palantir Technologies (PLTR) Signs First Multi Year AI Deal In Pharmaceutical Manufacturing",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWEVUVmtTbl9mUEJmMWM4X01iQVl4aTZTTC11LVhKdW1ET1pKOEZqd20yNW9qZHM4YWNiSUpHWFVibUxpd2lXX3FPclpPZmJWOFFBUmtrR2VaYzcxSnhUWkJuTDBPRnd1a3JMSmVEVmo5eGtMRm1WcTlod0VWWGh4b1ZGbVZzU09lZzNWZlBEb09ha1haMF9TQWJLclFET0t3anlDbw?oc=5",
+          "date": "2026-12-02",
+          "source": "Yahoo Finance",
+          "ko": "팔란티어가 제약 제조업체와 첫 다년도 AI 거래 계약 체결."
+        }
+      ]
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$108.00",
+      "change": "-2.76",
+      "changePct": "-2.49%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$224.01",
+      "change": "-3.21",
+      "changePct": "-1.41%",
+      "up": false,
+      "news": [
+        {
+          "title": "SpaceX Taps Bloom Energy for $24 Billion Texas Data Center, Shares Soar",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPYllYTk91M2wtU05MSmFOamZJQllIaWQtRWZma0Q2VUloTTBYMHdzQ0ZaQk1tbFNJMDdVX21kYXVsMnJPZXRyMlc1WUtYamNhLWxXcHVqYnR2aElCRDloXzhXdmEwSGJkR19XTTZXWHpBeHEzOW1qLWpHV0I0MkFUbFY2Z1RSV3BGX0tjSXZMWE5MZw?oc=5",
+          "date": "2026-12-02",
+          "source": "Yahoo Finance",
+          "ko": "스페이스X가 텍사스 데이터센터 건설을 위해 블룸 에너지 선택, 240억 달러 규모."
+        }
+      ]
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "Anthropic announced its AI had cracked encryption. Here’s why not to panic",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZZUZtb1ZIV0h1MTQ0OEtrcXBzYWpjQk42eGtTR0FITUVVSko0RXdLTVBUa3JKNURYNmtBTmdVU1UyaU5lYXI1bEtkdnFwa0JfcUkxdVFsZzJ4UkxsLVl0aDdoaW54Nm1nVllUS19LRmF1Nk9mUkp4OU1rZ3ZaMlU?oc=5",
+      "date": "2026-12-02",
+      "source": "The Guardian",
+      "ko": "앤트로픽이 AI가 암호화를 해독했다고 발표했으나 실질적 위협은 제한적."
+    },
+    {
+      "company": "Anthropic",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeGREYWJVN05CNUlxR3hhTFkzRVdlU1FYVkZ6QnQ4Zjlpd25VU3RkeXZ0MjRiQjFCTmJrWEpyVy16OUw5Y3M1SW1KbnRGemdBanJMVThZeVR5NGhTal9uUGhMc08tOGR5WUd4RjlVTUFaSjlGWms1SmtTYlprUDdtSGZjTGdaMHdtVXZsNnJYdVJnak42Z1pzNVhnN3pEemEwWlZpM242S1Vkdw?oc=5",
+      "date": "2026-12-02",
+      "source": "TechCrunch",
+      "ko": "AWS가 앤트로픽의 Claude를 온프레미스 환경에서 처음으로 제공하기 시작."
+    }
+  ],
+  "summary": "반도체 약세로 나스닥 하락. 엔비디아·인텔 등 칩메이커 주가 동반 급락.",
+  "generatedAt": "2026-12-03 01:56",
+  "date": "2026-12-03"
+}
