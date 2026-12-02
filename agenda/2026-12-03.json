@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-03 01:34",
+  "events": [
+    {
+      "title": "수영",
+      "start": "2026-12-03T11:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "서원힐스 08:29",
+      "start": "2026-12-04T08:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1162,
+  "importantMails": [
+    {
+      "from": "Groq",
+      "subject": "GroqCloud rate limit update effective December 14",
+      "summary": "GroqCloud 레이트 한도 정책이 12월 14일부터 변경됩니다."
+    },
+    {
+      "from": "Spotify",
+      "subject": "Spotify Premium에 오신 것을 환영합니다.",
+      "summary": "Spotify Premium 가입이 완료되었습니다."
+    },
+    {
+      "from": "Cloudflare",
+      "subject": "[Notice] Cloudflare Observability pricing changes starting December 1, 2026",
+      "summary": "Cloudflare 관찰성 기능의 요금 정책이 2026년 12월 1일부터 변경됩니다."
+    },
+    {
+      "from": "Google Cloud",
+      "subject": "[가격 변경사항] 2027년 2월부터 Google Workspace API 사용량 한도 변경 및 새로운 AI 정책 적용",
+      "summary": "Google Workspace API 사용량 한도와 AI 정책이 2027년 2월부터 변경됩니다."
+    },
+    {
+      "from": "CodePen",
+      "subject": "You can demonstrate CSS with woodworking?",
+      "summary": "CSS를 목공으로 시연할 수 있다는 콘텐츠 제안입니다."
+    }
+  ]
+}
