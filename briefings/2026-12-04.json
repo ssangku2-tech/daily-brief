@@ -1,0 +1,174 @@
+{
+  "sessionDate": "2026-12-03",
+  "sessionDateLabel": "2026년 12월 3일(목) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,405.98",
+      "changePct": "+0.06%",
+      "up": true
+    },
+    {
+      "name": "나스닥종합",
+      "price": "24,773.02",
+      "changePct": "+0.34%",
+      "up": true
+    },
+    {
+      "name": "다우존스",
+      "price": "51,156.87",
+      "changePct": "-0.20%",
+      "up": false
+    }
+  ],
+  "news": [
+    {
+      "title": "The Stock Market Has a New AI Threat It Can’t Ignore",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxONWpuNklNeWhyS3gtOXRjQXRmXzRaTXlaVFd3aU1WV0diTldxeG04NnNLbFJKU2kyOU90ZHBnQnM1LUFSR3NBM0FmaHBuYmh3WGkzRTBlVmctR2dvTTdOa3lORGZSQlJSOUJOLUI3ZVZqbTVVVTdyUnZiclFzVll6TA?oc=5",
+      "date": "2026-12-03",
+      "source": "Barron's",
+      "ko": "AI 거품론 대두, 증시가 새로운 위험 요소로 인식"
+    },
+    {
+      "title": "Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMDJJdlh5V21najRTOFRySVRrVFZsa25aMkhyWExPSDRCNi1aRjJpb0xMU0hVZDhsV2JKYXhNWGlkRWZKYk1pQmswTmUyMGlsQzY3am9FMlNHYmJKd2N0emJxS1A3S2dXNk5oTDJVNGtCenhEcGpEM0NpZVVjbWcwMllKQVdXcXZqcm9iem5UM1dOUFBLdGQxS05GSUV1akVrVWhodUJwNVZqOFdwb3Vydnd1U0tqbWpjWG9Zbw?oc=5",
+      "date": "2026-12-03",
+      "source": "Nasdaq",
+      "ko": "AI 트레이드 방향 전환, 사이버보안 주가 급등"
+    },
+    {
+      "title": "The Stock Market Just Did Something for Only the 13th Time Since 1950. History Says It's Clear What Comes Next.",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSzQzZTdkY3UyangzUl9rdmpEZHJJRzh1MnJVMW51ZnNwX25PcWZJMkd6YTV6RzF2S1czTkhlcWlXUE1MbEdZMmdOMVhzTlJGQmRhR2g2eVhOeTNFbFpCNm9USlVHcXMxX3pDV0kxRzdNVzN6amVPbUFVMjRocXpnWkZrNEYtcFJMX2JlUlUtMW5MX21RRk1lREsxYnFFMHEyajVqcnp4UXR2RTQtTjhhOFRuemJzbkNTdVNneHdPbw?oc=5",
+      "date": "2026-12-03",
+      "source": "Nasdaq",
+      "ko": "지난 73년간 13번째 시장 신호, 역사적 패턴 주목"
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$150.57",
+      "change": "-1.15",
+      "changePct": "-0.76%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$63.06",
+      "change": "+2.56",
+      "changePct": "+4.23%",
+      "up": true,
+      "news": [
+        {
+          "title": "Intel CFO says some foundry clients considering equity investment (INTC:NASDAQ)",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcHg1bVhIRm9BdlFjanZadXlYU0FXMzFaX1hKVDlFUnUzRElwZDlkVUIzZ2JYTEZOSHdscy1EVmdmUXdHaWVNQXVXNE52TzJ2TXJqdmhjRXlIQm56ZXZkbThDcEFfZHlheWZRVzlndkp6ZXZaay1NajlHODlQMld5Y2M2bVNyZGhod0ViT3E4N0RxUG5MY055THEzUktaLTIyTzBPMUFn?oc=5",
+          "date": "2026-12-03",
+          "source": "Seeking Alpha",
+          "ko": "인텔, 파운드리 고객들의 지분 투자 검토 중"
+        },
+        {
+          "title": "Intel (NASDAQ:INTC) Stock Adds 5% as Data Center and AI Sales Leap 78% in Quarterly Report",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbUptbEpqV3RlelUxQk0tWU9STXhtem5laHNhT3phc2RLbGRxRlhQMUdnbC11dWFfdkd0N1VVa2EtVGpSaXdVZFdRNlgxT0J4dWVkeHc5d1RoZ1MyQS1GQTlWTWI4V1JHTWdrNEhZWEN5U01DaXB5WlZCMi04SXczMlR6RmlvdUFBSWc0X0JtWEd0RGZvRkF5LUNOYm16MGpRWm9XMWNnMTlKM0xIaEhOcDg3T1Y0T3A4TDhEaEVZMVQ1Zw?oc=5",
+          "date": "2026-12-03",
+          "source": "Kalkine",
+          "ko": "인텔 Q3 데이터센터·AI 판매 78% 증가"
+        }
+      ]
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$375.74",
+      "change": "+5.13",
+      "changePct": "+1.38%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$761.10",
+      "change": "+41.59",
+      "changePct": "+5.78%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$140.42",
+      "change": "+9.04",
+      "changePct": "+6.88%",
+      "up": true,
+      "news": [
+        {
+          "title": "Amazon teams up with Samsung, SK Hynix on HBM4, HBM4E for next AI chip",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wdlRqQzlYcHV6YTN5U09rX2xwbEpVZVc5eUJVaXltbllZdEkyWWJKQWRWZkRCanE4NDQ3SGNBZ0FST3gxUEdpa2xwd3lXc3F4ZVowTERNMWNNTHk0cy04Rk5uQjRBYlJWWDF2dDdHLWFxMVNKOHZJ?oc=5",
+          "date": "2026-12-03",
+          "source": "KED Global",
+          "ko": "아마존, 삼성·SK하이닉스와 차세대 HBM 개발 협력"
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$145.12",
+      "change": "+3.72",
+      "changePct": "+2.63%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$181.77",
+      "change": "-2.07",
+      "changePct": "-1.13%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$121.04",
+      "change": "+9.26",
+      "changePct": "+8.28%",
+      "up": true,
+      "news": [
+        {
+          "title": "Anthropic stock eyes an all-time high",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNnNNVmFCNzVDUmVXRnpvSFNhNjgxV29nUGc1dWNGVS1BaEZZMzRlWU0xTldYcGNnS0RHVGs3QUxTU2V1MmhUSXpxZ2w5R0VZd2prTzR3MFdzc3VES0dDT1BBaUVvbG1qT0JwSFQxbTFWalVKaGRlU0JrY0dOcV9hWnhQeGE4TTYwMzY1ZDVRMFFkRHEzWGpscEVod2pXUURDeXM0?oc=5",
+          "date": "2026-12-03",
+          "source": "Yahoo Finance",
+          "ko": "앤트로픽 사상 최고가 경신"
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$227.32",
+      "change": "+1.53",
+      "changePct": "+0.68%",
+      "up": true,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "NYC’s One-Day $60 Million Anthropic Haul Shows AI Revenue Boost",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOFNWYmdJMlZqUElSbXFSclpTNUJlMmpuc0RpOWpMSFdiZHJPMVJKaWFaNnV6bTlQWHF0bnAzZ0JSdlkzYzltVHZFbGt4ZHhxaDZEZjNIWmVXcHd1aGk4UXBFY3NLRkhfb2dqZnFWakxqbTJWdUZBdjBjYS1HbFdMM3lJOW42ZGhiajBtWURCWWhONjhGanduS3RLb2Z5YWtUdm9CWHZpYzdjcW45dFNpRVF0QQ?oc=5",
+      "date": "2026-12-03",
+      "source": "Bloomberg.com",
+      "ko": "뉴욕서 하루 6000만달러 모금, AI 수익화 가속화"
+    }
+  ],
+  "summary": "젠슨 황 CEO 의회 증언 앞두고 엔비디아 약세, 메모리칩·인텔 강세",
+  "generatedAt": "2026-12-04 06:05",
+  "date": "2026-12-04"
+}
