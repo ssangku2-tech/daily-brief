@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-04 05:51",
+  "events": [
+    {
+      "title": "서원힐스 08:29",
+      "start": "2026-12-04T08:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "초등 모임_양양",
+      "start": "2026-12-05T18:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "동그라미 ",
+      "start": "2026-12-05T18:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1166,
+  "importantMails": [
+    {
+      "from": "Google",
+      "subject": "Google 계정 데이터 일부를 Eastarjet에 공유하셨습니다",
+      "summary": "Google 계정 데이터가 Eastarjet에 공유되었음을 알림"
+    },
+    {
+      "from": "Groq",
+      "subject": "GroqCloud rate limit update effective December 14",
+      "summary": "GroqCloud 레이트 리미트 정책 변경 안내"
+    },
+    {
+      "from": "Cloudflare",
+      "subject": "[Notice] Cloudflare Observability pricing changes starting December 1, 2026",
+      "summary": "Cloudflare 옵저버빌리티 가격 정책 변경 안내"
+    },
+    {
+      "from": "Spotify",
+      "subject": "Spotify Premium에 오신 것을 환영합니다.",
+      "summary": "Spotify Premium 구독 가입 완료 안내"
+    },
+    {
+      "from": "서울열린데이터광장",
+      "subject": "[취소 안내] DB 업데이트 작업으로 인한 서울 열린데이터광장 서비스 순단 안내(2026. 12. 8.)",
+      "summary": "서울 열린데이터광장 서비스 일시 중단 안내"
+    }
+  ]
+}
