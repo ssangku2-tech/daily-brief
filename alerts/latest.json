@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-04T15:01:06.749Z",
+  "at": "2026-12-04T15:30:50.732Z",
   "threshold": 7,
   "items": [
     {
-      "symbol": "NVDA",
-      "name": "엔비디아",
-      "pct": -7.71
+      "symbol": "INTC",
+      "name": "인텔",
+      "pct": -7.93
     },
     {
-      "symbol": "TSEM",
-      "name": "타워세미",
-      "pct": -8.35
+      "symbol": "SKHY",
+      "name": "SK하이닉스",
+      "pct": -7.56
     },
     {
-      "symbol": "009150.KS",
-      "name": "삼성전기",
-      "pct": -7.45
+      "symbol": "BE",
+      "name": "블룸에너지",
+      "pct": -7.11
     }
   ]
 }
