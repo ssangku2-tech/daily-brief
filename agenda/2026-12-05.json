@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-05 11:45",
+  "events": [
+    {
+      "title": "초등 모임_양양",
+      "start": "2026-12-05T18:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "동그라미 ",
+      "start": "2026-12-05T18:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1171,
+  "importantMails": [
+    {
+      "from": "ssangku2-tech <notifications@github.com>",
+      "subject": "[ssangku2-tech/daily-brief] Run failed: Daily Agenda (Calendar + Mail) - main (6c051c7)",
+      "summary": "자신의 GitHub 프로젝트 Daily Agenda 실행이 실패했다는 알림"
+    },
+    {
+      "from": "Google <noreply-accounts@google.com>",
+      "subject": "Google 계정 데이터 일부를 Eastarjet에 공유하셨습니다",
+      "summary": "Google 계정의 개인 데이터가 Eastarjet 서비스와 공유되었음을 알리는 메일"
+    },
+    {
+      "from": "Groq <updates@groq.co>",
+      "subject": "GroqCloud rate limit update effective December 14",
+      "summary": "GroqCloud 서비스의 레이트 제한이 12월 14일부터 변경된다는 공지"
+    }
+  ]
+}
