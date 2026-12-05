@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-06 06:01",
+  "events": [
+    {
+      "title": "수영",
+      "start": "2026-12-07T11:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "종범",
+      "start": "2026-12-07T18:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1172,
+  "importantMails": [
+    {
+      "from": "ssangku2-tech <notifications@github.com>",
+      "subject": "[ssangku2-tech/daily-brief] Run failed: Daily Agenda (Calendar + Mail) - main (6c051c7)",
+      "summary": "본인의 GitHub 프로젝트 Daily Agenda 작업이 실패했습니다."
+    },
+    {
+      "from": "Google <noreply-accounts@google.com>",
+      "subject": "Google 계정 데이터 일부를 Eastarjet에 공유하셨습니다",
+      "summary": "Google 계정 데이터가 Eastarjet에 공유되었습니다."
+    },
+    {
+      "from": "Groq <updates@groq.co>",
+      "subject": "GroqCloud rate limit update effective December 14",
+      "summary": "GroqCloud의 레이트 제한이 12월 14일에 변경됩니다."
+    }
+  ]
+}
