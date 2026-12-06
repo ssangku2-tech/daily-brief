@@ -1,0 +1,183 @@
+{
+  "sessionDate": "2026-12-04",
+  "sessionDateLabel": "2026년 12월 4일(금) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,297.07",
+      "changePct": "-1.47%",
+      "up": false
+    },
+    {
+      "name": "나스닥종합",
+      "price": "24,186.78",
+      "changePct": "-2.37%",
+      "up": false
+    },
+    {
+      "name": "다우존스",
+      "price": "50,760.79",
+      "changePct": "-0.77%",
+      "up": false
+    }
+  ],
+  "news": [],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$138.81",
+      "change": "-11.76",
+      "changePct": "-7.81%",
+      "up": false,
+      "news": [
+        {
+          "title": "Sen. Elizabeth Warren Suggests Breaking Up Nvidia. What a Split Would Mean for NVDA Stock — and for the Broader Market.",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQMlBtWEFuU0JCZF81dGV1dUx2a2NUdDFyQVBtdlBsckk2V0lTWktmeDJQR3lQRHZ0TGd6cS1fTVJ1ZUpfX0FXdlVjb21wWk5COVJ4eWM2em11NktDSmV6M1NzcnJNQk91YUVqdjJ6NG9PeFBFOW1FNkoxZ3JKOWdHOHN6d09Zb0pLR2ozek9lZ3hsdzFwRUZNRDFuSTFVZzhTUnJ5WGxwOTF0WUtvajZaNFdYdUxoZ2c1a0xaYkdFZzhtYV9VOWx5MG9qa21iZndtWjlmeklYOUpfVkE4UnNUWFNDREFwdzhIQkFOZ01TRQ?oc=5",
+          "date": "2026-12-04",
+          "source": "Barchart.com",
+          "ko": "엘리자베스 워렌 상원의원이 엔비디아 분할 제안. 정치적 압박 심화."
+        },
+        {
+          "title": "Nvidia Stock Extends Retreat After Company Delays Quarterly Filing",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORk83ajBKVFhBaTFnMmVRcjVjOUt1OTFValJNay1XT0xvYkszYmxvUE9MeEJxMkxpQ3AyOC15VjlQS2VPNDRNNU55MFZoa3pyb1FqRG50WXZQdkl4ZVlYb2Z2dWd2UnNlY2FnckM2NlVpaTNhYUE0U21yaFlUelRKWGZ4T0t1SWxEcF9hVE9NcmFwTDVleFhyRjRmYkFmczBXTURBY0hicm90bHV2UFE?oc=5",
+          "date": "2026-12-04",
+          "source": "Investopedia",
+          "ko": "엔비디아가 분기 보고 연기. 규제 우려 외 행정 차질도 가중."
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$58.51",
+      "change": "-4.55",
+      "changePct": "-7.22%",
+      "up": false,
+      "news": [
+        {
+          "title": "Intel (NASDAQ: INTC) stock falls 6% as OpenAI revenue concerns hit semiconductor shares",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1V6TkJSWW1JLTlzQ29JQVJKeU1QM3AyV2s5SVFQRnlvZ0gtU3M0SDI0aF9TX0wtX2Y2eXR2THV1MFNPOWhPTHFFRU80WVp1MFppMUd3cWxqOVZ3SlRtTjZMeUNtQnU1ckphTFE4VFYtUUNKSWhzb280NEVJWFhBbzg3NkxRbnRTT0l0ZWFuTXpLdDFHc3FZSy1XeVA?oc=5",
+          "date": "2026-12-04",
+          "source": "Beinsure",
+          "ko": "OpenAI 수익성 우려로 반도체주 동반 하락. 세미 수요 전망 악화."
+        }
+      ]
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$358.41",
+      "change": "-17.64",
+      "changePct": "-4.69%",
+      "up": false,
+      "news": [
+        {
+          "title": "Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOEFXUkVLSy12blhfQ0k2dHZ0YmdCbi1QRm5PTUxPUHhmNHVYMEJRZDdEalM0WjBldUM1OThRNWxVbVNhR0hmTVVybjZjdGFGcVR1bmxYMWNWcUkxTlZXdEdzSGFTNFpLYWNDc0ItczNySk1IbFJKdDdRb1VZbjJvQ3VESjlIcXFHcnpkYVRsR3d2bmplS2VNT1B3emhSU2tCUmNRRzV4QUdGNlU1N2RIaTRrUQ?oc=5",
+          "date": "2026-12-03",
+          "source": "Bloomberg.com",
+          "ko": "TSMC 주가 하락. 엔비디아 부진이 고객사 실적에 미치는 영향 가시화."
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$727.08",
+      "change": "-34.02",
+      "changePct": "-4.47%",
+      "up": false,
+      "news": [
+        {
+          "title": "Micron (NASDAQ:MU) Stock in Focus as $35 Billion Buyback Window Opens After AI Sell-Off",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5JSU5TcEVSbzk3RUFKNXd1VE1BWklacVpScGw1RzAxektWdk9sTkFuN0RLc1hwS3JNeEMxdEM1MzBLc1g3MjFnNjBZa2gxTzFxdDZFWFdvdmxpdHpXcGNNNHRxNmtIV0hlUWlTZFRWcFhGZ0FVb1pjMw?oc=5",
+          "date": "2026-12-06",
+          "source": "Stocks Down Under",
+          "ko": "마이크론, AI 판매 부진 후 350억 달러 자사주 매입 창 개시."
+        }
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$132.32",
+      "change": "-8.10",
+      "changePct": "-5.77%",
+      "up": false,
+      "news": [
+        {
+          "title": "SK Hynix drops plans for $45 billion chip factory in New York",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
+          "date": "2026-12-04",
+          "source": "Reuters",
+          "ko": "SK하이닉스, 뉴욕 450억 달러 칩팩토리 계획 취소. 미국 투자 축소."
+        },
+        {
+          "title": "SK hynix upgrades Japan operations to advance custom AI memory",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1LV2c3dTd5amR5WER4c3RrdEk3NWhmWENhcTh4YlJ1XzZGOHBKeHZaek5EYU02TnlRZTJIaFRkSVJnVzAzT2loN01aMktkazFwckF5QlBxNA?oc=5",
+          "date": "2026-12-06",
+          "source": "The Korea Herald",
+          "ko": "SK하이닉스, 일본 운영 고도화. AI 메모리 커스텀 대응 강화."
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$133.15",
+      "change": "-11.97",
+      "changePct": "-8.25%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$177.92",
+      "change": "-3.85",
+      "changePct": "-2.12%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$126.00",
+      "change": "+4.96",
+      "changePct": "+4.10%",
+      "up": true,
+      "news": [
+        {
+          "title": "Anthropic stock to join Nasdaq-100 on Dec. 21",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSXQ2LVlSZ1lieDRQMExzUUZSOFRVOVJCTHhyWXI1ZS1ldVJIRVVWaXNRaklzeTdHeFFwY2x3S2l6VVh0Q2VNUTRYaE55b0pZOHl2enc5Uk1YbjRUbmlDdHRQM0F1XzhrbnNwRnlrZG9jdU16bkJXaHBpT3JOWFk1b0dsVjd6R3N1dVNDMVJpeWRCOXlyM2F5dzBPaWpCbl9WbDhn?oc=5",
+          "date": "2026-12-04",
+          "source": "Yahoo Finance",
+          "ko": "앤트로픽이 나스닥-100 편입 예정. 12월 21일 반영."
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$215.51",
+      "change": "-11.67",
+      "changePct": "-5.14%",
+      "up": false,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "\"The world is not ending\": U.S., AI labs coordinate to quell encryption fears",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0RTk1SE9oS09UMHpLQnJsc2FyZ185cmdGREZDTWxoNFp3UUY2eTlrTlFnc1FPYXpmSThrQzhlaE1rS0RPX0V2UGhLX3RZTG1HYjBkWHZiYnJkM0dHREZWSTV1RGh6VFJCZUc2OXZMOUptbmNaYkZJSkFBV3pILWs?oc=5",
+      "date": "2026-12-06",
+      "source": "Axios",
+      "ko": "OpenAI·앤트로픽 등 AI 랩, 암호화 공격 방어 협력 가속."
+    }
+  ],
+  "summary": "세미콘덕터 약세가 지수 전반을 압박. 엔비디아 규제 우려와 OpenAI 수익성 이슈가 부담.",
+  "generatedAt": "2026-12-07 06:30",
+  "date": "2026-12-07"
+}
