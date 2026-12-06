@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-07 06:01",
+  "events": [
+    {
+      "title": "수영",
+      "start": "2026-12-07T11:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "종범",
+      "start": "2026-12-07T18:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1175,
+  "importantMails": [
+    {
+      "from": "Google",
+      "subject": "Google 계정 데이터 일부를 loora에 공유하셨습니다",
+      "summary": "Google 계정 데이터가 loora 서비스와 공유되었습니다."
+    },
+    {
+      "from": "Google Play",
+      "subject": "Google Play 주문 영수증(2026. 12. 5.)",
+      "summary": "Google Play 구매 거래의 영수증입니다."
+    },
+    {
+      "from": "ssangku2-tech",
+      "subject": "[ssangku2-tech/daily-brief] Run failed: Daily Agenda (Calendar + Mail) - main (6c051c7)",
+      "summary": "GitHub 프로젝트의 Daily Agenda 자동 실행이 실패했습니다."
+    },
+    {
+      "from": "Google",
+      "subject": "Google 계정 데이터 일부를 Eastarjet에 공유하셨습니다",
+      "summary": "Google 계정 데이터가 Eastarjet 서비스와 공유되었습니다."
+    },
+    {
+      "from": "서울시청",
+      "subject": "야간근무 부모도 걱정 뚝! 내년 '심야돌봄' 연중 운영",
+      "summary": "서울시의 심야돌봄 서비스 운영 정보입니다."
+    }
+  ]
+}
