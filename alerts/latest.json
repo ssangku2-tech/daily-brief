@@ -1,21 +1,21 @@
 {
-  "at": "2026-12-07T00:00:33.941Z",
+  "at": "2026-12-07T14:30:55.896Z",
   "threshold": 7,
   "items": [
     {
-      "symbol": "NVDA",
-      "name": "엔비디아",
-      "pct": -7.81
+      "symbol": "MU",
+      "name": "마이크론",
+      "pct": -7.16
     },
     {
-      "symbol": "INTC",
-      "name": "인텔",
-      "pct": -7.22
+      "symbol": "ANT",
+      "name": "앤트로픽",
+      "pct": -7.1
     },
     {
-      "symbol": "TSEM",
-      "name": "타워세미",
-      "pct": -8.25
+      "symbol": "BE",
+      "name": "블룸에너지",
+      "pct": -7.34
     }
   ]
 }
