@@ -1,0 +1,190 @@
+{
+  "sessionDate": "2026-12-07",
+  "sessionDateLabel": "2026년 12월 7일(월) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,222.54",
+      "changePct": "-1.02%",
+      "up": false
+    },
+    {
+      "name": "나스닥종합",
+      "price": "23,826.04",
+      "changePct": "-1.49%",
+      "up": false
+    },
+    {
+      "name": "다우존스",
+      "price": "50,420.61",
+      "changePct": "-0.67%",
+      "up": false
+    }
+  ],
+  "news": [
+    {
+      "title": "The Stock Market Just Flashed a Rare Warning for the 2nd Time This Century. Here's What History Says Is Coming in 2027.",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTjh4RldWN1lEbER0MUdmX0xteVoteHpQNFVBRWQwZzVPZ2hza2kwaW1WclA5Snl5ZmFxNGZhTEtJdGdwcFFxdEhUM3ZPZGhROFo2S0NvXy02cjlLbm5fUG9VWXpUNk9NN3BtNWJfX3NwZmdiR3lFVmtlaTJubFUwRG1uMmNTcm9ieGVfa0YtcFFJVjdmNG04RnN2ZklxWnZRTVZ5dG5pbVVzQ1lzMGpGUGtFUFMtUktfaWc?oc=5",
+      "date": "2026-12-07",
+      "source": "Nasdaq",
+      "ko": "나스닥, 금세기 두 번째 드문 경고 신호 발생. 역사적 선례로 보면 2027년 약세 우려."
+    },
+    {
+      "title": "2027 Stock Market Outlook: The Year AI Makes It or Breaks It",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmUyaHdMRTFyY2hKNXBRU1J1T1FiWjZzQVVEbWQ2RUp6ZC05eDNDajJqbkc4T1VIRmZ4Wk9WeXkxbk5tUEVmLWxncWd4UXZmQUVlSnN0UWlJUWV3YU53SEFIWHZGcDZFN2ZySll2NlpYVS1LWVVxSG1saHlmZHJ5VnJleFpTOHl0djFEMm42Y1Y2MkxMb3BCWHRkSV85a0xzRlc3WW9rVF9TRGNmMmh6cnl3cGZKbkdBX2dZ?oc=5",
+      "date": "2026-12-07",
+      "source": "Morningstar",
+      "ko": "2027년 AI가 성패를 가르는 분기점. 현재의 높은 기대가 현실화 되지 않을 위험 평가."
+    },
+    {
+      "title": "Nvidia Stock Falls as Jensen Huang’s Return Is Proving Costly",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB1UUlNdmVmeThXbk8zM2o3RDNKeXFhQ2JFUmdjeDg0ZzYwNVhfMTVHS3dyazY4eFlPYlBnNnRIOU1YYmkwRi04TFlYV0ZoMmI1UHRTZ1psN2h2cVMwSDBxd3drVXMwcEpLUXI3NTYtZWNxN3ZBWnpKRkxPV1JjZw?oc=5",
+      "date": "2026-12-07",
+      "source": "Barron's",
+      "ko": "엔비디아 주가 하락, 젠슨 황 CEO 복귀 비용이 과다했다는 분석."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$130.87",
+      "change": "-7.94",
+      "changePct": "-5.72%",
+      "up": false,
+      "news": [
+        {
+          "title": "Nvidia stock warning: Citi cuts price target 20% on governance worries and AI chip curbs",
+          "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNWE93X2lYeFhOVWdKWnFuRzJLOG9nUUVqLUU4TUhQUWoxNnJXOFNKdDlHZmZzMERtaTNocjBuclZISElJaTVWREZMZ2VxM3BfcnFmT2FHbjNCTk93Q3IwZWx5NWZyQ3l0TjhQSmwwN0NMa25tR3luck4zZm9sOHh2T0Qxa1UyNmUySUdDcEVVQS1zV3hBc0ktSGVQSkVJSm43MkxzMHd2RVhnaHc5LWUzTm0yYmtNNWhGN1d1Y2RlYWlaNjJhTE9mdXJIc3A3U1lDSlpCRWNpWFYtNlpPTzFhRXVNTm0?oc=5",
+          "date": "2026-12-07",
+          "source": "Yahoo Finance",
+          "ko": "시티 애널리스트 목표가 20% 인하. 거버넌스 우려와 AI칩 수출 제한이 이유."
+        },
+        {
+          "title": "A Delayed 10-Q Filing Is Pushing NVDA Stock to a Death Cross on the Chart. How to Play Nvidia Here",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVkJTdzFzWnFhSTdzRHZLOTlrN1ZqM25OZGJPem9BeFdMeG9jbmdPUlNwb2l0dklSQ1F3RFVmTFVCSUJlQ3c2MXRkN3doOEItdGZURHBQS1RteWZXdXp6NG1uQ2lIcVNLTTdjMklTd3F1dFo1RzBkRllQZ1BsR2xOSHAzYnc1S3F5OU52TzctcUZyUzJPdDFyS2swU0RRd21GanBWeVdRV0d4VUR1TUlGRThTYWhtZ2RoYzZxM0UyOFFiSWZqcDZQMzkyZ2duM0JfaGV6a0hRNFo?oc=5",
+          "date": "2026-12-07",
+          "source": "Barchart.com",
+          "ko": "10-Q 연기로 엔비디아 차트가 데스크로스 진입. 기술적 약세 신호 발생."
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$55.64",
+      "change": "-2.87",
+      "changePct": "-4.91%",
+      "up": false,
+      "news": [
+        {
+          "title": "Intel: Inventory Doesn’t Lie And Points To Persisting PC Headwinds (NASDAQ:INTC)",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTkRHclJUR28zb2pGUW9JeExLbVlfeUZoNktJVEN1QmZ0NnZrdDJVa1YwSURjOWFXeHRXR1ZxNlA5RHRDM1BSakdNUTd5YjYteS05NENKbzFId2RvQTRPRHVzTGlYQkdSbUpTYUZnZC1mR3NlbF9kWThBV0pRMTRzZDJLQ0ZEMU9YWlBxSnhNbEN3QjNrU3ZfOVZiMF81eWNRMGJOZ203S1I?oc=5",
+          "date": "2026-12-07",
+          "source": "Seeking Alpha",
+          "ko": "인텔 재고 증가 추세. PC 경기 부진이 지속되고 있다는 신호."
+        }
+      ]
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$340.80",
+      "change": "-17.61",
+      "changePct": "-4.91%",
+      "up": false,
+      "news": [
+        {
+          "title": "TSMC Falls 4% on Nvidia’s Taiwan Shipment Review: Strategist Says Taiwan Is “In the Firing Line”",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWmdGbWYtTjRvd3ZDVFFmUVVTbHdRTF9yaWp0RjhITmRGWEwxWUdERHNuUkVVVUt4M0UtMm9adk9WOXAzSVJpQ25JTkdRUUdnNjNWMVl2Q3Ywd0JOaGdaRmpDV2p4cUNlcGtGQU5nSndZcUlHYThfN09Xb0w2ZnV0ZWNIeXduMGNNNGh1TFVqaFZXTDBtNGNMSl8ycnEzaVN3aDQ3VUtvcUhOb1FfR0IyTmxudWs4U0ha?oc=5",
+          "date": "2026-12-07",
+          "source": "TIKR.com",
+          "ko": "엔비디아의 대만 공급망 감시로 TSMC 하락. 타이완 반도체 업계가 감시 대상."
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$678.12",
+      "change": "-48.96",
+      "changePct": "-6.73%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$124.67",
+      "change": "-7.65",
+      "changePct": "-5.78%",
+      "up": false,
+      "news": [
+        {
+          "title": "SK Hynix Is Ending 24GB Phone Memory Chips in 2027 to Make More for AI",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS01yQnpQRVZmYVlQd1Z3dWJlSGFrZ05qanVrTU9abEJpQ2hKSFg0N1BOTVVaNnIzc3JVZmVfeHkybnc0RTJPMk1vVGp2NDBaVDVhZW5kcVRlQm9JSjlkLVI0WTdSb3RwVnBrTWVCTlYwbmJOc2dOd2Z5ODM5b1Jrcm0yM0hRcDBNMnRCdmJQLVRZZGNPNnFMcHBaRTBOaENQWGx1R25LNy16X1VneGE3d2d1b3E?oc=5",
+          "date": "2026-12-07",
+          "source": "24/7 Wall St.",
+          "ko": "SK하이닉스, 2027년 24GB 휴대폰 메모리칩 중단. AI 메모리 수요에 집중."
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$123.58",
+      "change": "-9.57",
+      "changePct": "-7.19%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$177.56",
+      "change": "-0.36",
+      "changePct": "-0.20%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$115.68",
+      "change": "-10.32",
+      "changePct": "-8.19%",
+      "up": false,
+      "news": [
+        {
+          "title": "Anthropic (ANT) Stock Falls 3% as CEO Dario Amodei Warns Against an AI Pause Without China",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOc3hXZE10WW41Ul9hcGNFV0hSSEZJeExsM25OdzBmbDFPNzFkT1Y0Y2dQa2hYSEdyaWxEdjQxQjJYSnRUYlQ1N2JleGQ5SnBjVWktVjAtX3RsV1ZSMElxTi03RjZJbXRCSkduZ3RPUVNJSEtZQkM2eXZIYVVNYnVOVHJ2Z3gtVWs0WFItZW5VMGY4a1d2STRENG1XZHZnY3V2LXgxdU9yczk5NzlfaTY5djdkOENFZmVa?oc=5",
+          "date": "2026-12-07",
+          "source": "TipRanks",
+          "ko": "앤트로픽 CEO, AI 중단 금지 경고. 중국 견제와 과도한 규제 우려 표명."
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$195.27",
+      "change": "-20.24",
+      "changePct": "-9.39%",
+      "up": false,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "Anthropic pays Harry Potter publisher Bloomsbury £7million for training its Claude AI model with pirated books without paying for content",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcU5mc0JlazNOd3VyTmx0LS1ZcG05b3ktbVVaczk4UU5yclNRTU1xaHEwbGY3eUJEMUNNTmFQRnZmVkFESVQ5Q291SDZpbE5UNWNTRm1md1ItQ2ZYaUFYNC1hSUFPZG9SUzRaVEhBTUhQYjBGekxKWGpCVjkzZ2ZsNmxHa0ZyNXI0R0o2R2tPb0gxazExeXVDQ3ktZ0JGUdIBowFBVV95cUxOQVdaOWRfVHhEdVNGZ2NrVHVqNnZPbzVTbmNiNHFpNlNIWGE1cUJQcmZrdXJVZWpRNFpjU29JR09Hd2djeTFyMUFTbmozWlJpVmdoV19mRU12dkx5NVRuM1JuSDBiSTBBeXZZNXN1SlFqX0tGQnJDV1ZoaFV0OWFwZXNIVEVOOHEzODBRMzZjUUdzWW5LbjFLT2VBenBCVllsYXNv?oc=5",
+      "date": "2026-12-07",
+      "source": "Daily Mail",
+      "ko": "앤트로픽, 저작권 소송으로 블룸즈베리에 720만 파운드 배상. 학습 데이터 무단 사용."
+    }
+  ],
+  "summary": "반도체 약세로 광폭락. 엔비디아 10-Q 연기와 공급망 감시, AI 수익성 의문이 센티먼트 악화.",
+  "generatedAt": "2026-12-08 06:31",
+  "date": "2026-12-08"
+}
