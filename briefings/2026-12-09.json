@@ -1,0 +1,197 @@
+{
+  "sessionDate": "2026-12-08",
+  "sessionDateLabel": "2026년 12월 8일(화) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,257.08",
+      "changePct": "+0.48%",
+      "up": true
+    },
+    {
+      "name": "나스닥종합",
+      "price": "24,026.11",
+      "changePct": "+0.84%",
+      "up": true
+    },
+    {
+      "name": "다우존스",
+      "price": "50,738.80",
+      "changePct": "+0.63%",
+      "up": true
+    }
+  ],
+  "news": [
+    {
+      "title": "Nvidia stock wavers after 4-day losing streak as Trump defends company, chip sector attempts rebound",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5",
+      "date": "2026-12-08",
+      "source": "Yahoo Finance",
+      "ko": "엔비디아 4일 연속 하락 후 반등 시도. 트럼프 대통령이 회사 지지 발언."
+    },
+    {
+      "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT05SQ2lCQXZRaEJjT2VzLWUxOFRkUnNfalh5V19yRF9Yc0JLSDFLNEhGNk1iN0VJYkl1VG8wMzRBVUs3WXE4ZE1PNk1zZW1xcENwMzhMdU93QmJ4MWc3TjctcnUxb0ZWUlgxZVU0TFQtYzVsd2V6dGhxa1M0NGp6LVBhMDZJTWvSAYwBQVVfeXFMT09saHlrZzBiZnpnM1kzSmhIRzdjaXk5LUZ4R1lBaWF5S3lBemx4Nk82dDljdFg3dVVMamREMElreng3cjB6TUZrc2M2cWJFeDkyUTRhTmZheFZCanhPaHVyVnhVeHlLNndLSGpXLWk2dmhCXzR1Ylh3MURGOHNWUUQ4OUh4V1k1a1EzT3U?oc=5",
+      "date": "2026-12-08",
+      "source": "CNBC",
+      "ko": "트럼프 전 대통령이 엔비디아 관련 주식으로 최대 1억4천만 달러 손실 경험."
+    },
+    {
+      "title": "The Federal Reserve could be the stock market's next big problem",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRU1nUUVpV0FYa0ZSYVYtZWtzdmViR1RncjZGNERzbE9sYkhzVi10cnJmcGNiSFhBNVpIQlpleG5semhnc2pZV3I1SEtfbU9GbTE0TXVzVFZid25JVGN1M3RGLU91N3dWMVVXNTNWLXZOeEhUV3lTNHRXSmwzSTZjZi1VQ05LWEV5NHhJdnh4Q1owRkhFNDN2N0lDSGFNVTN4TGdqckp2a293NFQzZHFxbXlCRG5pOGRERDJ5Sg?oc=5",
+      "date": "2026-12-08",
+      "source": "Yahoo Finance",
+      "ko": "연방준비제도가 주식시장의 다음 큰 위험 요인이 될 수 있다는 분석."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$129.86",
+      "change": "-1.01",
+      "changePct": "-0.77%",
+      "up": false,
+      "news": [
+        {
+          "title": "Nvidia Wavers As CEO Huang Heads For 'Classified' Testimony. Is Nvidia Stock A Buy Now?",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQVJKaHI2LThONVM2NnRhQ2xNclg5aWhNYXBFdTBhZEJoY1NkbkxlODhCaC1RUmVxR0RldzczSG84ZE5lZExMNHdROEVnR3pmOTJ5bHZRaXVvOFRhTk9EcGozQnA0VGY5YjV2SDZpUDN5TFRQNFZwTFVEbTJ2RXVoX193bnFZaGNO?oc=5",
+          "date": "2026-12-08",
+          "source": "Investor's Business Daily",
+          "ko": "엔비디아 CEO 황젠순 기밀 증언 예정. 주가 약세 지속 중."
+        },
+        {
+          "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPelV2V1kycTBZRFpHMEJlczhvMTVhZEd3d0hURzJHYUlMRmRTbHRkaVVTQnh6LWtJTEtTVDJpWnA3WEd5VFlDZXN1WDZibDMwZWFxeDJxOWFpVUNmTTRqanpPeVdQTURDN2JRX1VhS2xxcUdicG1JWFE5WmpvQW1fUlN6dlpzeU9r?oc=5",
+          "date": "2026-12-08",
+          "source": "Investor's Business Daily",
+          "ko": "중국 반도체 밀수 기소가 엔비디아 주가에 부담."
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$55.35",
+      "change": "-0.29",
+      "changePct": "-0.52%",
+      "up": false,
+      "news": [
+        {
+          "title": "Intel Stock (NASDAQ:INTC) Slips as New AI Strategy Takes Shape: Inference over Training",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTUdCSEJDVTFpX0I3Sjl1SmthczI5V0wwa2VuZzl0NXpLeElra0VJYmxMaGt4cjZqOURqTlVWdkFvZmRMX2F3dFBTZXhKNkJpZXduXzNhZlZPM3FOaDhwcnBFeDRMZ2RpbXpodHdnR0FWTFRQa1JYZ0t1VlZiamsyV09ucDdyRnMycTBiVmY0V0cyNnRoM1JPMGdKX0RpV0trNmVHT3k0SC1TQ25GdkFzdlZVYw?oc=5",
+          "date": "2026-12-08",
+          "source": "TipRanks",
+          "ko": "인텔의 새로운 AI 전략은 학습 중심에서 추론 중심으로 전환."
+        }
+      ]
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$337.64",
+      "change": "-3.16",
+      "changePct": "-0.93%",
+      "up": false,
+      "news": [
+        {
+          "title": "TSMC Stocks Fall 4.91% as Nvidia's Taiwan Shipment Review Sinks the Taiex 5.07%",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeE5CVHN3MFJFeXp3Z0xIM2ktU01rckpXNm5OWDYyYThodEFzano2WDU0dlJlWmtBWjNaMTM2ajNiWXFxWE5qWmhiUzdnWVRUVXA3OXRmazgwUDIwdTVsajUwQWhDVVJuaFlWaXJsWkxWeEhaanZzRlZwRUM5cVdtWmZYWXVZUTROdkliOHVWTUxxZERvOHpXOFd6RTR4MFlZLWxUSHZ2TGUzTTYxOXlfczdSSl9VaWhZTGZNZkVhdmd1Nlc5NEJSMk5UcGhhc1RpREZz?oc=5",
+          "date": "2026-12-08",
+          "source": "TradingView",
+          "ko": "TSMC 4.91% 하락. 엔비디아 대만 반도체 출하 검토로 대만지수 5.07% 급락."
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$665.15",
+      "change": "-12.97",
+      "changePct": "-1.91%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$127.75",
+      "change": "+3.08",
+      "changePct": "+2.47%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$124.99",
+      "change": "+1.41",
+      "changePct": "+1.14%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$184.42",
+      "change": "+6.86",
+      "changePct": "+3.86%",
+      "up": true,
+      "news": [
+        {
+          "title": "Palantir Technologies (PLTR) Eyes $1 Billion Ukraine Defense Funding Lead Role",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ1RkYlZodXhQaUZQc2dUM0MxR0llME81dDZxSC1RSjh0UVVhbjhwOURjcHdJc3RuUXZ5YnFRM19kelBKUEpzRU45LWFCNGY0ZGZHaUVxV2VOVjJCaTVzSDZDTTgxeVJkdjlNYi0tblloeHpvcmR0V09yb2NEZHpLUkhwYWVqYkhMVnlFZmVIdUlZandKRjI1amxfdHh0cmM?oc=5",
+          "date": "2026-12-08",
+          "source": "Yahoo Finance",
+          "ko": "팔란티어가 우크라이나 방위 자금 10억 달러 사업의 주도권 추진 중."
+        },
+        {
+          "title": "This Is Why Palantir Stock Could Easily Retest $200 Before the Year Ends",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOSldhTWZSS0JzUklleWV5eUttQlBTOHpEUnB1WWNJbndaajkxcUVwdFF5dlZ3elRaNnE2T09ZQlhPTjZRVkh4NUFGMFVfelZDWGRHYk5pRk1RX2F0RlBsYWwwVEJCTl92UWR4R3JRTllNRVFuZFN5S2M4bXNlbFRwU01ka2xjMGp2TmFMajBQN0RfZ045UGt0dTNhZnd2TFgtNTByRm5ZZW8xUTNuWTBORUtjemVCdw?oc=5",
+          "date": "2026-12-08",
+          "source": "Barchart.com",
+          "ko": "팔란티어 주가가 연말까지 200달러를 재시험할 가능성 제시."
+        }
+      ]
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$116.80",
+      "change": "+1.12",
+      "changePct": "+0.97%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$188.74",
+      "change": "-6.53",
+      "changePct": "-3.34%",
+      "up": false,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5",
+      "date": "2026-12-08",
+      "source": "CNBC",
+      "ko": "앤트로픽, Claude AI를 암호화폐 해독에 사용하지 못하도록 제한."
+    },
+    {
+      "company": "Anthropic",
+      "title": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE14aGhyVDRxSWljajRxMTA5d1F6WVktcXB0TVBQcVExSFl6RUVPTGk4TmJnWngybXBXQmE4M1dzNlZVREU1LVZuZDNCaWtCM2xXSWtMWTVrYU9nM18wSE5FMHdNelBUUG5TTGNNUGdnU3JhSUI2NEl4Tg?oc=5",
+      "date": "2026-12-07",
+      "source": "The New York Times",
+      "ko": "NSA, AI가 디지털 보안의 필수 도구를 위협할 수 있다고 우려."
+    }
+  ],
+  "summary": "반도체 약세 속 지수는 소폭 상승. 엔비디아 규제 리스크와 메모리칩 약세가 부담.",
+  "generatedAt": "2026-12-09 06:30",
+  "date": "2026-12-09"
+}
