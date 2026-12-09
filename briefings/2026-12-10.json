@@ -1,0 +1,183 @@
+{
+  "sessionDate": "2026-12-09",
+  "sessionDateLabel": "2026년 12월 9일(수) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,258.07",
+      "changePct": "+0.01%",
+      "up": true
+    },
+    {
+      "name": "나스닥종합",
+      "price": "24,063.38",
+      "changePct": "+0.16%",
+      "up": true
+    },
+    {
+      "name": "다우존스",
+      "price": "50,735.17",
+      "changePct": "-0.01%",
+      "up": false
+    }
+  ],
+  "news": [
+    {
+      "title": "The AI Drag on the Stock Market Is Even Worse Than It Looks",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0l5eExyR3lMZ0NYLXp0eUhydFF4RE9LY1YzRWVfLVA0bEJuRDFWU0x6Q1FvZ2VzX0U1a2lETk9HY3hueUhwZzhoS1dEWHRpVy1RNHBkYmF3VVEwcVlzMzlhS0JfeGdWdmV3SUN4YmNfckRVaUdpa2tGcjFfWUxEdFR5b1NDTGRNOERVNFBqRXN5N1B0el9lWDRaWjd6X3pDU0RsOTh3?oc=5",
+      "date": "2026-12-09",
+      "source": "WSJ",
+      "ko": "AI 관련 종목의 주가 약세가 시장 전체 낙폭보다 더 큼을 시사하는 분석"
+    },
+    {
+      "title": "S&P 500 Falls Before Fed Despite Nvidia’s Rebound: Markets Wrap",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+      "date": "2026-12-09",
+      "source": "Bloomberg",
+      "ko": "연방준비제도 금리 결정 앞두고 S&P 500이 하락했으나 엔비디아는 반등"
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$132.82",
+      "change": "+2.96",
+      "changePct": "+2.28%",
+      "up": true,
+      "news": [
+        {
+          "title": "Nvidia’s Missing 10-Q: What’s Behind the Delay and What It Means for NVDA Stock",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc21wMWl0Y3BQUUtHYk94V0pScGdveGdGcXBWRnpFZDI0VDk3M2Naa1dOVllfc2taNEcwN25hVmprclhzZEUteXplUDR0MUpSdjNJd0NBa0ZjN1RDcENlcUNDd1VWLTZjRG1NUFQ3QW1SQmN6LTBhcER2amx5WEJvdmxlMG5oSVdLZjhRUXRBeUhlZVFYUFc2YW1wY0JIaUw3ZVUtaFA2MDdRVTc3d2dyZnJHeWtrbWVFTHlNeQ?oc=5",
+          "date": "2026-12-09",
+          "source": "Barchart.com",
+          "ko": "엔비디아의 10-Q 보고서 지연이 주가에 미치는 영향 분석"
+        },
+        {
+          "title": "China Chip-Smuggling Indictments Weigh On Nvidia Stock",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPelV2V1kycTBZRFpHMEJlczhvMTVhZEd3d0hURzJHYUlMRmRTbHRkaVVTQnh6LWtJTEtTVDJpWnA3WEd5VFlDZXN1WDZibDMwZWFxeDJxOWFpVUNmTTRqanpPeVdQTURDN2JRX1VhS2xxcUdicG1JWFE5WmpvQW1fUlN6dlpzeU9r?oc=5",
+          "date": "2026-12-08",
+          "source": "Investor's Business Daily",
+          "ko": "중국 칩 밀수 혐의로 엔비디아 주가 약세 가중"
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$57.55",
+      "change": "+2.20",
+      "changePct": "+3.97%",
+      "up": true,
+      "news": [
+        {
+          "title": "INTC Stock Slides Overnight: Intel Sees Nvidia Taking AI Server CPU Share — But Bets AI Agents Could Double Its Opportunity",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSTNDQkpRcEJibVNnQWMtajhNc3Q5WHgxQW5YR2xTWlpwUjlMYzBrRkQ2djhwZHl1MkNZeXNRS2pOQ2o2Q25fWkRIT2ZLUHV2bnliQm1KT09mWlJyYVpHaEV0VklXeUdja1pkSjRGV0VWOVNIbTB6SFRBMjVOenhPNW1fVkwtQ2MxSE1fd0RUX3FaLWhDYlhaWVhNdWRDZFE?oc=5",
+          "date": "2026-12-09",
+          "source": "Yahoo Finance",
+          "ko": "인텔이 AI 서버 CPU 시장에서 엔비디아에 점유율을 빼앗기고 있지만 AI 에이전트가 기회 창출 가능성 제시"
+        }
+      ]
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$341.43",
+      "change": "+3.79",
+      "changePct": "+1.12%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$739.08",
+      "change": "+74.03",
+      "changePct": "+11.13%",
+      "up": true,
+      "news": [
+        {
+          "title": "Micron Stock (MU) Jumps Nearly 10% as CHIPS Act Buyback Limits Expire Ahead of Earnings",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSmJsbmVEcjVQdXdOajV6bkpWY3I5cW5zU0tIQzA1RDU5SVczVkVBZk9XclNZWWxkX3BWZklTb2ppUkJIS3B5NjZKXzdseVFSQnpNV2pxYl9xbWpSdDIzQnJDU1JCTnU4X2FkZ1c2ZXdRU05oQl9MSnNPcWVTbkVrZll6cllJN2F5ZG1hUGxaemVUQlY3Z2NlcmE3Y0tjZGNtTTJKMmRzYkdJd2oxQWZRaUVBNE8?oc=5",
+          "date": "2026-12-09",
+          "source": "TipRanks",
+          "ko": "마이크론의 주식매입 제한 만료로 대량 현금 투입 가능성이 주가 지지 요인"
+        }
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$133.79",
+      "change": "+6.04",
+      "changePct": "+4.73%",
+      "up": true,
+      "news": [
+        {
+          "title": "The AI memory chip shortage has pushed up prices from PCs to cars",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMUFmb0dybmdjSGJyUnozd0JIak1VbXhveG1LWDJ2aXN1WUJJQ09tTTlJX2ZlTkF1M2s5Qkc2QmtfQXhHSFl5SW9JYXIyaHhZclZCSkcxczRqM0JnbjNZbjlNclUtUUlHbkh1RlgxR0dKZ0MzQnBUS3ppUkZ4bndDTmNXVjNfTWs?oc=5",
+          "date": "2026-12-09",
+          "source": "qz.com",
+          "ko": "AI 메모리칩 부족으로 PC부터 자동차까지 가격 상승 현상 확산"
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$129.74",
+      "change": "+4.75",
+      "changePct": "+3.80%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$188.41",
+      "change": "+3.99",
+      "changePct": "+2.16%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$118.47",
+      "change": "+1.67",
+      "changePct": "+1.43%",
+      "up": true,
+      "news": [
+        {
+          "title": "Anthropic Will Join the Nasdaq-100 on Dec. 21. History Says This Is What Happens to Stocks Before Index Inclusion.",
+          "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPQjB5QXhGNGNaZ3pCSGNTR0FDdVVfVmZrZm42VnE5TkVSbERnNno3UlRSdWpwYzZ4VER0Y3d5RVpLR1poWkJzVmxpbjB3VUlNYTJ0dHdwSm01MjZTQU54bHYyN3RXRnlRY2VqMlM2NzhOQ1BMeWdYWl91UlF5V21wMEN5bU92bk5odkItdVJuNVBHN19qR0dxX05LRm1BQm53T3lSbmtnUlotWFh2ZTlScWVKV0g5cHJsa1BXcmtKa1JXSXRETDBMMnBFUXJnZlZBeUs0NzZBNG00TUNlYUFSYTRMREtGWERWZ0E?oc=5",
+          "date": "2026-12-09",
+          "source": "The Motley Fool",
+          "ko": "앤트로픽이 나스닥-100 지수에 편입 예정되면서 역사적 사례상 긍정 신호"
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$193.59",
+      "change": "+4.85",
+      "changePct": "+2.57%",
+      "up": true,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
+      "date": "2026-12-09",
+      "source": "WSJ",
+      "ko": "저가 중국 AI 모델의 성능 향상이 오픈AI와 앤트로픽 등에 위협으로 작용"
+    }
+  ],
+  "summary": "반도체주가 강세를 보이면서 나스닥이 소폭 상승했으나, 엔비디아의 10-Q 지연과 중국 칩 밀수 혐의가 부담으로 작용했다.",
+  "generatedAt": "2026-12-10 06:31",
+  "date": "2026-12-10"
+}
