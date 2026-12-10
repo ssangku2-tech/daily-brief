@@ -1,0 +1,198 @@
+{
+  "sessionDate": "2026-12-10",
+  "sessionDateLabel": "2026년 12월 10일(목) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,046.57",
+      "changePct": "-2.91%",
+      "up": false
+    },
+    {
+      "name": "나스닥종합",
+      "price": "23,334.34",
+      "changePct": "-3.03%",
+      "up": false
+    },
+    {
+      "name": "다우존스",
+      "price": "49,148.59",
+      "changePct": "-3.13%",
+      "up": false
+    }
+  ],
+  "news": [
+    {
+      "title": "How the Fed just crushed the stock market",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObm5QbUVfUmJHeWo1b0JsMVdrVGVOSHNQMkF4UHhuRjlmMGZ4ZmoyZ09ubFdsdzJfd0paLVBBVHI5WWNPRk9RYTVNT2s1YVBNWUFYUXhEaHo0X1N4VFllOWZuaUtfMUhNZ3hhTXlSWnlXeVpqbnVPemhyelNCWEYycWZ3YWVNTWRpa3NRaWVTcHlfaEVWSm94VFRIWFRWTzA?oc=5",
+      "date": "2026-12-10",
+      "source": "Yahoo Finance",
+      "ko": "연준의 금리 정책이 주식시장 하락의 주요 원인"
+    },
+    {
+      "title": "Stock Market Midday, Dec. 10: Markets Slide on Inflation Data and Caterpillar Falls 6%",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMVBXX3plLUxzRVl6SXRvY1ZJd2JsTkx4MTVDWlBLdl9kM3hNSXdndmphOE4yNXVGMDYxNHFGU21OczBqaG40RWExanVMaWtsYVFjM2ZXZ3hCWXp4SnR5R1A0NGlRRC1iektaVl9fYnVWUnVXekFvS21pZHIxRlR4UWFyMjltVWNZQ255TEFMSE01ZGx0MU1EUXdBN2JObEJ1S1h0MGZxRW9sdW9ZMVR3ZQ?oc=5",
+      "date": "2026-12-10",
+      "source": "Nasdaq",
+      "ko": "인플레이션 데이터와 개별 종목 부진으로 시장 중반 약세 지속"
+    },
+    {
+      "title": "Wall St tumbles almost 3% as AI fears jolt tech, more rate hikes seen",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+      "date": "2026-12-10",
+      "source": "Reuters",
+      "ko": "AI 불안감과 추가 금리 인상 전망으로 기술주 중심 낙폭"
+    },
+    {
+      "title": "Stock market sell-off wipes $1.5 trillion off Wall Street as Nvidia sinks to November low",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQckNmRHB3c2p3YzNfdHg4Q2NWUVRXZml6MHg4dFRTMGxXYi1FQ1NNeHhWY2VLamx0ZUFua0lDalNjZGJuSFZKM1QzMXpXb2NXVWlxcktBRENrQl92N3RtQUVjM01kcGpKNF81Y0ozYUZ5d1RkRzRZRmo0cDN6TVFianNzRGZpRHJaeDRlbkNjcDJZSFRpb0o0Tzhwc0dsQTdJejkxbnJFYnNiRHJaQkNTUGphbnJVNkVjVmwtRDZfVXoySWI4Y2JjSkJjNFhTSjRtR2pjNXp5SVlsOHpM?oc=5",
+      "date": "2026-12-10",
+      "source": "Yahoo Finance",
+      "ko": "엔비디아 급락으로 월가에서 1.5조 달러 규모 손실 발생"
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$125.57",
+      "change": "-7.25",
+      "changePct": "-5.46%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$53.28",
+      "change": "-4.27",
+      "changePct": "-7.42%",
+      "up": false,
+      "news": [
+        {
+          "title": "Intel Stock Keeps Falling. Weak PC Demand Are Taking a Toll",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQUHlEYXpXbnFXci1pQVMzdUpMcllKT09iU3praWsxd1U4dFF2d2lPMDdmTnNQMENaR1I5N2dJM3ZNN2ZEUjRQZ3RlRVBXUTlXcmdjQ1VuOFE2dnlSU2QtREgxUV9QVXlNX0lmNzNGV0p3VzVGVjRWR3BPQnFoLVp4RmxabXpyRjhtN2V6b0FmNHlIZ09fQU5qSk9vNy1odklncE10dGZ4VEdBNi1YS0QwWmtORXczWmNvd3c?oc=5",
+          "date": "2026-12-10",
+          "source": "TradingView",
+          "ko": "PC 수요 부진이 인텔 연속 하락의 배경"
+        }
+      ]
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$324.26",
+      "change": "-16.11",
+      "changePct": "-4.73%",
+      "up": false,
+      "news": [
+        {
+          "title": "TSMC: What A 50% Nvidia Cut Would Really Do To The Stock (NYSE:TSM)",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPY3NHNGZrbm1BVkxsVEVpcHZMeWZRa0hiMUs3dWVXUWdnSzNmX3pRMHVPX3ZieWxRYXpLMTduR0ttSmlEVFFnZzJYOGFNUGgtR3JlU1VwZ3h6XzNOSWdGMDJHSHgtX2U0a0pyaDdhT280N3Rob044NmFjR3pLNmZ5d3hQN1BxY1NqX2wwZDFsOExNRExMOUU2VzQwT3BfQjNDM3prbnRR?oc=5",
+          "date": "2026-12-10",
+          "source": "Seeking Alpha",
+          "ko": "엔비디아 고객 감소 시나리오가 TSMC 주가에 미칠 영향 분석"
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$709.77",
+      "change": "-29.31",
+      "changePct": "-3.97%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$124.62",
+      "change": "-9.17",
+      "changePct": "-6.85%",
+      "up": false,
+      "news": [
+        {
+          "title": "South Korea's SK Hynix considers chip back-end processing facility in Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRk9KSndGV2thX1MxWWZBMEhHNmM3Q0UyZ1FUTU1GNTdFc1pwaFRiUXliRTNHTVdTd2F1Y0xBNkpGbzBvMnh4U1YxdFZIUGlEUHU5UXdKdmhpVUd0Mm1wQkx0Q0dWYkEzcjhfXzZzMkdNV19ySVRlcjNKTk8xVzdUTFlUaFhyaWZkZmlZWWRyMmc5OE5NVmdFS0Q4WjdSWnZrMHI3aHRDN18xcVo2VGpLV05wZFN5cHlXTENJOTJJZlpVb2RUeUtkeA?oc=5",
+          "date": "2026-12-10",
+          "source": "Reuters",
+          "ko": "SK하이닉스, 말레이시아에 메모리 반도체 후공정 시설 추진"
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$121.44",
+      "change": "-8.30",
+      "changePct": "-6.40%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$180.87",
+      "change": "-7.54",
+      "changePct": "-4.00%",
+      "up": false,
+      "news": [
+        {
+          "title": "Palantir Expands 'Sovereign AI' Strategy As Anthropic, OpenAI Competition Grows",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVWxPNFpyN3Fyek5VNXJxdlkyMUhVb0ppOTM2eVVLTHdCUTVYdldQMGZjQ2VGWkM0SGQtY2kzaTI2SHl1OUxRU3pteGR0S21fLUZ5c1hOMl9kWGdESTZnbTdxOE1KSERKajE0b285UHRNUVBwN2NVcHJTTWFKUXBUX1FXTzd4bmE3aVZfTk1Ec3NFdEsxekE?oc=5",
+          "date": "2026-12-10",
+          "source": "Investor's Business Daily",
+          "ko": "팔란티어, 소버린 AI 전략으로 경쟁사와의 차별화 추진"
+        }
+      ]
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$116.20",
+      "change": "-2.27",
+      "changePct": "-1.92%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$180.31",
+      "change": "-13.28",
+      "changePct": "-6.86%",
+      "up": false,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5",
+      "date": "2026-12-10",
+      "source": "WSJ",
+      "ko": "엔비디아 지원 Nscale, 자금 부족으로 앤트로픽 데이터센터 공사 중단"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Nvidia-backed Nscale halts work on Anthropic data center over funding crunch",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMFdwQ1hZNjZFSll1OGNwYk90MmV5YnRPX25YMkJjTG5EWXdQSjdqekJocWQwS2ZYbXJVUHN5bXdla1dlbkdBOVdmd0tfSWU2a2tHeEJvMHdPQUM0bHVmajJEQXB6NjlaVUpJb1BoaGh1RF9TU3Y5MkxJazhpcTlNVThxSXV1eUc5LUVnSWQyZ1NkWXJfZmFOWWR5WlhqWVg4R2pxU01KNWctZ2JaYnAxMmppTmZTVFhDN2ZNNw?oc=5",
+      "date": "2026-12-10",
+      "source": "Reuters",
+      "ko": "Nscale의 자금 경색으로 앤트로픽 45억 달러 프로젝트 차질"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Open-Source Models Went “From 10% of Tokens to 80% of Tokens,” per a Top Investor. Bad News for Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWtSY2JTRU5ldWwwUGNYUjFXMXlLcmtGb3FmQXpkY08yMnNBcV9hR1pVMkRvdmVEUlRpeDdpdHBGWWVMcXIza29wVkRkZUd1azZjWXhiaFY0NVREWTdkM1h6T3ZUUUNpM0JYM2pORWxra0JMU0hscW8xZHhJZUhHcFNENjZIck9oVkxlNHl4SU1mQURM?oc=5",
+      "date": "2026-12-10",
+      "source": "Yahoo Finance",
+      "ko": "오픈소스 AI 모델 사용량 급증이 앤트로픽에 위협으로 작용"
+    }
+  ],
+  "summary": "연방준비제도의 금리 인상과 인플레이션 우려로 전 시장이 급락하며 반도체주가 큰 낙폭을 기록했다.",
+  "generatedAt": "2026-12-11 06:30",
+  "date": "2026-12-11"
+}
