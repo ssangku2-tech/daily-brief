@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-12",
+  "generatedAt": "2026-12-12 06:01",
+  "events": [
+    {
+      "title": "아버지 생신",
+      "start": "2026-12-12T08:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1197,
+  "importantMails": [
+    {
+      "from": "Google <no-reply@accounts.google.com>",
+      "subject": "보안 알림",
+      "summary": "계정 보안 관련 알림"
+    },
+    {
+      "from": "Notion Team <notify@updates.notion.com>",
+      "subject": "새 기기로 계정에 로그인했습니다.",
+      "summary": "새 기기에서 계정 로그인 감지"
+    },
+    {
+      "from": "Claude Team <no-reply@email.claude.com>",
+      "subject": "We're updating our Anthropic Usage Policy",
+      "summary": "Claude 서비스 정책 업데이트 안내"
+    },
+    {
+      "from": "열린데이터광장 <opendata@seoul.go.kr>",
+      "subject": "DB 서버 교체 작업으로 인한 서울 열린데이터광장 서비스 일시 중단 안내(2026. 12. 22.)",
+      "summary": "서울 열린데이터광장 서비스 일시 중단 예정"
+    }
+  ]
+}
