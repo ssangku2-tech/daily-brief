@@ -1,0 +1,181 @@
+{
+  "sessionDate": "2026-12-11",
+  "sessionDateLabel": "2026년 12월 11일(금) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,066.17",
+      "changePct": "+0.28%",
+      "up": true
+    },
+    {
+      "name": "나스닥종합",
+      "price": "23,587.96",
+      "changePct": "+1.09%",
+      "up": true
+    },
+    {
+      "name": "다우존스",
+      "price": "48,993.88",
+      "changePct": "-0.31%",
+      "up": false
+    }
+  ],
+  "news": [
+    {
+      "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1JMVMyeEQwYW5UX3RFRzUtZFJhSnE1MTV0OVhPSlJ2T08zNm1FMHBsMVZrQ0NqUUVITlE3bjFHZ2l0dUliUHZCLVlGR3NjSXRoUzRoc1hPUE9SeUFERE5JN2dMQjdlOE1mLUNUc0ljOTVucjVaUXc2YtIBfkFVX3lxTE00ZThYVHY3SFlHWE1uTTdUdHJoc29mN3VOVElfc09HOVl5MENmREY2VW5jeFE1X0RyUVcwQ2pwT2JTSWpVWlhZckNaVlhjOHBvTHJLcnY3aFhyaGNVVmNmZUNyM2RPSUtZR2hzT2N3WkFZdDhZbzg3Tk5XZkE1QQ?oc=5",
+      "date": "2026-12-13",
+      "source": "CNBC",
+      "ko": "헤지펀드들이 2026년 주식시장의 급격한 위험 재평가를 시사하는 신호를 보냈다."
+    },
+    {
+      "title": "4 big things we're watching in the stock market this week",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVkxKemFjemZ5MUdnMUNlLVh3ZDRrdXgxWFl3eUZuYzM1bEx3NkFXRU95MkVOa05RUXpwZV9mMjg4TkpKT3FJeUNqQ2R4ZXhCMU1WVWxDR1NxWWt3V3dCNUM2X0VLdWpmbVkzY0c0aTY5NHg3RlgyMDc0NTN3VllHRTAteWJ0R21HajVnbGo0TFZaN2MwN1FoR0RuQnNkTmE1ZG5lOVp2eXpSbDQ?oc=5",
+      "date": "2026-12-13",
+      "source": "CNBC",
+      "ko": "이번 주 주식시장에서 주목할 4가지 주요 사항을 정리했다."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$127.53",
+      "change": "+1.96",
+      "changePct": "+1.56%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$54.65",
+      "change": "+1.37",
+      "changePct": "+2.57%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$330.97",
+      "change": "+6.71",
+      "changePct": "+2.07%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$756.75",
+      "change": "+46.98",
+      "changePct": "+6.62%",
+      "up": true,
+      "news": [
+        {
+          "title": "Micron Technology climbs 7% as semiconductor stocks move higher (MU:NASDAQ)",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcFE4ZkVhSTdyZGtuSFZWMGlRelFwYlJfeVhBelFiYi1LUF9ndUJ0NGtxdmhXOXVac1FXME92X2VVQnJES0pVejNQVHZCTjBkNlUyTjhRNk0zSk9MRWZUWjZvdmR5SHB6Z09TaXVYV0pfbmttNEhVWVhRamtYZjhnUm1DMk5BNC1wQkp0ZjVPdWVCZFpZTXpUZTlaZjdGdk15ZWZJd2I4YXB5QXlH?oc=5",
+          "date": "2026-12-11",
+          "source": "Seeking Alpha",
+          "ko": "반도체주 반등 속에 마이크론 기술이 7% 올랐다."
+        },
+        {
+          "title": "Micron Price Forecast: Options Traders Brace for a Big Swing in MU Stock After December 17 Earnings",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN05lRC13VkRaVjVSYlp4ZENBUmhJZExPOXdybV9pY1ItYWY2RWpacE9KQ1dnWlpEUFdfeFhnVzd2elFZXzdOYVNsUzNXdG1FUnFxM2tzLTh1UnI2cEFwZHdtTXg4SGtTQTh0UlRqQzNqVVFlX1RHLVUxRXBuWnZrT1JqdFlmMUFjU2VDV29OamJQMlI0RFNGbVlyOTMweG1HbUVGVlp4eHUyc0tDV0JmYTIzczlJZlFfOHI3SFJzSVQxSHhadS0w?oc=5",
+          "date": "2026-12-11",
+          "source": "TipRanks",
+          "ko": "옵션 거래자들이 12월 17일 마이크론 실적 발표 후 큰 주가 변동에 대비하고 있다."
+        }
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$128.85",
+      "change": "+4.23",
+      "changePct": "+3.39%",
+      "up": true,
+      "news": [
+        {
+          "title": "SK Group chairman sees robust memory chip demand backed by AI agents, humanoid robots",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNUHByVHlZaGtoTEM3bmd3cWF4Nk0xMXJSSm1zTEpuV2g1YVp3dTdSMWMza2NRNWtFTmw4eWt2UUpGWm9TelN6VzItMDNLQUNvcTZZVXNuakxBWDNKcmJpUkR3Ny1JRm9maDNFLXBkUHN1UHhLUHAxRG91WjVfVTJYNVlBTFZOcElJVlJnVlhyaHF4UFJ5eDE2M1NOREF1ampPVmEzZlBvM2lLR2tHTFlBbFFQZ2JqZw?oc=5",
+          "date": "2026-12-11",
+          "source": "WTVB",
+          "ko": "SK그룹 회장이 AI 에이전트와 휴머노이드 로봇 수요에 힘입은 메모리칩 수요 견조를 전망했다."
+        },
+        {
+          "title": "SK hynix to build memory chip packaging plant in Malaysia",
+          "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBNVUhZdUdId0RueG1mc2h2My0xcmZEaFhSc3l1R1k3bDkxTzkzS2wySDJCVFZFMjdfZ3Fnd3pvbUc0a0JkS3JMbXlabjZtc1pXTUJYQ3drSQ?oc=5",
+          "date": "2026-12-11",
+          "source": "The Korea Herald",
+          "ko": "SK하이닉스가 말레이시아에 메모리칩 패키징 공장을 건설한다."
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$128.85",
+      "change": "+7.41",
+      "changePct": "+6.10%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$179.83",
+      "change": "-1.04",
+      "changePct": "-0.57%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$121.64",
+      "change": "+5.44",
+      "changePct": "+4.68%",
+      "up": true,
+      "news": [
+        {
+          "title": "Anthropic Set for Wall Street’s Verdict as Post-IPO Doubts Fade",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSURzZG1iUFp1SjdrMWVpaDg5WUJ6bEptSjVZZFItcm5fTWozWFA1ZG05aDVCOTh0RE9oQVdWR0Z2Rk1JVDlvcDdCOG5vck5ZcGYyQkJUZm1KV013aVBBRzRxbHJ2Mm0zQmpmM3hXNUg5UVVIZWdrZElRZjR4VE9Oa0tLa2Q3MDNuMW9haV9Calp3RnZCamJKel9FTkZiREZJS2VjdmM2a19QWDU5Ulc5NzdPei13V0d2YTVzOUNB?oc=5",
+          "date": "2026-12-11",
+          "source": "Bloomberg.com",
+          "ko": "앤트로픽의 IPO 이후 의구심이 사라지면서 월스트리트의 평가를 기다리고 있다."
+        },
+        {
+          "title": "Anthropic to join Nasdaq 100 effective Dec. 21; CoreWeave to exit",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPN2J4M04zejVlcXJGVDFfWFJiT28tVzdEQmpUYUY5djdkdUVtVmhuOHdLRllXbUVoa3BNT2tqd1ItUG04S0FPNXBjNThyc0RQcFJxUlJtYWwtdnpvcTdieEZwcGU3Rk53WHlOQnh5UHdOQjJnWE1VdjNwRVVZVzEtNHZzaTg?oc=5",
+          "date": "2026-12-12",
+          "source": "Seeking Alpha",
+          "ko": "앤트로픽이 12월 21일부터 나스닥-100 지수에 편입된다."
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$175.94",
+      "change": "-4.37",
+      "changePct": "-2.42%",
+      "up": false,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YNk1iM0VJb2dQTXN2MFhQRlp5QTdWNDEwUFVJRS1nRWJvcU5pV1BGVkZKVWxPc1BzMTQ2WXNkUDdpS1BRWE9JZzc2YTJGVGRRMDIyZzZvY1dzSnF4YjUtYU4wemZuZVRKaWtIdVVhTXpkRVhTUV9UVNIBfkFVX3lxTE9Ic01TRUJKcWNuVXFBNzZqVmRiTkxMMlgwQndNc0tQZGVRV1NCalJraWxlT0VuMGFSN24wQnQwbWNJSE41aTVKZEdGS0JvRk0zMmxrX0tHTzdwQ3ZET2FJOTFXUE5SWnZOUjZtdFgxVTFMbXAtVTJGek9HeWxFUQ?oc=5",
+      "date": "2026-12-13",
+      "source": "CNBC",
+      "ko": "앤트로픽 CEO가 AI 기술의 '예측 불가능성'에 우려를 표명하며 업계 리더들의 깊은 관심을 촉구했다."
+    }
+  ],
+  "summary": "반도체주가 강세를 보인 가운데 나스닥이 1% 이상 올랐고, 2027년 시장 전망에 대한 논의가 집중됐다.",
+  "generatedAt": "2026-12-14 06:30",
+  "date": "2026-12-14"
+}
