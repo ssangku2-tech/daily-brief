@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-15 06:01",
+  "events": [
+    {
+      "title": "가고시마",
+      "start": "2026-12-15T08:00:00+09:00",
+      "allDay": false,
+      "location": "더 펄스 기리시마 (The Pulse Kirishima)"
+    },
+    {
+      "title": "이스타 ZE651 인천→가고시마",
+      "start": "2026-12-15T15:35:00+09:00",
+      "allDay": false,
+      "location": "인천국제공항 T1 → 가고시마공항 국제선"
+    },
+    {
+      "title": "08:17 다카치호 CC",
+      "start": "2026-12-16T08:00:00+09:00",
+      "allDay": false,
+      "location": "다카치호 컨트리클럽 (Takachiho Country Club)"
+    }
+  ],
+  "unreadCount": 1204,
+  "importantMails": [
+    {
+      "from": "Apple Developer <developer@insideapple.apple.com>",
+      "subject": "Hello Developer: 에이전틱 코딩 실습(1편)",
+      "summary": "Apple 개발자 교육 콘텐츠 제공"
+    },
+    {
+      "from": "Notion Team <notify@updates.notion.com>",
+      "subject": "새 기기로 계정에 로그인했습니다.",
+      "summary": "Notion 계정에 새로운 기기에서 로그인됨"
+    }
+  ]
+}
