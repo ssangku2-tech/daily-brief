@@ -1,0 +1,275 @@
+{
+  "sessionDate": "2026-12-14",
+  "sessionDateLabel": "2026년 12월 14일(월) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "6,984.58",
+      "changePct": "-1.15%",
+      "up": false
+    },
+    {
+      "name": "나스닥종합",
+      "price": "23,308.75",
+      "changePct": "-1.18%",
+      "up": false
+    },
+    {
+      "name": "다우존스",
+      "price": "48,499.55",
+      "changePct": "-1.01%",
+      "up": false
+    }
+  ],
+  "news": [
+    {
+      "title": "If This Correction Turns Into a Stock Market Crash, Warren Buffett Said This Is the 1 Move Every Investor Should Make First",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaGluS2k2MUFlS0pTNTFPb1hQcXpiRHZjbWNlX2tDNmlnNTdxYmVhUHhDb2RiOWpPQTRqb2VGbWJ1dVdrOXFZWG5FU0dJSFlNNVJ5dVdVSDJNSmh5N0dyd193eVFtZGtQN2FYS3NJRzZvX3JLZzlsWkxENk5uS0dnRnpyUzdjQ1VYVjhxbEVDemNCV0x2MGpBbV9PNFlrcklqaVhwakZ1NGkzbkhmbHVENTEyc2RJa3ZLVDJV?oc=5",
+      "date": "2026-12-14",
+      "source": "Nasdaq"
+    },
+    {
+      "title": "Is a Stock Market Crash Coming in 2027? Here's What History Says.",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRzVWX25POUtaZlVzUWZaeTE3U3p6emg3SHlaTlpaV2VVTnJZcjFSaWFENHRUX1BXaWlraWxlVHkyVnNTLWxLalRQNDhab2pmcndweGgxaEdDa2pEdS01YURNM21COEtTMW5BOGt5OFZ6WnZNZjhPQWlyZTR2ZlN2MnVoY2xqandkX2toR3M5MmVGOHNwa0taQmxRbkJocm0waFdaa0w2SUc?oc=5",
+      "date": "2026-12-14",
+      "source": "The Motley Fool"
+    },
+    {
+      "title": "Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate.",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQczI5MmpUeHRSNEhYN1Ixd0dmOENoWmE2Z3NudTA3enFyWUQ1NmZ3RmxYS1UyeHFySE5TbmdYNEhfdkNEenVmclVoODc2bmNMWnR5OUZyQjBrTlkzb21udDE1TzVkMVU4NUZoYURQYzJ4Zl9WNlZ4VkdmN1pqd2ZoeExKSjI?oc=5",
+      "date": "2026-12-14",
+      "source": "The New York Times"
+    },
+    {
+      "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025?",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYWwwWFF6SVRUeWtZbDlmUm85SnJiRHJiREVhRTUtUmxLYzJxSUZIbzhFQUVFS2dDSFdNTzFsNTNhc3hEaHpFbFU0QVIxYVg0c0J0R2VWSGR3emxGcDZwTmtZS2dqS3BVN2oxQlAwd2Vma2U2cm9vN0tIdXpxTGpWNTJqamxkajVXcUtXc0ppUnhEdw?oc=5",
+      "date": "2026-12-14",
+      "source": "Nasdaq"
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$123.62",
+      "change": "-3.91",
+      "changePct": "-3.07%",
+      "up": false,
+      "news": [
+        {
+          "title": "NVDA Stock Price Targets Cut By Evercore, BofA Amid Neocloud Funding Concerns, Rising Scrutiny",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdlIyblRfaUFwU0xxYmYzVkhIRXM1ZHFPTlpQREUwZnlpU043MHpIS1pyME5IcUt2aDV4WklISHBBOWQxUnZ6NXZ0TTJCMnp1NlJyNEVqUGlOUEtjMno3bkdVMjlhalQzWldfelBuS2g4b1k4QlhSaXkwbm9iQnlPazdOTUFkcHZ2d0NOVTFJWk9lWnI3MlR3Nw?oc=5",
+          "date": "2026-12-14",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Nvidia Stock Hits New Lows Amid 30% Drop In 2026; Is Nvidia A Buy Now?",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0E1S0FhYlM1WHVGb2dWNTdFcVNkbDhHdjIzZzIxeC1wNnpvQ284TG5kOE1JRXhFN3REVDc1WXYzSU5taktqRHhCMDU5Sld6cTFEa1Mza0RqeHAyUGRVNE5oMXRqTExDSVpWbE15UFA4RG9zTEk2VlE2SktqVVQ4eg?oc=5",
+          "date": "2026-12-14",
+          "source": "Investor's Business Daily"
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$51.86",
+      "change": "-2.79",
+      "changePct": "-5.11%",
+      "up": false,
+      "news": [
+        {
+          "title": "Intel Is Down 4% Today and 16% Over the Past Month, Erasing Part of Its Big 2026 Rally. What Will It Take to Get INTC Stock Back to $60?",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSVd6c0hvcEVKNmFBS1JzZTM3NlBXaDhaMERPV3JLNzdDUERCMHl6RXI5ZUlLdVI0Q01nQTdpNGUtWWhRelhnQXJ2Q3U5bUlvTTVwa0s2V0dVVnlnTmdxekJCemUzWGpnczMyUWVIblJwRlRNdmhIN28xd3pIemZkYW1sb1N2eGlrTUdLNlllZw?oc=5",
+          "date": "2026-12-14",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Intel Is Down 4% Today and 16% Over the Past Month, Erasing Part of Its Big 2026 Rally. What Will It Take to Get INTC Stock Back to $60?",
+          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNNVItUnVZb0hCcXZ3TkJlN2JpSUxTQ0g4VHV0NDhGUGJid2hIS2luTF9vX3lrVHNVV2V6a0dNbmxVcjh2MUpvS3dreWo1eGNtbTFVM3ZScUNHVnBOcVRfS1dRZGxiQUp1Vy1wbWN2TzR5MFUzSlhBd0tlTFRvbzUwa2hwMGVxemVyVlpYVEhjY0YwYlZwbUpJT0RFU3FfXzhOZmVuQWZYdmxhbHdLYmJPcnhZVnBIbmhPM3BWOWUzb2VycVFEZENYZVlxdUxkWUpQWUFkckFRUzhBT3QwbkxrYUVsdGoyMEVoVHJOc0ZlV3VJam5iTUNUQjdoWGZLc3Y1UVVYR3ZVNXdJbm5yaUdvLWtqSlNJUmlEY0FBdEVqcmo4dmQ1dmNhcnlxN2RrZG1JeExpRl9peXBfQQ?oc=5",
+          "date": "2026-12-14",
+          "source": "The Globe and Mail"
+        }
+      ]
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$323.20",
+      "change": "-7.77",
+      "changePct": "-2.35%",
+      "up": false,
+      "news": [
+        {
+          "title": "Taiwan Semiconductor Is Down 21% in Six Months Despite a Reported 10% Price Hike Plan. What Will It Take to Get TSM Stock Back to $400?",
+          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxONUozcko3aWdsMkVQRlFab3pFQ0I1ZTBTQjZuSzNKVXN0NURXY25KTXpuUTdwRzFWRTktOHZ4R0JpdG5wMlZCOXRYME5kWTFfeTJyQmw3Vi14U2Fwc1lNX3MzTkx4SEltQjVQcDV2cG9ra2lxRERfa2dSYV92SHlqamlHVHgzbWluMXcyZllsbTVwOWcySUJxenRET0k3ajNIZExvaHJBRThxbkdSek1HcVJzOWlQSnZSWGloQzBTZ2VUOXRXOHY5UmNRV0N2ZnpZZ2NBeWYyeFFxV25pRWt0MXVMUHJnZVVtbkpCc3U5dXVCOFVFTDU1bnJ3MHVraGNEMkJNSWlfZmlEa0JEc0dXVlhJT19aVXVyYlVMd3MtblZJYzRvbTNqTFYxeFFNeGV3QmxjSUVYSl9OZw?oc=5",
+          "date": "2026-12-14",
+          "source": "The Globe and Mail"
+        },
+        {
+          "title": "Taiwan Semiconductor Is Down 21% in Six Months Despite a Reported 10% Price Hike Plan. What Will It Take to Get TSM Stock Back to $400?",
+          "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQVlozRm5yNVVzM21wQUNiNzEyV0VMMnRKQm1xWkhBWHhxd3VnbVpVaHZDU3hmTUxPMXVXR2ktYnV3UnMzYTB0QnJDbEpBVTFoM1hXUzdrNGQwVkNtdTd3QnBnNksyeUhSalJyci1vU3RqWWtYWmNJS1ViYmlnWE9zOVoyZjhXazlSS1VVT2tvTVVwTUsxQlZLSEZWdENRNmswMVNMUEk1S0lpNXY4S1M0dTQyZVZ6R2JLd3JtVnh6RHFCc2NjLU8yamoxR3U5V09LdzAzdnQ3ejVNdUZYdjVPeUkwMUNFWFo4MWp2TFp3Qmp6bzgyWEMwLUdVUldxeU9IYk1ScTYtNHNhNDlRYVBwU09lbVgtU2xkUldsdHpCZTJEZ2VhMnRoenBTcXNJdVZqbzVr?oc=5",
+          "date": "2026-12-14",
+          "source": "24/7 Wall St."
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$739.65",
+      "change": "-17.10",
+      "changePct": "-2.26%",
+      "up": false,
+      "news": [
+        {
+          "title": "Micron Stock Has Become a Solid Buy After This Latest Development",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcGtUbHplUVU4MFpXaG5uTi02LVFIUDBmRUNvRmR2U3hJM1Jpd0ptVVFvcHZOdHktMThkbDQzRjFwbk1hM092Q1lJUUxTY3g3OGJwbHFGVkZ0YjFEQmdLcmFHVWFzNXFQZ25sT24wTVJkVHl6MUV6ZEZPdmhPWW9iRVJGemRzbDFHLVVvY3NIaXZBSjZIWGhJLTgzQUc2elpGanlJTF90cjJMRFF0?oc=5",
+          "date": "2026-12-14",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "Micron Can Finally Buy Back Its Stock. Should You?",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUVNYY05Wc1ZEVFN0VHlnQzJ0WDFPc0RJVU5JRU1BcWJKc0RBU3hYUktINUVua256RTZJLWo5bVFzTkVUa1ZUd0VnNHc2V3FnbS14MWRNN0lLaThHZ2RteU9DTUpxUVh1VHY1c21fZXBfV3UxMXRpd3FDVTZzS3pJbk4zN0xvUy1OVFN2QjVfc3lQWkc3N0VZTll3?oc=5",
+          "date": "2026-12-14",
+          "source": "Yahoo Finance"
+        }
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$124.14",
+      "change": "-4.71",
+      "changePct": "-3.66%",
+      "up": false,
+      "news": [
+        {
+          "title": "“More Than Half of Everything” Korea Exported Was Memory Chips, per Morgan Stanley. SK Hynix Now Carries a Country",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPMzV6QnFmbFp3QmVxNDM0MkdCb25EclhWb09sWVl5S3JHam93d3ItNXcwM1V6MjB2bklnVUM2VG0zVVpXSy1vM3pMVUY5dnQ3eEVaN3hTUG95QzlvMDl0U3ZNMllJcHJRM1dhc25OZXI1b3Jvem5IQjE1ZVEtZVJyc1F5MmVrY1NmVzFfLUhfUUlTdzQ1dDdJX2dkUkNqYVg5UlRjdTd6Q3JWVmg5RUhSZTZvWXctVE5tU2llYjhkQTBKY2Q4Unl1VkgzMDM0SGRWMlBYQzlJV1VzeklHNWlsUEFkM09vV0Q3WVl2OWI5OWRJVnBaY25qdXc5SGhaYzRHemgxMlVvd2FRMXZ5YTBLa3Y5VzFaQQ?oc=5",
+          "date": "2026-12-14",
+          "source": "TIKR.com"
+        },
+        {
+          "title": "“More Than Half of Everything” Korea Exported Was Memory Chips, per Morgan Stanley. SK Hynix Now Carries a Country",
+          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQc282VFpXd2xjbTFuQUVzM2NtTXNlbjJqYzctTmN1eG9IUEVSekRhSGlsaTdhbjNwTnVXYXlhN05rQ00zaER6dkE3eFh4cDRhTzJ4N1RPN29OV25OSkVDeHUwNXk1NWozVTYzQUU0dHU5aTlhX29JTDBHQWV1amJ0aUpadkZqMnc5Mm9TZ1RVQTk4eUVzZlI3Uk5zMlV2alVyeTltSGEwN3RPNHlOQVc1ZlZlZjNxZk0yUVhUaFV2TG12bUtFQmZIVGtUOE1oUmVyTDdYNjRQbU9Ea0d5OW94RHYyYw?oc=5",
+          "date": "2026-12-14",
+          "source": "TIKR.com"
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$125.53",
+      "change": "-3.32",
+      "changePct": "-2.58%",
+      "up": false,
+      "news": [
+        {
+          "title": "Tower Semiconductor Ltd. : BofA Global Resear",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORkdWU01LOUl4a082UGxTcEU0dXR1TVIwczRKM25FcGRPRF9vMXFtQnRDYXAxT0hUcXNFWlQtUndaUXZpR0N3R0lqV0NrZDl5NEVQU2VMcm1McGxiSi12U3JwenRSankzNldES1FrSlA4Mk9oNTVtSHlUYmY3MHc3X0hjd25lNjZUc2lsbkkyQWJaTmJoemlRS3Z2WFl2dHp5c0FDU1lBSkNhZk1yWGR5Z1Ntbw?oc=5",
+          "date": "2026-12-14",
+          "source": "Moomoo"
+        },
+        {
+          "title": "Tower Semiconductor Sells 2,348 Racanelli Shares for Taxes",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRHBHTy0tTWpaNXlDY09lQjNxNHFlYUxrNG44RVUyeWpXV3NiS0Zkd1hvc3Aybm9KbDcwZVpYWXpLZ25LY085bzAwbWZTcnplNWZ6T1BBTmMydGJmVGZ4ZzlnVzdkSUVqT3owUDVWMEFBNVJibVBxQXgzaEVFRF9CNk5OSzdZYXdwczNiQjJLRXozQmhPYjZ4dWI4X2lVcXdHaURuQUowcFBxSWY1bkF3T0FiT2IxMUUy?oc=5",
+          "date": "2026-12-14",
+          "source": "StockTitan"
+        }
+      ]
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$175.89",
+      "change": "-3.94",
+      "changePct": "-2.19%",
+      "up": false,
+      "news": [
+        {
+          "title": "Will Palantir Be Paying a Dividend in 5 Years?",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdkl0TnFJREhVaVBLUTE2MG9PYTFMU0dBR3JaVEE0SzdtSzF2WHp3MmpIZERnbkJNejBPNk1yQkZzSGR6R2ZPejYwMkN0V0hoVHI5alUxT2Fac2diXzJCLVp0S1ZQemxQR0tOZDk0WF9KT29FX0pMTXpoTW41eFV4ZjVnQWlINUR6b3p3RkttdkJUdw?oc=5",
+          "date": "2026-12-13",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "3 AI Stocks Leading the Next Phase of the AI Boom (PLTR, ZETA, META)",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHp5RVk5NjFOSVZqbE1xMWI2VU1SdE9HNTlpQ1hZNTI4b2wzRzBfaklvNmJ5MDF2eUNGS1gzZ2VGZFlWVlFKYTBYbW5WcDdHam83cWFma0JLZ2VhbzFnVmNNT1ZtNXQxelhVQnRzSE9wVC1MaWVPczl4Rm1jY29Ddng5YlBoVnNFVHFoa2pjQ0h5UGc?oc=5",
+          "date": "2026-12-14",
+          "source": "Yahoo Finance"
+        }
+      ]
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$123.21",
+      "change": "+1.57",
+      "changePct": "+1.29%",
+      "up": true,
+      "news": [
+        {
+          "title": "Anthropic stock rises ahead of lockup release as OpenAI closes the gap",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSkdabHhzdnVnZ2FZa3M2VTV1R2lXX1hRWnQ2MTljMmVBZnF5Z2ZONGI4OThXQ01xOGlxdTlqamxBWU5Ra2hwLXpPY0wzR1dkNHdPZzdFUXF5NDRCRENwbkRvUTlpdmNxaGlKbm5PaVA1WWVLUXlTNTB2T0xNSlJGa0ttVmFIakdMX3QxMUQtZGZaTUdTSVZDZ3JZUEFKY2RJeUhKMno1eU1jWTVLVTg4TGU4SzJQR1RuZnhxY3lBWXRFb1Z1UjBCeUVn?oc=5",
+          "date": "2026-12-14",
+          "source": "Yahoo Finance"
+        },
+        {
+          "title": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX29NZkRHQkhaQVRJM2RiS1htM1JidHlMX08wUXJDcE9zSmpUT0s1bWt5SjlqdGRyZnREVkFOblFyVVFKaTZFV1JZQ3ppdXdOaTQwVVNuVERhU1htRGRuTEFZRHNnMVpldVdFd0dxT0JrYmpqb0JqUFBsbHNVTWhiazlNRy1ESzVyUHc?oc=5",
+          "date": "2026-12-14",
+          "source": "CNBC"
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$176.65",
+      "change": "+0.71",
+      "changePct": "+0.40%",
+      "up": true,
+      "news": [
+        {
+          "title": "Should You Buy BE Stock After Its Drop?",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWWhhZk9VUHpDQTdjaTJmV19zUllYS0xYN3VWd0t1NTJZS3o3TmxMU0N3aUg3UHRlZ2Q4ZGdzMUJIUVlRWVRJWTEtYXZvNEd2TXhfYko1cjRrWG82TkxlMm9Fc3dHMkJPamJFUXhkN0ZUWHhkbmNSTWY1NUJOMGhjMHFUNTdzQ0wzNS00SjI2a1hvTGkxWVJpVjdDdFBlZw?oc=5",
+          "date": "2026-12-14",
+          "source": "Trefis"
+        },
+        {
+          "title": "Bloom Energy: Long-Term Commercial Risks Outweigh Upside Potential (Rating Downgrade)",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUGVYd1R4U2RKYzJFV25hOEI5QUpjRmhuajBybThQYURxNHFvcmdpVGhrMG5CRFZTSEtiVlFEZS1rRGVNS3ZaWUlpNEZKWmhrOExLLXZncFdLWjhFVnV3b085NFB0aFpZY2lpeWJ2elRnODJLRi0yd0hadU5EcDh5amhNUHVsXzhhOE5WYjNJNThHNk01THR1eFdDaXhwWUw2SVBSX2FsOXBmdw?oc=5",
+          "date": "2026-12-14",
+          "source": "Seeking Alpha"
+        }
+      ]
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "60 Minutes Transcript: Anthropic CEO Dario Amodei on the promises and perils of AI",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUE9qZ2FNQnllWjBGdkJxbDhwYWdnS1FTeDAzU2dyeXZ3dDdzTHZqcko1aGJsV01BTmJIZW10cmZaWmt0eGVrWFhaWjFPaV9hMGpVdnE0d1FIYjZmMzdpZGdDdmZQYkFCUndFWnluQjJwR0hHZXV3Z2V5WnMtMC12MnFxajg0YVFkeFRMQllpUDlGZ1h4bVoxSmJtd0gzS2c5MXVaNlVVREdIUUE?oc=5",
+      "date": "2026-12-14",
+      "source": "CBS News"
+    },
+    {
+      "company": "Anthropic",
+      "title": "NSA coordination delayed OpenAI and Anthropic's encryption warnings by up to seven weeks",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQkE0MmNlRXZDcVN6X0NUZTJYd2Q5YmsxdXdzbGxmSTJUUzIza0JZa1RGY3dNT0dWbmRxLW5qa0Vtbk1nNkpseFJONll4MlVtZjhrcEV1cGZUalVueWRWNGpINVdZN3JYSDhLVHlqUDFvckwtcG5UTWVkaFQxVlBtZlFR?oc=5",
+      "date": "2026-12-14",
+      "source": "Axios"
+    },
+    {
+      "company": "Anthropic",
+      "title": "Morgan Stanley Sees Anthropic Stock Up 44% Despite an Expected $20 Billion Loss in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVzJKYlM5THhsXzBGSEJkdDA2S0ZuZl9kLUpwWDNyNW00cWNGeEZBbTl6YVJLakxyMURjWlZMM0tCbHJLdU9KdE14ZlNsQ0VLSndoUnVqQ3duNEVOcHhiSFlOdGNJOUl0WHNXa2gtcnZQa2ZsUlE3WjRfZDJhREUwakV3RnNQeUg4QmtQX3NVekFZblN0YUkzUjdGNVRvbzNDaUE?oc=5",
+      "date": "2026-12-14",
+      "source": "Yahoo Finance"
+    }
+  ],
+  "generatedAt": "2026-12-15 06:30",
+  "date": "2026-12-15"
+}
