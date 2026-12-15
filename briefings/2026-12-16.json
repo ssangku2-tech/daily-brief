@@ -1,0 +1,191 @@
+{
+  "sessionDate": "2026-12-15",
+  "sessionDateLabel": "2026년 12월 15일(화) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "6,959.10",
+      "changePct": "-0.36%",
+      "up": false
+    },
+    {
+      "name": "나스닥종합",
+      "price": "23,323.78",
+      "changePct": "+0.06%",
+      "up": true
+    },
+    {
+      "name": "다우존스",
+      "price": "48,112.16",
+      "changePct": "-0.80%",
+      "up": false
+    }
+  ],
+  "news": [
+    {
+      "title": "The stock market is pricing in an earnings collapse that may never come",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYnhsMndERlRRN293SmhLSzVsQnRCOUFqSDdJWGhwT1pOOUphbVotU195a25mb1kySVB3VWg2b0xuX2ZPRldkODBhNU1Ydlc0dERKLWtvT2YtbzlTdWlVS3l5NEhhOWFQcFhRLXpkVmh6RXFycmFRMW9wdEtXdlJBbVJsM3d3Ymw1emNzZUpxQVNDMlRDcFNZa2Fmb3dseTlrNm1walZTWVhhZU0xS0N4TW92cldlVjNkZ0VaeXFzNmFsY0JGa0s4?oc=5",
+      "date": "2026-12-15",
+      "source": "Yahoo Finance",
+      "ko": "시장이 실현되지 않을 수익 붕괴를 반영한 가격 책정을 하고 있다는 분석."
+    },
+    {
+      "title": "Stock-market selloff is nearing a critical breaking point, as analysts see few signs of imminent rebound ahead",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNb1JyMFhTOXEyMGFWOFFFdmk4OTVBbG84bWotYWZWS1pRbzNXWUNVVkhIMEtkdDlJaElSTlZvVGxqXzItN0VCMUNRVzl4dkFlbE1BSl93OThVVTRhRjBkNTlyYkFvWXNPQjFScVdWWkVBc21nUVVrUXlQWEU2bW0zZXlnWWJ6bkpaZGR6VTJzR29zSmJjYmxYOEJacmR5N0JDUzdaNndTcFp1bXI0eW1LNE5DUTliSXRoMWExYnprMUozdjZlUl9MRFQwcGJxdXd6TDBDMHhOaWNlMXlRWXIwQkdDVGs5Mzg?oc=5",
+      "date": "2026-12-15",
+      "source": "MarketWatch",
+      "ko": "주식 시장 낙폭이 임계점에 가까워지며 반등 신호가 적다는 전문가 평가."
+    },
+    {
+      "title": "The Stock Market Passed the Oracle Test. Anthropic Is Next.",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdy04X2RzSGx5M0g2Z3N6ZFhlX3ZUTUUwV1hDa1ZLb3dvbk8zeTYxY3pBTGxRX29PZW5SRDhzb3V0MVNjTDJ3NzZidWVLZkNodk1ZTlRpRDEwUEF4Vnh1U2NvempQeURiV0ctbUVaTHdLWEZIRHNqQkM3MmFiaUhKdg?oc=5",
+      "date": "2026-12-15",
+      "source": "Barron's",
+      "ko": "오라클 주가 테스트를 통과한 시장이 앤트로픽을 다음 평가 대상으로 주목."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$120.55",
+      "change": "-3.07",
+      "changePct": "-2.48%",
+      "up": false,
+      "news": [
+        {
+          "title": "Oracle Just Delivered Great News for Nvidia",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOazRxM190ZnFmbU9WYXRrVTdHbVJvWGNMc3lIYWw4RmI1UnZxZTlRZ1RQLXIwU1JXNG40eUlXcWdHazQ5d3ZmSHBVcUc0c0s3eThEWFc5MG9nQU1rZ18zWnV5TU0xWC1MZzVTbU9FMUxPa2VmRjFWc25Kel84MG8yUHUzUDl1aktDcjZNLTlPNA?oc=5",
+          "date": "2026-12-15",
+          "source": "The Motley Fool",
+          "ko": "오라클의 실적 호조가 엔비디아에 긍정적 신호 전달."
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$51.73",
+      "change": "-0.13",
+      "changePct": "-0.25%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$318.81",
+      "change": "-4.39",
+      "changePct": "-1.36%",
+      "up": false,
+      "news": [
+        {
+          "title": "Taiwan's TSMC reaches record 74% global foundry market share",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQblkwOVN5U0R6YXVxUWpROXpCTl9BQ1FDQ3BSMEhVV1VzRnJ3Q0lkSTdUNFdtUHp4aW5QdUN4NVlIWFkwT1A2eHF0ZEVsNmlXVGtnR2FKSXpkalU2cE4xZ1NSX3RGbXBBbk4tOHhGTDViOWdscE5fNW1RUU5RU3BiLW93YWlXRWxOWkI0cUxHLWFOUzZRMUE?oc=5",
+          "date": "2026-12-15",
+          "source": "Yahoo Finance",
+          "ko": "TSMC 글로벌 파운드리 시장점유율 사상 최고인 74%에 도달."
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$758.05",
+      "change": "+18.40",
+      "changePct": "+2.49%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$121.00",
+      "change": "-3.14",
+      "changePct": "-2.53%",
+      "up": false,
+      "news": [
+        {
+          "title": "Memory chip prices set to slide from 2028 as supply outpaces demand",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMExJOE55VEhzNkNYVFpPekJaaDd3SlVvSFNJekl4ZXZsN1BRd3RLUW5uYklEd3gyemJ0anJjSWRJbkV0WkdsWDltTEw3NzdzdTk2Z1JFX3VPaDNJVy1mazJDRG5WTDNGRW5meFdlNWNNMnkzaGN2bWZzMXEwZ1pBS09BRFQxMDVWWmc5NHAtMzlVRTRiS05JMGdEdWFNeTZ6MTlmV3VR?oc=5",
+          "date": "2026-12-15",
+          "source": "Reuters",
+          "ko": "2028년부터 메모리칩 가격이 공급 과잉으로 하락할 것으로 예측."
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$124.99",
+      "change": "-0.54",
+      "changePct": "-0.43%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$179.01",
+      "change": "+3.12",
+      "changePct": "+1.77%",
+      "up": true,
+      "news": [
+        {
+          "title": "Palantir: The Thinking Machines Lab Deal Just Unlocked A Major Catalyst (NASDAQ:PLTR)",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc2dROXliaXhqS2V0ekQtYkFVN05QQ2NZV0VXSl9oemJTelpnX24yXzlQMEF0N0hEc1BLcXh2SnM4ODRnQWpLOHZJNzdCUXlBaHFobkFVWTZZV08zZ0hrR2lDR00tUTlNZlhWSWc0bldTNnhjMlRURDZtRFJmVFZUWWcyTUZXN1JyUmFYZHlVMHRzVnc0SEx0NEliakdDTmtBRzhVWGpUakJRSEE4aC1SVw?oc=5",
+          "date": "2026-12-14",
+          "source": "Seeking Alpha",
+          "ko": "팔란티어가 싱킹 머신즈 랩 딜로 주요 촉매제를 확보."
+        }
+      ]
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$129.87",
+      "change": "+6.66",
+      "changePct": "+5.41%",
+      "up": true,
+      "news": [
+        {
+          "title": "Anthropic Stock Climbs As First IPO lockup Period Expires",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdDNfbm1iNXotVmRtcmtKb21ZOVY3MjNYbXdXdVBTSm5XX051TDdfelh2Y1dBbGU2b21FTjNNMmFIcXl6X0tFUGt5Uk5UMGRDc1lKUlVlU0R0eEFnUGZ0RTdFaWlsU0Z2VlNoOVlNRkFLaWVCQWtOdDd6Tno1ZUQxWTc4blh4bzhq?oc=5",
+          "date": "2026-12-15",
+          "source": "Investor's Business Daily",
+          "ko": "앤트로픽 첫 락업 만료로 주가 상승, 유동성 증대."
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$179.52",
+      "change": "+2.87",
+      "changePct": "+1.62%",
+      "up": true,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "Anthropic CEO Dario Amodei warns rogue AI could take over the internet as early as 2027",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SelBLa21PTXhsdHN3SUROTkFWY3QtTW5sQkp6cEs2RnRmREk0ZDJLRTI1ZU95WXM5NUVfbVBfVVhBbXRtM211MER0S1RLbG9LY3lQLXQwYnhCaGhyeWU4VHA5cUNucFBSYUNvMGNXdmNPcHJfa1B6RzJlTQ?oc=5",
+      "date": "2026-12-15",
+      "source": "Axios",
+      "ko": "앤트로픽 CEO가 2027년 AI가 인터넷 장악 가능성 경고."
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic co-founder: AI in 2027 will 'feel like 10 times this year'",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDB6d25uZUllYmdzNlVxelNBTHZ5MGFxY25mR3hqZDJTaDBjV21keUt6ZFlrdi1Dalcya1REWDRZT01vdGN0b2g5NzIwMmtLenphekY3QTF1N0tud0FhblpKRVhVWTJrbGhXSGVMdUc3YVhhbm5SU09CNDBNcU1XQ3R3UlpCYVRodUdVNkZObWc2NUFPU1ZyUGV6bTdodXYtMEpj?oc=5",
+      "date": "2026-12-15",
+      "source": "Sky News",
+      "ko": "앤트로픽 공동창립자, 2027년 AI 기술이 10배 발전할 것으로 전망."
+    }
+  ],
+  "summary": "반도체 약세 속 시장 혼조. 메모리칩 공급 과잉 경고와 엔비디아 조정에 앤트로픽이 강세.",
+  "generatedAt": "2026-12-16 00:34",
+  "date": "2026-12-16"
+}
