@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-16 00:14",
+  "events": [
+    {
+      "title": "가고시마",
+      "start": "2026-12-15T08:00:00+09:00",
+      "allDay": false,
+      "location": "더 펄스 기리시마 (The Pulse Kirishima)"
+    },
+    {
+      "title": "08:17 다카치호 CC",
+      "start": "2026-12-16T08:00:00+09:00",
+      "allDay": false,
+      "location": "다카치호 컨트리클럽 (Takachiho Country Club)"
+    },
+    {
+      "title": "08:59 다카치호 CC",
+      "start": "2026-12-17T08:00:00+09:00",
+      "allDay": false,
+      "location": "다카치호 컨트리클럽 (Takachiho Country Club)"
+    }
+  ],
+  "unreadCount": 1206,
+  "importantMails": [
+    {
+      "from": "Apple Developer <developer@insideapple.apple.com>",
+      "subject": "Hello Developer: 에이전틱 코딩 실습(1편)",
+      "summary": "Apple 개발자 대상 코딩 실습 콘텐츠 제공"
+    },
+    {
+      "from": "Notion Team <notify@updates.notion.com>",
+      "subject": "새 기기로 계정에 로그인했습니다.",
+      "summary": "Notion 계정에 새로운 기기에서 로그인됨"
+    },
+    {
+      "from": "Google <no-reply@accounts.google.com>",
+      "subject": "보안 알림",
+      "summary": "Google 계정 보안 관련 알림"
+    }
+  ]
+}
