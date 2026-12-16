@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-17 06:01",
+  "events": [
+    {
+      "title": "가고시마",
+      "start": "2026-12-15T08:00:00+09:00",
+      "allDay": false,
+      "location": "더 펄스 기리시마 (The Pulse Kirishima)"
+    },
+    {
+      "title": "08:59 다카치호 CC",
+      "start": "2026-12-17T08:00:00+09:00",
+      "allDay": false,
+      "location": "다카치호 컨트리클럽 (Takachiho Country Club)"
+    },
+    {
+      "title": "08:17 다카치호 CC",
+      "start": "2026-12-18T08:00:00+09:00",
+      "allDay": false,
+      "location": "다카치호 컨트리클럽 (Takachiho Country Club)"
+    },
+    {
+      "title": "이스타 ZE652 가고시마→인천",
+      "start": "2026-12-18T18:10:00+09:00",
+      "allDay": false,
+      "location": "가고시마공항 국제선 → 인천국제공항 T1"
+    }
+  ],
+  "unreadCount": 1213,
+  "importantMails": [
+    {
+      "from": "Apple Developer <developer@insideapple.apple.com>",
+      "subject": "Hello Developer: 에이전틱 코딩 실습(1편)",
+      "summary": "Apple 개발자를 위한 코딩 실습 자료 제공"
+    },
+    {
+      "from": "Notion Team <team@mail.notion.so>",
+      "subject": "개봉박두! Notion 노트테이커",
+      "summary": "Notion의 새로운 노트테이킹 기능 출시 예정"
+    },
+    {
+      "from": "Grammarly <hello@mail.grammarly.com>",
+      "subject": "⚡ Work smarter: 55% off Grammarly Pro + 5 tools on us",
+      "summary": "Grammarly Pro 55% 할인 및 추가 도구 무료 제공"
+    }
+  ]
+}
