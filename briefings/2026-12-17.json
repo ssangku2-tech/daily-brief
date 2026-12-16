@@ -1,0 +1,197 @@
+{
+  "sessionDate": "2026-12-16",
+  "sessionDateLabel": "2026년 12월 16일(수) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "6,974.08",
+      "changePct": "+1.17%",
+      "up": true
+    },
+    {
+      "name": "나스닥종합",
+      "price": "23,448.50",
+      "changePct": "+1.48%",
+      "up": true
+    },
+    {
+      "name": "다우존스",
+      "price": "47,916.42",
+      "changePct": "+0.43%",
+      "up": true
+    }
+  ],
+  "news": [
+    {
+      "title": "President Trump Just Delivered Fantastic News for Nvidia Stock Investors",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYktYd0VMZndYSzlOdDhNTWZUdTQzQUIzbkF4bEYxdlc2ZVZjclhfVTRvSzJvMVN2MkJ1N1BfV09aSE5HcUxvMm9ybndVdHFNNUhPa05LR19RVG5aM2JwX1ZEMkFrOXEtSmFTY280OGl4SWxITm8tT2hzZmtaRlNLQ01Wc1hZQUd6dDhqVUQ2OU93cWFuUjVudmNxM0F5OFQtcUE?oc=5",
+      "date": "2026-12-16",
+      "source": "Nasdaq",
+      "ko": "트럼프 대통령이 엔비디아 투자자들을 위한 긍정적 소식을 전달했다고 보도됨."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$123.28",
+      "change": "+4.06",
+      "changePct": "+3.41%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$53.65",
+      "change": "+2.33",
+      "changePct": "+4.54%",
+      "up": true,
+      "news": [
+        {
+          "title": "Intel Stock Forecast — INTC ($52.61) $60 Upside Target on 14A Yield Gains and Trump-Xi Chip Pledge",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORTBxRDhBVlVfZ29GcC1sQUM2U0V5ZTR0SktGUnBuTkFPMVRxd0lrYXZCRzBuSEd1WWdlZDVBNjRqdFlYeUhzQ3dtcXViYWpXZUE0ekZKMkNIejR5NXBYTmpfaE5lSmZidHA5aUo3R2xSSU5xVzI0YzcxY09OYk00SmpSVnpHUUp1MDE5d3IycUFGRl9MT29wTDFCR3NncnpjQWhZZHpuWk5QWnItejRPLVliQQ?oc=5",
+          "date": "2026-12-16",
+          "source": "TradingNEWS",
+          "ko": "인텔이 트럼프-시진핑 칩 협약으로 60달러 목표가를 받았으며 채권 수익률 상승의 혜택을 봄."
+        }
+      ]
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$333.40",
+      "change": "+15.99",
+      "changePct": "+5.04%",
+      "up": true,
+      "news": [
+        {
+          "title": "'Immense Market Demand for Advanced Silicon,' Says TSMC CEO C.C. Wei. Taiwan Semiconductor Just Rose 3% as Goldman Sachs Lifts Its Target to $700",
+          "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxORFFqd0pIcFJ6VFdrZ2UxZ0VCTzV5LTdtTk5XZ3U1WWlRUVY3NTJjUGRWdnlaSFF5el9PQXZmTEdLYURWaTBLanpXbXlncmlxOXcwODdZVXlBc3dTbExqcElacVlvb3FQWHFEWEpJQVZsZU0xQUtzUkh2d1FpLUlKb1cwMHpvQ2lHWVViSlQ0cGtZMkhaZ0NNSnZ6THRMb05tUjlWc2Z5QmI2U0poLS02Y0U4UGdadk5haUtEQ1hwc0JhejNsUjF6ajdROHBFWW5kd2Z2bGkwMTdwMmFKYk9ic29KbDBLa1JYa0pNY1RBdnNEaFJDaTRKUWdtbWVaNGVCQmRYMGZXWUlxNXNxN1E0?oc=5",
+          "date": "2026-12-16",
+          "source": "24/7 Wall St.",
+          "ko": "TSMC CEO가 선진 반도체에 대한 막대한 시장 수요를 언급, 골드만삭스 목표가 700달러로 상향."
+        },
+        {
+          "title": "TSMC Selects Brazos County in Texas for $22.6 Billion Semiconductor Manufacturing Facility",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQ25teGxvZG5FbG1uV3VuUnExQy1jQnhueW9kaW4xN3dLaUphZWhFM01hZmFORUxOdHFfZUVuQ1pydjFtTm8wc3NDelRvVHVBa0I3eXRaMXNid2lhcGNKUGdXRkt5Y0NUSEdTeEhsdURxeFhILVZUTWd1YVpEc2JVLTg3M0JuVDYyM28tSlZIZWhWYTVrZVg2NQ?oc=5",
+          "date": "2026-12-16",
+          "source": "Yahoo Finance",
+          "ko": "TSMC가 텍사스 브레이조스 카운티에 226억 달러 규모의 반도체 제조 시설 건설 예정."
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$801.79",
+      "change": "+58.53",
+      "changePct": "+7.87%",
+      "up": true,
+      "news": [
+        {
+          "title": "Micron stock surges on expanded deal with Apple ahead of highly anticipated earnings",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUFpDZVJ1NkIzaEduR3lReUpxWndLZXQwNi01NWlGRHJSZkJZNHFaQlhUdFBwRUYtVlFNSm8zV3RRNktBSmFoLS0wR1lpRWpfU3JpOUl3MFVFTFlWSzZ6RlpwNy1pT3NOM3dxdXRCZ3pLdnFhNDFMbHotMHNYSTRSdXdmcS1HQlpkcm5vS1dvRHMyU1NrX043akdWdEdSeVhmb3FpMXJrZk5VRDFKS09laWpSNC1tVUdudU4wRVJYOXR0azlTMklBQXN2Tm9VU1puLUFqNDhWcjlFNHNfRmhZRkFn?oc=5",
+          "date": "2026-12-16",
+          "source": "Yahoo Finance",
+          "ko": "마이크론이 애플과의 확대 메모리 칩 거래 소식에 급등하며 어닝 발표 예정."
+        },
+        {
+          "title": "Bank of America dramatically resets Micron stock target for 2027",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLWJZdVZXMHIweG0wcnd4cWRQc2lycE9uY1lQaU56R3pBTkp4UkJFY0Fuc0xBb0RoU1NPdXQybzg4dVJjaG1Vc2RQbUh3SlRFQTdkeXVycF83T0NaM0xhQmpIb1BuTF8xMm5IZnQzM3phRFl0R0p1RWVpTF9pT0h1ZC1DOUt3blE5dVVwVUN2SW55UV9XTVJaNi15VGlnRlltcmZv?oc=5",
+          "date": "2026-12-16",
+          "source": "TheStreet",
+          "ko": "BofA가 2027년 마이크론 주가 목표가를 대폭 조정했다."
+        }
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$128.35",
+      "change": "+10.89",
+      "changePct": "+9.27%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$137.10",
+      "change": "+13.92",
+      "changePct": "+11.30%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$182.96",
+      "change": "+5.00",
+      "changePct": "+2.81%",
+      "up": true,
+      "news": [
+        {
+          "title": "Palantir Technologies (PLTR) Rallied on Strong Operating Results",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN2lfMVJ5T2I1NjZhV1FQajlVSjFsZ2s0MExsOTNRLVVWWmhrUG14S1Z4Z0FOcDNTemM3czhzZXdGdzNYV3p1OE9TUFViTHpIWWRyZmh0a2tDQThwb1h1Qno5dDhEb3pjbnpFV2V3VkthRVFkcmRZdkF0TWczM2lIWHlxaEJGb09vVVBIeTBlQzNyMWQ1SmNIaElfUjFRd3k5SXloSDk1Zk54QQ?oc=5",
+          "date": "2026-12-16",
+          "source": "Yahoo Finance",
+          "ko": "팔란티어가 강력한 운영 실적에 힘입어 반등했다."
+        }
+      ]
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$131.40",
+      "change": "+2.18",
+      "changePct": "+1.69%",
+      "up": true,
+      "news": [
+        {
+          "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaWpBWHZXWWR2ZXROaUx4czYzenY2VzdRZDRhOHl2QXpwQ1lvNkVhWExTNlA3amZIbmdfREVCOTRQOXl4VGhZWkp1TmI4d1lzTXp5SllwSVdkU0ZpT3pzYVRsRnlyUXJ0VTZTT3IyY1pGUFVWdzZLZzRuaDM2Njlpa0psak1KZFZYVFJ6WWZtdkVQUQ?oc=5",
+          "date": "2026-12-15",
+          "source": "Decrypt",
+          "ko": "앤트로픽이 호주 데이터센터 거래 190억 달러를 확보해 주가가 급등했다."
+        },
+        {
+          "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5",
+          "date": "2026-12-16",
+          "source": "Yahoo Finance",
+          "ko": "앤트로픽이 엔비디아 칩 170억 달러 규모 구매를 추진 중인 것으로 보도됨."
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$192.02",
+      "change": "+13.86",
+      "changePct": "+7.78%",
+      "up": true,
+      "news": [
+        {
+          "title": "Bloom Energy Stock Surges As AI Power Trade Heats Up Again: What's Going On?",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOWU53YVBhR0ZBbFFkdFlZQncyLXBKU0xoeHV4SWhtdDRkV2Z6V0NtN3BVTV9aZ0xKSzQtWEMwakduaU1wOTFNX3FjZWZlLVh4RWRhNlVfRmhHZkRvQ1VZaXZHSUFGRnFRM0xBZ3pSdkY1aklMcENvcE91XzB1eXZnNkRpQkFkWEhqanBiWURRck9RMXNBTnluN2ZCRHYxV2trOFJjbEEwcWV3LWV0SHFmOHZSOGZDOWFFY0c0VHF0OXJVX0ptZ1Ftbm5TWk1fSnM?oc=5",
+          "date": "2026-12-16",
+          "source": "Benzinga",
+          "ko": "AI 전력 수요 증가에 따라 블룸에너지 주가가 상승세를 보이고 있다."
+        }
+      ]
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82RUtkY1ZiYkc1aUhsXzJJSWJnTEtmWm9yYXhjdUlRV0U3ZUZjVHQ0MWpNekstT1JfcXZYcllXQktwamg4X3BaVk51bGlONU1qSU56S3RES2pvNjA?oc=5",
+      "date": "2026-12-16",
+      "source": "BBC"
+    }
+  ],
+  "summary": "반도체 주가가 강세를 보였으며, 트럼프 대통령의 중국 칩 협상 뉴스가 시장을 주도했다.",
+  "generatedAt": "2026-12-17 06:31",
+  "date": "2026-12-17"
+}
