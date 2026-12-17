@@ -1,0 +1,200 @@
+{
+  "sessionDate": "2026-12-17",
+  "sessionDateLabel": "2026년 12월 17일(목) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,196.60",
+      "changePct": "+3.19%",
+      "up": true
+    },
+    {
+      "name": "나스닥종합",
+      "price": "24,420.18",
+      "changePct": "+4.14%",
+      "up": true
+    },
+    {
+      "name": "다우존스",
+      "price": "48,973.79",
+      "changePct": "+2.21%",
+      "up": true
+    }
+  ],
+  "news": [
+    {
+      "title": "US Stocks Soar on Exuberance Around AI Trade: Markets Wrap",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
+      "date": "2026-12-17",
+      "source": "Bloomberg.com",
+      "ko": "AI 거래 관련 낙관론이 미국 주식시장 전반의 상승을 주도했다."
+    },
+    {
+      "title": "Nvidia stock jumps nearly 12% on cloud business model report as AI trade rally reignites",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
+      "date": "2026-12-17",
+      "source": "Yahoo Finance",
+      "ko": "엔비디아가 클라우드 사업 모델 호재에 12% 급등하며 AI 랠리를 재점화했다."
+    },
+    {
+      "title": "Stock Market Midday, Dec. 17: Markets Rally as Tech Megacaps Rebound on Chip Optimism",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVGhXdFhFV0lEVjh5QTd1UWQ3OGE2MGVrVm5YZ2J2RVE4QUI3Z0p1VHBTTXgyblAwOUxpZWxNWGJjdGx4SjRQeWM3SEtDcUhzUEgtZ1dQZUllS3hjVEYwMXhSd3F1dVlWRHhreWs5eWY3N2RaQUNvR3A1SE8yUFJUblJhZFBvelh3WVZtR0VpcjhiUzZYX0dleVh5OGJ1d09QZjcxaG14QWZIZnNZ?oc=5",
+      "date": "2026-12-17",
+      "source": "Nasdaq",
+      "ko": "칩 낙관론에 힘입어 기술 메가캡 반등이 시장 반등을 이끌었다."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$137.77",
+      "change": "+14.49",
+      "changePct": "+11.75%",
+      "up": true,
+      "news": [
+        {
+          "title": "History favors Nvidia bulls: The stock's past 50% drops all ended in recovery",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORk1FZm5WbmdkWGRaUnk0Y2dzSFpUMVBrOWZ4d0c5S3dNdUZ5X3Z3enFHRkZJek5xSno3WUhkaEFYVTVoazhveVRLbGVkdmFNSUtCRjE3STdmUjZ1VDNQZWJhcXpVTkVPcjRKcF9FeHphZUlKMXpxUGZaZG50M3pCdUo4bEpSZlFmSWFqR1lQcm1wRWFKaC1nNFFhODhxdkNKeU1LY0Z5OU9pRlRDbi1tYjhvbjZtaGhHVlNOdjFERV9ZU19KN3MxMDg2dkltSXRFN1RpUQ?oc=5",
+          "date": "2026-12-16",
+          "source": "Yahoo Finance",
+          "ko": "엔비디아 역사적으로 50% 이상 하락 후 모두 회복했으며, 과거 패턴이 약세장 타당성을 제시한다."
+        },
+        {
+          "title": "Michael Burry buys long-dated Nvidia calls to hedge against rebound (NVDA)",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNaENvWXlqNU9jMWxVM0JMd29IMllvX1E2c2dfdUYzVTBfZzJzcjFKZms3ZnhsNFZ5SG9qRGsyUGM2VHI0WjJ1aUpFZFRSbFlxVU84dU5pOV9vMHJoTmtqMFJJa1dub2VXcFQtNkl6RDM2ZDh5SXNoWWxHc0tfMzdDblFTdGYyeWpDcFByM0lrMmZHakJJU2JQTlFfdjA1V0gxODliZ0EtTGc?oc=5",
+          "date": "2026-12-17",
+          "source": "Seeking Alpha",
+          "ko": "투자자 마이클 버리가 엔비디아 장기 콜옵션을 매수해 반등에 베팅했다."
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$58.59",
+      "change": "+4.94",
+      "changePct": "+9.21%",
+      "up": true,
+      "news": [
+        {
+          "title": "Intel (INTC) Stock Could Be 33% Undervalued Despite Export Easing Talk",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZVNfcWk1TUhRaW54bGctR1AzNkNfaUVTbjRMaW5ZNHRqMmxOSTBoTVl4VXBvU1BkelVVbWhyX1NDQWwxYlVxSEtfRE82Z1Bsd0xOSGp5UHpQNk5EQUtvd0NfZm9xT2JQRHlKbUdLTXZIelB2Z1NjenRWYkJCeHZQM2xNQ29MUkZHS0EtT2wwQlQ5eHE3?oc=5",
+          "date": "2026-12-17",
+          "source": "Yahoo Finance",
+          "ko": "인텔이 현재 공정 규제 완화 소식에도 애널리스트 평가로 33% 저평가 중이다."
+        },
+        {
+          "title": "Report: Lutnick Talks Intel Deal in Senate Banking Committee Hearing; Intel Stock (NASDAQ:INTC) Gains",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS1R1OXJlMFloWmwxUlN6eWNEaEtVTXRkVjV2Y2ZyQmtKY0xnWHZVQnVVNDRGcmRHbG1OVUhaUll4elliYlVvLUJLbFh6MUlOZGtnR1lyUHFlRmllSFdmd2k1c2VpWHJrRTVwcG5XQnR4NnVNNnpqY1lfWFoycDAyaFB6UGtnQTRCUUdSQmtPekpKRDAxRWdZdHZUOFZXVk9NV1dEbWhPeGp6N3BCMjJvbmx6eXVET3A1Y0J3?oc=5",
+          "date": "2026-12-17",
+          "source": "TipRanks",
+          "ko": "루트닉이 상원 은행위원회에서 인텔 인수 협상을 언급해 주가 상승을 견인했다."
+        }
+      ]
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$357.07",
+      "change": "+23.67",
+      "changePct": "+7.10%",
+      "up": true
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$859.81",
+      "change": "+58.02",
+      "changePct": "+7.24%",
+      "up": true
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$136.82",
+      "change": "+8.47",
+      "changePct": "+6.60%",
+      "up": true,
+      "news": [
+        {
+          "title": "SK Hynix targets custom memory chips with new design strategy",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGFWMVRST1B2OVgwbkJmeUNxOV9MRW1GVDZaT0tEUVFmZnNVS25TSVY3Q3c5bzJDa1M1N3ZwTUhWVE1tLWFYWl9OSmdudkhieVFST1NpRlRFRDgwakF6R3lyTDZ3NkV5VF9LSUhTQ1hiNUhnTmN6eldXU0VoUURNVm5na3c0R3V6bGE0UA?oc=5",
+          "date": "2026-12-17",
+          "source": "digitimes",
+          "ko": "SK하이닉스가 맞춤형 메모리칩 전략으로 차별화를 추구하고 있다."
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$150.73",
+      "change": "+13.63",
+      "changePct": "+9.94%",
+      "up": true
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$194.80",
+      "change": "+11.84",
+      "changePct": "+6.47%",
+      "up": true,
+      "news": [
+        {
+          "title": "PLTR Stock Rises Overnight: Alex Karp Says Products Of Companies Copying Palantir’s Sovereign AI ‘Will Not Work’",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR28zaHBrbnk0ZlE1WWlaRDZWNVRWOEJBcFJUOS15bENSVWlOdzh1Uzh6TVFPZXN3eUZld1h0Y2JuRXpsZnAxdlhpRjFfM2EwTkpaMHhLOE5tMnRXcHlUaElwdHYtOHJRZmUwM0lZZ2VPOXdmakQydXlZeHBnRFptSGM4cFNlUzg5SFJYdzVHQVlKVWpUWlk2R08yR2U?oc=5",
+          "date": "2026-12-17",
+          "source": "Yahoo Finance",
+          "ko": "팔란티어 CEO가 자신들의 주권 AI 모방 제품은 작동하지 않을 것이라고 주장했다."
+        }
+      ]
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$137.50",
+      "change": "+6.10",
+      "changePct": "+4.64%",
+      "up": true,
+      "news": [
+        {
+          "title": "Anthropic in talks to buy $17 billion in Nvidia chips",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZjJlRTVOclVzUnZESXpPbDhodk5kUEFEcDJRWHFCUmRKODBVdmhKN055T25jU3M5NXdfNE5MalJveDNGeHJlRXVEWURnMC05cS1Od3dmeWFuN1FsS3JVZk1TUTVrMU1mei11MnB4S0lFc2JUSFh4ZERWXzZNcWl3S0ZKb2RhU2NVMjgtaWhfREV5VEdJQVlBOWVOcVA0NlIxYzdBZEpUd1VsZ19ybXhOSF9nZlJQZTQ?oc=5",
+          "date": "2026-12-17",
+          "source": "Yahoo Finance",
+          "ko": "앤트로픽이 엔비디아로부터 170억 달러 규모 칩 구매 협상 중이다."
+        },
+        {
+          "title": "Anthropic is joining the Nasdaq 100. What does this mean?",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVmU1OXF6dmVUdDE5a3Nwa1BFYzdvU01FYy1Vb2QxakR6VjJlRHBiY1ktOGZYb1JBRURydmNKSHpKbkZsSUxsczRsbzNZSWxXS1VQcDVFYXJfd2Y0ZWF2TnVJbS16Q0NHeFNMYnJXaUltbmFMX2g3cjNuNkpacTUwNU80U3Z5bXhPM0JDM2xsaGpuYUx5Y29USw?oc=5",
+          "date": "2026-12-17",
+          "source": "Seeking Alpha",
+          "ko": "앤트로픽이 나스닥 100에 편입되며 주요 지수 구성 종목으로 인정받았다."
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$212.21",
+      "change": "+20.19",
+      "changePct": "+10.51%",
+      "up": true,
+      "news": [
+        {
+          "title": "Bloom Energy Is Up 146% This Year and Jumped Another 11% Today. Can BE Stock Hit $250 by the End of 2027?",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWGdIZm1xQ2IyUHF5TjBFR1B1VVZWV3lyeHU4Ulk2ajd4a0FIQkNKZHVBdHZtNmNsN0VfbTJDRHUtLTQwMDhGNWpLQnUxb2psZ05QM0JkQXBDcUR4R3E5LVdoU0RvM19KUEd0R1JrVDR5eTh5UndRYnZvNk1CY3lILVF6ZF96c0JsTlNPNV95dFRjUTBZR2N4VjBIMFhHSFEwd0J2UmE4VDl1SXhBbkhNNHZ0SGpDZVFtMHhoMW5YTUZ4RElZRWtwcjlqbkg0R2E1ZTRrNU1CcGJmbWsz?oc=5",
+          "date": "2026-12-17",
+          "source": "24/7 Wall St.",
+          "ko": "블룸에너지가 올해 146% 상승했으며 애널리스트들이 2027년까지 250달러 목표를 제시했다."
+        }
+      ]
+    }
+  ],
+  "aiNews": [],
+  "summary": "AI 칩 낙관론에 힘입어 반도체주와 기술주가 광폭 상승하며 전 지수가 오름.",
+  "generatedAt": "2026-12-18 06:31",
+  "date": "2026-12-18"
+}
