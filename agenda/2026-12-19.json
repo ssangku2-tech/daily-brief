@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19 06:01",
+  "events": [],
+  "unreadCount": 1222,
+  "importantMails": [
+    {
+      "from": "Korean Air <koreanair@email.koreanair.com>",
+      "subject": "[대한항공] 통합 마일리지 계정 연결 및 조회 안내",
+      "summary": "대한항공 마일리지 계정 통합 연결 관련 안내"
+    },
+    {
+      "from": "Google Cloud <CloudPlatform-noreply@google.com>",
+      "subject": "[Act Now] How Google Cloud will communicate critical security fixes",
+      "summary": "Google Cloud 보안 업데이트 관련 긴급 안내"
+    },
+    {
+      "from": "Cloudflare <noreply@notify.cloudflare.com>",
+      "subject": "Updates to our Terms and Privacy Policy",
+      "summary": "Cloudflare 약관 및 개인정보 정책 업데이트 안내"
+    },
+    {
+      "from": "Perplexity <noreply@notices.perplexity.ai>",
+      "subject": "We're updating our Terms of Service",
+      "summary": "Perplexity 서비스 이용약관 변경 안내"
+    }
+  ]
+}
