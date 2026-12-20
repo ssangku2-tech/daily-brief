@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21 06:01",
+  "events": [
+    {
+      "title": "수영",
+      "start": "2026-12-21T11:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "박송김 ",
+      "start": "2026-12-22T18:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1226,
+  "importantMails": [
+    {
+      "from": "Korean Air <koreanair@email.koreanair.com>",
+      "subject": "[대한항공] 통합 마일리지 계정 연결 및 조회 안내",
+      "summary": "대한항공 마일리지 계정 통합 연결 안내"
+    },
+    {
+      "from": "Google Cloud <CloudPlatform-noreply@google.com>",
+      "subject": "[Act Now] How Google Cloud will communicate critical security fixes",
+      "summary": "구글 클라우드 보안 업데이트 관련 중요 공지"
+    },
+    {
+      "from": "Cloudflare <noreply@notify.cloudflare.com>",
+      "subject": "Updates to our Terms and Privacy Policy",
+      "summary": "클라우드플레어 약관 및 개인정보보호정책 변경 안내"
+    },
+    {
+      "from": "Perplexity <noreply@notices.perplexity.ai>",
+      "subject": "We're updating our Terms of Service",
+      "summary": "Perplexity 서비스 약관 업데이트 안내"
+    }
+  ]
+}
