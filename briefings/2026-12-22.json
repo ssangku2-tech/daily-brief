@@ -1,0 +1,201 @@
+{
+  "sessionDate": "2026-12-21",
+  "sessionDateLabel": "2026년 12월 21일(월) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,349.16",
+      "changePct": "+0.66%",
+      "up": true
+    },
+    {
+      "name": "나스닥종합",
+      "price": "25,017.28",
+      "changePct": "+0.52%",
+      "up": true
+    },
+    {
+      "name": "다우존스",
+      "price": "49,799.83",
+      "changePct": "+0.45%",
+      "up": true
+    }
+  ],
+  "news": [
+    {
+      "title": "Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUlPeHBucmtlSGl6UGtwZFhSVld3clJlUU5yeGVXLVRZRGYtUDhzc1YxOG9wcnNpNTFhajljYXplWVlnMGRCbjNaV19zWmpMdjZ0OWVaRmt0Y0dCZUdyTl9LRzNWVjNKRWN4d1poMmdXaU96dXhtV2ZZZ0wyMUtIaF9EOW4zdE1wX3lzRFZNY3duQWk1ZEhrcGpqeHVfMzZBei1fSkgyUTl2ODVwVWpvcUR3MXZHQQ?oc=5",
+      "date": "2026-12-21",
+      "source": "Nasdaq",
+      "ko": "구글 Gemini Helium 출시가 시장 상승을 주도하며 알파벳 주가 상승"
+    },
+    {
+      "title": "U.S. Stocks Extend Winning Streak, but AI Jitters Persist",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWTBiZ3hwUTQzaE1uYW03NkVpc2hZT19zNzdKOVRBdGJTQ0xPVUl1NVNWWk4ydWxhSy03cE4xMkFuZ3A1eWVWcWlVOU1SM2phMHZFWWdaRk4xVGptd3JXQ2p1dml5VmFxQjVNM2pOS0gweVNKWTIwdTRMY18yWmtLX2x0WDJMTEphWUp2WWFLSjVnUWdRWk5qck9mRFlJeDJiSkZZ?oc=5",
+      "date": "2026-12-21",
+      "source": "WSJ",
+      "ko": "미국 증시 상승세 지속 중이나 AI 부문의 변동성 우려 여전"
+    },
+    {
+      "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ0JWdDhPN0ZzZi03bFRzcE1GdmZrMGNNakJYN0lGWFh5V2dBOGtNUzREVGJnOXpfVVFzeE02QnAxdEZxV2o4aml6a2xrRVN4bTJGakFCdllVUXNMdEZUSDBERFhKWWQ4Z2pKeEkxWGJKLXlaN1NOdDAzajlVTTRQVi13RGhZbVNCVF9VaDQzbF9aY0VEbEU2dHpraU9ZUXZOR2o4am13VzQwNXplYmpBVGU1YV83ck5NdkFvX1F6ckUzWlU2d2pwMno3VEYwTFh1R2xHcTlfendHODFrQzJUS1NKeHhpZ2NCTzVZVC1saXE2VEhZTk1ONTl3?oc=5",
+      "date": "2026-12-21",
+      "source": "Yahoo Finance",
+      "ko": "엔비디아 하루 952억 달러 시가총액 변동으로 역사적 단일 일변동 기록"
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$141.44",
+      "change": "+0.22",
+      "changePct": "+0.16%",
+      "up": true,
+      "news": [
+        {
+          "title": "Nvidia Stock's Biggest Risk in 2027: Its Top Customers Are Building Their Own AI Chips",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTEFhTEY1UzhwbGhiQllpeDgycmtNQTc2VHdfZTZ0YzBHQVpXWmFnSnhUaUFIaFNiUV9pR21tQ3lmV0ExWVdkdmducER3bU9tZjJuaEczc3dMcDIyS3dXSXhqd1lGOVFTVXZnMU12VHdtbnBFQldCaDF5UC1oVVM2eWxZWGNDTFBVNTFjMGppMWE2am5GcVJXR3ZYQ2NvSjdjcENudkFEQXlDR285NWpPalJMUlNZR09vbUQ5MU1fbEczUzVtZWpj?oc=5",
+          "date": "2026-12-21",
+          "source": "The Motley Fool",
+          "ko": "엔비디아의 주요 고객사들이 자체 AI칩 개발 중으로 2027년 경쟁 심화 전망"
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$59.20",
+      "change": "+0.40",
+      "changePct": "+0.68%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$358.04",
+      "change": "+2.98",
+      "changePct": "+0.84%",
+      "up": true
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$800.00",
+      "change": "-6.37",
+      "changePct": "-0.79%",
+      "up": false,
+      "news": [
+        {
+          "title": "Micron Just Demolished Earnings, but the Stock Is Still Plunging. The Reason Is Obvious.",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHY5QjNyTWhod0N6ZUJTN2tZZ3VGb2p5TTVjZy12eFpIenphTjlqQk1HNEdWcjNldktLcW5pZURTNFUxNjNJckhHMzlqdkg0RzkyWlFtVW1ZcjJ0SE9aamxYY3kzcUNmVnAtXzBsZ0dwNzFBeC1VTDRMaDFPenlCVmp6cDFleER3RmNfcUIyTFQ1T2xoRm5vamctZFNoVkNkREhsXzE5MHVqNFFoQ1hTYmZnY1diMGhZVl9hYjFDOHhkRUY5N1Aw?oc=5",
+          "date": "2026-12-21",
+          "source": "The Motley Fool",
+          "ko": "마이크론이 실적 대폭 초과 달성했으나 주가는 하락하며 시장 약세 반영"
+        },
+        {
+          "title": "3 Reasons Micron Stock Hasn’t Peaked Yet",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBwNkhFUTBtTWJQYjRNVlZuMjlHekhJSWRXdV9fdVJGN0VNNWR1ck1BTUVqZk80UUxVSDBVR3cwRnl4Ui12bUlVQUllV0JMZW1tbVNoUDhqaDFrYUt2UmI4anZ1Ny1BTDhQMjR4MWdvSURHSEhyMUktWkVkaTdaQQ?oc=5",
+          "date": "2026-12-21",
+          "source": "Barron's",
+          "ko": "메모리칩 수급 부족 심화로 마이크론 주가가 여전히 상승 여력 있다는 분석"
+        }
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$131.37",
+      "change": "-0.89",
+      "changePct": "-0.67%",
+      "up": false,
+      "news": [
+        {
+          "title": "SK Hynix ADR falls nearly on China demand concerns",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVzZKWWJMU3Y5OFd0R1FEXzNrN0tIc0ZObHJYemtRLVlvRk54SHVIY3E5cFlQLXJIR2tNZnEzWGFveXRUVWc2cjIzM0l0dEdQcjd3c2o2dnA0OVBPRUNjUVpvVGJLbDFsUUZaWHlONTdhc0xuaUd6QjlVS2JFX1lPMXRGYlJ2YkhPeWVucWVxbU0yT2V1VnVFUVJWM1dfMWFodTNlVEwxcw?oc=5",
+          "date": "2026-12-21",
+          "source": "StreetInsider",
+          "ko": "SK하이닉스 ADR 하락, 중국 수요 부진이 주요 원인"
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$146.41",
+      "change": "-0.42",
+      "changePct": "-0.29%",
+      "up": false
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$207.04",
+      "change": "+2.78",
+      "changePct": "+1.36%",
+      "up": true,
+      "news": [
+        {
+          "title": "PLTR Stock Rises Premarket: Palantir CEO Alex Karp Signals Shorter Contracts — ‘Pay Us A Lot Of Money And Re-Up When You See It’",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSlN0clVxNTM0bG9CWDJoNXlGVmxFU1hRVmUyeVZkQVBvZXhYZXFxVUVMbEZSRllYMlIxWWt2N1haM01mSzl1a011TG9WUjBJbS1UR3JEZzNLd3g2SFd0S1hLRk5feUJpeFFOVmo4OUxqZjU1MG5ydTcwazFUTU1QT3JLV091dUI4ZUNmdE9oblJQdzd3QjJudEtFTTRCNHpZdUE?oc=5",
+          "date": "2026-12-21",
+          "source": "Yahoo Finance",
+          "ko": "팔란티어 CEO가 단기 계약 체결 전략 발표하며 사업 모델 변화 시사"
+        },
+        {
+          "title": "Palantir Stock Nears 52-Week High on FAA Contract Buzz and Surging Enterprise AI Demand",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaGtaakpocnlxdWFjeFdNSUdCYWRudTFoaXFTWjFkU2FCem5EdU83cWpieXdqY0ZqWnFBUlp2WGJwTWk2SVR5TXRRaU1CU0ZPMEFxTk5fVnQ3dzFWT1RNUXFneTlLWmp3LVJ6b0tFbkZRSG9jR092NEg0OE11Q3FCRHpCVndxa243dWJkdlJXN2dWWnB6d193Qjlkcm9zbzdpZHhta3lDSTJSVHk0ajdxMjd1bllGSHNNUVNEbGRiUGFHUUdINWVpNS1xNU0yeHNXOUhDbW90VQ?oc=5",
+          "date": "2026-12-21",
+          "source": "Benzinga",
+          "ko": "팔란티어가 FAA 계약 체결과 엔터프라이즈 AI 수요 증가로 52주 고가 근처 도달"
+        }
+      ]
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$148.50",
+      "change": "-6.57",
+      "changePct": "-4.24%",
+      "up": false,
+      "news": [
+        {
+          "title": "Michael Burry Says He's Getting Close to Shorting Anthropic After a 27% Weekly Surge. Here's What It Means for a 65-Year-Old With $150,000 in ANT Stock",
+          "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxORzVmbGQxZExGbVBLaHpLckxTT0I2R2plTG43dFlLWS1WRC1KYTRMYjdFTktrb1B4UnpBM2dKMUNDYmppenNPS1hVYTl3SWZxV2ZiM1B2ZzNHVWFhLXN3X05heUdIY0x4eHpXRms5MFQ0c3VmV0JjNG1hMnRSdjdJbDF3REJRdkVUejBUbTNHREJnQ0NjN2Y4RldfZjJvTzBoTHlzSDBwREtwNnlvZ2xUb0h0WVMxc2h0MWVTVW92eWUySXRHOVR5ZVZKc1JTYl9XZHYydkJNdlRvdExKcklzTndCWnB1MS1jTWMtYTR6blN0WkN6OTJjcUh0YzBuNERpRjB1LVpaa3plZWxEZTltSVdCdUd0bjhK?oc=5",
+          "date": "2026-12-21",
+          "source": "24/7 Wall St.",
+          "ko": "마이클 버리가 앤트로픽 공매도 임박을 시사하며 주가 조정 경고"
+        },
+        {
+          "title": "Nscale's Data Center for Anthropic Damaged Before Pause, Report Says",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXhzdXBpS0pMU1VkV0FGVmVPVmhCZU93RUx1UUluMUo0Yk51eVFIVnV5N3RsVlNRTXV4LXVETkk3eTNVWUN1d3JnYzI4b0poU3NDQ0ZlZy1JaDlKM1lNSHRiRV9uSHVBRGJsTV9sanExWGlSLTlJNHNIMll4dUtGbXBsd2VBUmJyeGlBRlh4dUlEbzZRdEdaMmxNTDBHU3pfaXc?oc=5",
+          "date": "2026-12-21",
+          "source": "Yahoo Finance",
+          "ko": "앤트로픽의 데이터센터 손상 사건이 운영 차질 초래"
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$210.72",
+      "change": "-2.15",
+      "changePct": "-1.01%",
+      "up": false
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "SCOOP: OpenAI, Anthropic float multimillion-dollar deals for unreleased frontier AI",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWFFqbWxoUFdFbV9nRENtWDRVNldlaUJDcml2bDJxYjZCQ3RVZzJZZjVFcnJTZjRucU1WVWVmVUMxTGpmSjg5Q0djeVZXZ0wtU2Iwcl8tckJNZXQ4TTFtZTcwZHRkN0VORk1qZG55aTRHM3BZanBuVE9mTHJ5SFR0UkVyN1lJdw?oc=5",
+      "date": "2026-12-21",
+      "source": "Axios",
+      "ko": "OpenAI와 앤트로픽이 미출시 프론티어 AI 모델 독점 판매 계약 추진 중"
+    }
+  ],
+  "summary": "주요 지수가 소폭 상승하며 상승세를 이어갔으나, 앤트로픽의 나스닥 편입 후 급락과 메모리칩 약세가 주목된다.",
+  "generatedAt": "2026-12-22 06:31",
+  "date": "2026-12-22"
+}
