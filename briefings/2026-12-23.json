@@ -1,0 +1,183 @@
+{
+  "sessionDate": "2026-12-22",
+  "sessionDateLabel": "2026년 12월 22일(화) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,318.07",
+      "changePct": "-0.42%",
+      "up": false
+    },
+    {
+      "name": "나스닥종합",
+      "price": "24,745.98",
+      "changePct": "-1.08%",
+      "up": false
+    },
+    {
+      "name": "다우존스",
+      "price": "49,781.23",
+      "changePct": "-0.04%",
+      "up": false
+    }
+  ],
+  "news": [
+    {
+      "title": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQejRpRFE2YktENXdPem9PeEZtUTBCRzZ5Njh5R0lBZ3FUUkxlcld1WHk1QW1sQ201T2lFSHdfOGNBS2piYnpQeE1TX2Q5UldXRlBCRHZWZ2M5LTBHWUI3ck1sX3lCbk1pV3JGZ1E5VGxvQ1JGZy1SLVBLMV9LT1BDQl95cDJjZU9PQ3FzRm5DMGFOWFFOOWs3Sy1fY20tUGJ5NHBWV0k1RWRia2NOQXBxLTA3OFpncHpHZWZR?oc=5",
+      "date": "2026-12-22",
+      "source": "Nasdaq",
+      "ko": "중국 칩 규제 강화로 엔비디아 등 반도체주 동반 하락."
+    },
+    {
+      "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
+      "date": "2026-12-22",
+      "source": "Yahoo Finance",
+      "ko": "S&P가 엔비디아 신용등급 인하, 주가 4% 하락 주도."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$134.93",
+      "change": "-6.51",
+      "changePct": "-4.60%",
+      "up": false,
+      "news": [
+        {
+          "title": "Why Is NVIDIA Stock Falling Tuesday? - NVIDIA (NASDAQ:NVDA)",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTEwzeGNQcWxkOGdwQVVkVzNqYmxfVGdJWmhleXlGdkVZOWpKNlJvT09zZllSQ0Izay1DTmhaY216VTVxRW9pdVlaRXYyVk5QVXoyNE9xTzhOaUJSblpZNm9RN0Zqbm1TeHpCVmdOWHpZSnc3SE1FTkotRXRwQWI2OHBLY2NJYUpQZjJ4b3ZfUjN2eHhfN3BvSU9LQ2c?oc=5",
+          "date": "2026-12-22",
+          "source": "Benzinga",
+          "ko": "엔비디아 주가 하락 원인 분석."
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$56.87",
+      "change": "-2.33",
+      "changePct": "-3.94%",
+      "up": false,
+      "news": [
+        {
+          "title": "INTC Stock: Intel Eyes $22B China AI Chip Deal as Nvidia Faces Restrictions",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT0dGWmhRby03am14SEM5eV9UTmhCSnM0TTZsZFItS2JxS1JRT2JWMGFpaEVLNFVLclJLeWhPX0p1MkJZeWhsY1p5MGR2Q1RyWl8zbmRXRHhsVHlIQ0k1aTFUSlJscTBSUEpQdzVlZ1REYk5vMGlhZHlmWDlhNzI3bkZWRnl6SUhUZV9vaGJxQUdfMFp3UWktMDZ5eW1ITXVESmRURGMzTU5HV25ydl9IZWtVRdIBuAFBVV95cUxQVWN2eExvYVpiYnFLaGw1X2ViQlZkcW9IZ0RZWUlGUy1fZTk0OVl2TFNBZ3F0b1hRQVd2dzVSXzJwa0QtdVZMQTN3NWlTMzlJbERCN2hXNDlTYzE5S1c3blJ0bE5pUzM0bjZlWlN1MG84Rk44eWhlRGV6SzNoTUR4OUh3bHpxRVpWdHFaVFFGQ2xjdDd0M1UzekJOWGJGTTJfTThBMWdMWV8xQnVTMERwVXVGdnVXTVVq?oc=5",
+          "date": "2026-12-22",
+          "source": "Coinpedia",
+          "ko": "인텔이 중국 AI 칩 거래 220억 달러 추진 중, 엔비디아 규제와 대조."
+        }
+      ]
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$347.09",
+      "change": "-10.95",
+      "changePct": "-3.06%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$773.92",
+      "change": "-26.09",
+      "changePct": "-3.26%",
+      "up": false,
+      "news": [
+        {
+          "title": "Micron Fell After A Record Quarter, And That's The Opportunity (NASDAQ:MU)",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdFhuZG1HTG12aDJ3XzVMMlNzQmJnME9EdmVaN09IZHNySzgyT2ZNamZkTmdlT1ljM05DUXg2V2lWaTJaV2dUUHplWHJsay1xOGNQbmFlWFFMN0FITFNxQUhXdnR0WUNEMzBJLUxHb1RDNmxKOG84R1d6VWlHbmxxdjVzZGhOUFBxWVFtcll0Y3ZLbFF5cURiSUdycm5wTUF0aTlF?oc=5",
+          "date": "2026-12-22",
+          "source": "Seeking Alpha",
+          "ko": "마이크론이 사상 최고 실적 발표 후에도 주가 하락, 매수 기회로 평가."
+        }
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$125.34",
+      "change": "-6.03",
+      "changePct": "-4.59%",
+      "up": false,
+      "news": [
+        {
+          "title": "SK Hynix, Samsung and TSMC Stocks Slide as Congress Sends Trump the China Chip Bill",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVnBMNDNpbVZJLTlXdTBmOFRDdUFmX0toZGJBcGhSYmVabjVVdDdTNUpWM25MRkdBVVY3R0FtTHhpQUEtLTZLOG9pRzRQaENrVUU2aHpGbUtBa0JEX2RJMzBZNTRyeWtiYUdUNmJ4RUhVSk01VDRuQWlpTHBaWkQ2MXZHR3ZvV2ZhdFdfaVR5VVE1TXVkajFnRTFRSS1qaGxrNUozbDVULVVWQmVFX3RpNXd2cDJxMTB3Mm9oWVNzLW41MF94?oc=5",
+          "date": "2026-12-22",
+          "source": "24/7 Wall St.",
+          "ko": "미 하원이 중국 AI 칩 수출 통제법 통과, SK하이닉스 등 한국 반도체주도 타격."
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$133.86",
+      "change": "-12.55",
+      "changePct": "-8.57%",
+      "up": false
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$205.75",
+      "change": "-1.29",
+      "changePct": "-0.62%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$137.85",
+      "change": "-10.65",
+      "changePct": "-7.17%",
+      "up": false,
+      "news": [
+        {
+          "title": "Anthropic Doesn't Sell Chips. Why Is the Stock Falling With Nvidia, Broadcom?",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS0pMWFZCdWFraWFjVjVhTHJsdWpjVVhhWml6Z3N6c3h3aTU4Y2EybjJBM2RmdHRTQmtFaU8xYmJuaUFLSlZQSzVIMVdUZ0ZESmVTMWJVaDRkNHZ2b0FsTWwyNU1jeVdURWMwZUwtaFhwY2JsRlYxNUZoY3czRlpkV005ZEpNV3hIU3JSU2NDQjF6LVBTc0VEcmFWZE1QVVA5cExkNFE4OUtZdWJhS3JaaURJaXk3NWZiUlU1NUpoWURkWVNmYjAxeDZkWEgwNmM?oc=5",
+          "date": "2026-12-22",
+          "source": "Benzinga",
+          "ko": "앤트로픽은 칩 제조사 아님에도 반도체 약세에 연동 하락."
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$207.01",
+      "change": "-3.71",
+      "changePct": "-1.76%",
+      "up": false,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNUXN3RnVwZ08tVC1nXzdFQ2phQ2IwYmloZlpiMkRWY0xkTk1PcHYxbWxoMnhrMHcwUEMtaVoyRzRVSnZkLW02OXdoMDB2bUVOTkR6YXI3aUJHWm5PakcxZmVHWjBNOXZSMW1la0xJbVZJRko2UkhGd0ZBQ1FjUWp0TWFXNC0?oc=5",
+      "date": "2026-12-22",
+      "source": "Financial Times",
+      "ko": "앤트로픽 연구 보고서, AI 에이전트 감시 시스템의 취약점 지적."
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic’s AI agents bury themselves in bureaucracy, asking for permission 61,435 times in one day and adding 11 agents just for paperwork — internal rulebooks surged 1,200% in three weeks",
+      "link": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQbVBHTFd5SlhCaEZ3ZUdiSllfYUxuS1NKMzlCOFByeUhUQUo5SmRTZkdoWjRYUFRFU0VFMWFIR05jalhZYVRILUM0aTVfYnI5UmVxU1gzR1pkWFdTQVgxeEhtUTltUjRBYW1HSXlsZGwyOTVSbThYSmV4UHVqZjNuaURRUDZ4S0NmcWI0ZGZxZDJJV1JBRjdsZ0Q5OWxaSVNVMHBsclNEMWlFUUxxd2ZqNlR4TTJaN3BEaXpGZUVxcW54V3NNaXV1bnJCUWNZNjhPVjcwMFpJejNtY1NTQmplclRHNDNzWXZNVl9hZndjRTB4TnQ3UHFQWDBBX3hEVUlSSFVLWXRTQk4yekxrWVU2RHcyX0hURjRtbm1qdFZDeVEyZExWSG44XzB6NUFRa2pLTjVncURrbmoxOHVSa2tMWDVvaDVydlpzRkVRUzdHTmlJNDFBcTltZGNqNEpRYUlGVmQwOGg5Zm1MMk9uek1ldk0xT3lWUQ?oc=5",
+      "date": "2026-12-22",
+      "source": "Tom's Hardware",
+      "ko": "앤트로픽 AI 에이전트가 과도한 보고 절차로 비효율 초래, 규칙 1200% 증가."
+    }
+  ],
+  "summary": "중국 반도체 규제와 신용등급 인하로 반도체주 전반 약세. 나스닥 1% 하락.",
+  "generatedAt": "2026-12-23 06:30",
+  "date": "2026-12-23"
+}
