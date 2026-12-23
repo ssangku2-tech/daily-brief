@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24 06:01",
+  "events": [
+    {
+      "title": "수영",
+      "start": "2026-12-24T11:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "병한형 결혼식, 12:30 선릉",
+      "start": "2026-12-25T12:30:00+09:00",
+      "allDay": false,
+      "location": "아펠가모 선릉 (서울 강남구 테헤란로 322, 한신인터밸리24 빌딩 4층)"
+    }
+  ],
+  "unreadCount": 1239,
+  "importantMails": [
+    {
+      "from": "오명섭님(OMS) <oh.myeongseob@sk.com>",
+      "subject": "이작가님과 기한선임팀장님과의 만남",
+      "summary": "개인 연락처와의 미팅 관련 메일"
+    },
+    {
+      "from": "Korean Air <koreanair@email.koreanair.com>",
+      "subject": "[대한항공] 스카이패스-아시아나클럽 계정 통합 완료 및 마일리지 전환 방법 안내",
+      "summary": "항공사 계정 통합 완료 및 마일리지 처리 안내"
+    },
+    {
+      "from": "PhiljaCare <noreply@philjacare.com>",
+      "subject": "[PhiljaCare] 624681 is your sign-up code",
+      "summary": "서비스 가입용 인증 코드"
+    }
+  ]
+}
