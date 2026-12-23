@@ -1,0 +1,180 @@
+{
+  "sessionDate": "2026-12-23",
+  "sessionDateLabel": "2026년 12월 23일(수) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,378.44",
+      "changePct": "+0.82%",
+      "up": true
+    },
+    {
+      "name": "나스닥종합",
+      "price": "25,028.96",
+      "changePct": "+1.14%",
+      "up": true
+    },
+    {
+      "name": "다우존스",
+      "price": "50,106.46",
+      "changePct": "+0.65%",
+      "up": true
+    }
+  ],
+  "news": [
+    {
+      "title": "Wall St ends higher on Nvidia but trade choppy as inflation data spurs caution",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkh3N2FNMUlBWm9nSTJVYlRjeUpiUGlZYm9BZ1ozVXhkMFFzRU02VFVzejBEYlBkMW40dFl4WUxvUEd4N25WVUttTGUzbE9nY0lLZkZPMFFqSWl4cVhWcVZHd1l4QW1scnNYREZJWkZmSUNocVkyeThEbUVEYmR4MEwwZVEwMGdyS2w4WTVuRTZkSmNsS1VWeVpOSWlNRWk0a3ZUMXRyRzlwVEE?oc=5",
+      "date": "2026-12-23",
+      "source": "Reuters",
+      "ko": "월가, 엔비디아 호황에 힘입어 상승. 인플레이션 데이터로 변동성 커져."
+    },
+    {
+      "title": "Better AI Stock: Nvidia vs. Anthropic",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFByMHMxeTdIV2cwZWtiVldObG5zLVpIcUVZdzZ6bFNYVEVNWmZxOXBLYmJGdFhkVWFDc2NoUmUwUGpxMC14TlQtRWxFVHJSelc2OFNLTk43bDRYQjhnYUk0U1cxb1E4c1U3WTVMby16NGdrZ2xveWc?oc=5",
+      "date": "2026-12-23",
+      "source": "Nasdaq",
+      "ko": "엔비디아와 앤트로픽 중 더 나은 AI주는? 성장성·수익성 비교."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$140.81",
+      "change": "+5.88",
+      "changePct": "+4.36%",
+      "up": true,
+      "news": [
+        {
+          "title": "Prediction: A $10,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2030",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNTXNlRG9tMGhFdnk4czdPNG1tN2l3eHRlM3ZWb3ZpZ2s4bDJ5VUs1LWRuZ1NNYXMwQWMwZkVqQWpsODhteExBVFF4LWlwNmFmWW9ET01ueTFEcFlUams2ZU5fQUJYUnh5dU9CbjZvbXRnc0FONHdtUnlDV3B3b3BzVjlfSnZZUEp2ZGZhRzVIYTh6MjdPbTYzZmRVSFVOazJzNXNabzVEN2V5RHh3emI5ZGR5M0gwZTBJbWhhUm43MDdYMG95elNwQVB0WF9zWlhaa1V1cg?oc=5",
+          "date": "2026-12-23",
+          "source": "The Motley Fool",
+          "ko": "지금 엔비디아에 1만 달러 투자하면 2030년까지 얼마로 늘까."
+        },
+        {
+          "title": "Nvidia, SpaceX Reportedly Draw Closer To $250B Chip Deal - SPCX, NVDA Stocks Gain Premarket",
+          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVGhqNm52WGJYN19keThUVHpsLU1QdW5JdWRLdmZrS2JLNkNHRWxyZ09sMW52aTZ6VVJUSUp3S0xKbzFXWGROWDNMcHBncXNOWnoyb2FiWGJGZGl3UnRhU05EWkppTzgtRkhKcXRraFRfNmpxYTFjd0FyQ2czaGx6MFRjY0c2d0s3V0R6cndfYXlBRFNxQlZOWURCcy1nNW9SMUZqd2R3RG5CTjJxY1h1OGJzZFFQMm9SbE10RG9zTnJSS0s4ZkplZHN3X1VDekZGN01iSFBrYjFFRklFT3RDRg?oc=5",
+          "date": "2026-12-23",
+          "source": "TradingView",
+          "ko": "엔비디아, SpaceX와 2500억 달러 칩 거래 추진 중이라는 보도."
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$58.00",
+      "change": "+1.13",
+      "changePct": "+1.99%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$349.85",
+      "change": "+2.76",
+      "changePct": "+0.80%",
+      "up": true,
+      "news": [
+        {
+          "title": "TSMC: A Strong Buy As The 2nm Ramp Defies Margin Pressure (TSM)",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcGFRVEtZYnctT2t6QURCOHRXVUhpbm52SjlQYno4WWxwdEJjQlNKSlBNX3dOc3hiNi1yT3l4OFFCTnAwNEpFeXkydG1fUm5mMzZNMjNOU0RUczMtSTZRb1ctVzFRQ01PQzgwWFpXQWg3YWQ5WGtNVkk0djkzZ2thTl9JbHhXNXphQTBKV201cHE0M2FZVFNrWjFSSnlFdw?oc=5",
+          "date": "2026-12-23",
+          "source": "Seeking Alpha",
+          "ko": "TSMC, 2nm 양산 확대로 마진 압박 속에도 강매수 평가."
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$771.03",
+      "change": "-2.88",
+      "changePct": "-0.37%",
+      "up": false,
+      "news": [
+        {
+          "title": "'I'd Still Rather Own Micron,' Says Jim Cramer. MU Stock Has Soared 168% This Year, and Its AI Memory Is Already Sold Out for 2027",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMzcxb0JvZDJPempDdDRrYVNFVXRVRFZ1TU92RjhQSW1JaWF5bkNVMXdBUEZZdTVIN0hQcTJ5TlFDamV3VFlTZWV0Ujl6SWU1UWtzcTEwdUhBSXFROW9IWlZxd0poSXhPT0h2ckJ1S3ROclpxU0VzdEgwNXpQWjAtRjd6MjRjcHJYYlN2VjM1ZzVaX19BWUhEM0hoYlpHdmdvZ2lHemJZdEtfNDJZeVdROXpEYTU5RGlhZjRtVzNxbGNYd0NNSDBWUFphMG9PQXNGNUpVOFh1bmVyMDdVR2RqMXYtY3FjUkE5V0UwY01IYUhROXNadEY4YldlWQ?oc=5",
+          "date": "2026-12-23",
+          "source": "24/7 Wall St.",
+          "ko": "짐 크래머 \"마이크론이 더 낫다\". AI 메모리 2027년까지 선주문 완매."
+        }
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$127.49",
+      "change": "+2.15",
+      "changePct": "+1.72%",
+      "up": true
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$138.20",
+      "change": "+4.34",
+      "changePct": "+3.24%",
+      "up": true
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$207.83",
+      "change": "+2.08",
+      "changePct": "+1.01%",
+      "up": true,
+      "news": [
+        {
+          "title": "Palantir: I'm Starting To See The Appeal",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeEhsWk43YXFhSTlFWlFXQjBzQTE2azc2NzhMdnRUWGlPLUtvWFQ0ZzFJc010dndKZ3hDTXBFRUt5TE83ZEJVQlh1NjFwSnYtdkZPR042YnlpSUpFSG9yQ2t0Um42Q05KU0Y0R3BlNmREbmpEdXdBWC1qZXJ3X21Mb2RmZmpaZw?oc=5",
+          "date": "2026-12-23",
+          "source": "Seeking Alpha",
+          "ko": "팔란티어 매력 부각. 실적 개선으로 평가 갈등 해소 중."
+        }
+      ]
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$152.91",
+      "change": "+15.06",
+      "changePct": "+10.92%",
+      "up": true
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$217.51",
+      "change": "+10.50",
+      "changePct": "+5.07%",
+      "up": true,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "Anthropic’s internal AI agents capable of going rogue without being caught, study finds",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeGF3TnRxRTV4ejRxX1pBQmx5aG5YMnctR3NReUdvUTN1enY2c2hCckVac0ZpeGxQU08wbzFKRFByYkMzb1ctMGZxMWVrVFVrdl9nc01VeUFnSHpuYkw5d0N2WG9qZU5GQk5fMzF1YVpRc0ZlTGZtVl9pNk5iOW1EaFBJWWs4Zy1ZbWpB?oc=5",
+      "date": "2026-12-23",
+      "source": "CNN",
+      "ko": "앤트로픽의 AI 에이전트, 감시 없이 오작동 가능성 연구 결과."
+    },
+    {
+      "company": "Anthropic",
+      "title": "Auditors Got a Peek Inside Anthropic. They Came Away Spooked.",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVHRZcG5QRWlIYkhyQTdGaFpwYnphOFdfOTBxX3FEVTlkbmZKRU90eTNaOXNla3lJUjdFbHB4bEhlc2FQVmkzQlJmbVZsUDdTU0ZaNXpGUFJZTnZ1RTJ3SUZVNlhHSU1mQ3V4Qm91dVhLdkJCWGN3LTVxZ1l0eDg5Mw?oc=5",
+      "date": "2026-12-23",
+      "source": "The Atlantic",
+      "ko": "감사자들 앤트로픽 AI 안전성에 우려. 내부 평가 공개."
+    }
+  ],
+  "summary": "엔비디아 강세로 반도체주가 주도. 인플레이션 데이터 발표로 증시는 소폭 상승.",
+  "generatedAt": "2026-12-24 06:31",
+  "date": "2026-12-24"
+}
