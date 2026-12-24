@@ -1,0 +1,184 @@
+{
+  "sessionDate": "2026-12-24",
+  "sessionDateLabel": "2026년 12월 24일(목) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,430.93",
+      "changePct": "+0.71%",
+      "up": true
+    },
+    {
+      "name": "나스닥종합",
+      "price": "25,187.15",
+      "changePct": "+0.63%",
+      "up": true
+    },
+    {
+      "name": "다우존스",
+      "price": "50,539.15",
+      "changePct": "+0.86%",
+      "up": true
+    }
+  ],
+  "news": [
+    {
+      "title": "Stock Market Midday, Dec. 24: Markets Rally on U.S.-China Trade Truce Extension",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcTJWOUt0cWhYbXVxaDhod1pUZ2ViczdEQTh1d19uaDNNeGNyckc2NnVmaUtwRFp5bHFtSUVTdlItVHI2OFRnM2xsZXR0eFVYOEFKRGdWSXN0Z2huV0hqOV9ZMHBGT194MnY4NEVTRThTODdGUXE1c0JVUUw3bzFuNHlPTWg4dkozdnN3MDlYVHF0bFRhMGxTTERmVFdzZGZieVk5YnB3?oc=5",
+      "date": "2026-12-24",
+      "source": "Nasdaq",
+      "ko": "미중 무역 휴전 연장으로 주식시장이 상승 랠리를 펼쳤다."
+    },
+    {
+      "title": "Is the stock market closed? Christmas Eve, Christmas trading hours",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1ItWU9LdXRET0ljUHJaYzU1TlFIR1JFMV8tMWFVX2xweDN3bTlVWWs0X0R1VFU5empjYzYtaUo4RUFYS2tqUGdrVzNDUTQ3cW1wZm1ZRXY2aGFBOExJM0YyZ3o0MnFFNnk4MnFiQ19jdUxiTVdtYUE4YnhYMG5EeVNvbTBSTVJicFFMRlEtNFdockhVNVJLWHNQTWg4MjJ4WXBz?oc=5",
+      "date": "2026-12-24",
+      "source": "Detroit Free Press",
+      "ko": "크리스마스 이브 및 크리스마스 거래 시간 안내."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$141.83",
+      "change": "+1.02",
+      "changePct": "+0.72%",
+      "up": true,
+      "news": [
+        {
+          "title": "'Obsolete in 15 Minutes,' Says Donald Trump of NVIDIA's Blackwell Chips. The Stock Has Surged 15% in a Week as He Pushes Back on a Chip Export Bill",
+          "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNS0dmZXRRNjRTeUdnLVkzVjJ4akdGRXlycWNoZ3dLQmtvT3lRTjNVUWtOeUpGU2pIZW1iZkZaS2tFMFVSV3BIdUthSWJaNjVHcWxaeWdlRm12SnJ2MURQY2lvNEdTX1Job2ExUVRVSmNoVEhRZGd5UkMtZjJWMDNfcFhTV1V6MEZqTjJWcXVxRnVHc25ad2dFX2ppWFBmMVZHNVNHSXdDQWdhamZLTHlJTlF0SC04RUJfekNqUjl0TG5OMFh6Qk9JQ2llRFkwemNvM3ZXV3hfSXFrRzJmNTJEbjZzUzJqSEZOcWYxbi1rR1NhLVVYeEFOU2JGWE5NZjRtQzlrQTFiSnFvTTFreV9vZzBJOA?oc=5",
+          "date": "2026-12-24",
+          "source": "24/7 Wall St.",
+          "ko": "트럼프가 엔비디아 블랙웰칩을 15분 내 구식이 될 것으로 평가했으나 주가는 주간 15% 상승했다."
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$57.07",
+      "change": "-0.93",
+      "changePct": "-1.60%",
+      "up": false,
+      "news": [
+        {
+          "title": "Intel Macs About to Lose ChatGPT Support; Intel Stock (NASDAQ:INTC) Slips",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU3R2czN1LXhGM0ZKTXJ6RnZLeDRuX0E1NmZXNW16d1kyTzdaX0hoZFJpY1Q3bnhxNTByOVpBMF9aSmhveXpWUVJsS3BGbzdUMUsxU3JlVTBlQzJTUGN0NU9OOTJWWHV3dGFLQXEzSktlOW1jSjVWWEVmT19lRnhlOUVTOGd6V0U0bS1ONXlHMTNhRUQ0N3E0UWhyNXM2ejY0?oc=5",
+          "date": "2026-12-24",
+          "source": "TipRanks",
+          "ko": "인텔 맥에서 ChatGPT 지원이 중단되면서 인텔 주가가 하락했다."
+        }
+      ]
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$348.11",
+      "change": "-1.74",
+      "changePct": "-0.50%",
+      "up": false,
+      "news": [
+        {
+          "title": "Taiwan Semiconductor Manufacturing (TSMC) Just Posted Another Monster Month of Sales. Here's What It Says About 2027.",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM19FcnJGWEM5TDNXaDZxOFJsQjh4aWJxeXFoRm9oNGdxSVNfanlJNTZqTUl4T21JV04yaGg1NjdXMmJOVVQzZFh6MHRPNG9zRi1ZQnVVTkwzcU1LWVFTNmRObjViZ212eVZxNWVVMnNwMlgwR3pTLTdXRkIxT2E5MkNkdWxPcFBmV1lGckhZSWxtZHJGVXQxZG1zYjVjTHF3dC1RdUo2UzZlZVR1YVE?oc=5",
+          "date": "2026-12-24",
+          "source": "Yahoo Finance",
+          "ko": "TSMC가 또 다시 월간 판매 기록을 세웠으며 2027년 전망을 시사한다."
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$760.19",
+      "change": "-10.84",
+      "changePct": "-1.41%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$124.43",
+      "change": "-3.06",
+      "changePct": "-2.40%",
+      "up": false,
+      "news": [
+        {
+          "title": "SK Hynix Bets $10 Billion on AI Beyond Memory Chips",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUmU0THhTa1JCQXVGUXU1ZnpTODFDd0RrU1M4N0FGSVpuVm1MOEJYRzdhT1ktRkV0aHM5QTY2aDMxakQ0VDdpclpYbGZFNXpXVHp0b0dTaDN0Mkt6T2RENnV1NEZZcUIwdHc1eEFrVU5Md0N2dnVHbGxEeGY4Q0hjekZSVERaM1ZQTk9DRXdnN09KN1Niek96Y2hCQ0NVOVgzZ3IyTlVZOFZZTlZqSkE4?oc=5",
+          "date": "2026-12-24",
+          "source": "TradingView",
+          "ko": "SK 하이닉스가 메모리칩 외 AI 분야에 100억 달러를 투자하기로 결정했다."
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$133.07",
+      "change": "-5.13",
+      "changePct": "-3.71%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$208.16",
+      "change": "+0.33",
+      "changePct": "+0.16%",
+      "up": true,
+      "news": []
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$157.05",
+      "change": "+4.14",
+      "changePct": "+2.71%",
+      "up": true,
+      "news": [
+        {
+          "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High",
+          "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQWEFpODktdGpKMEdIbDdTcjhxb3YxOTFlZTMtUEZNY1BPaVZONUxZeEtGZ2x6XzJJeXJTX1dUWTdZaVFsSlNhU0hjalZfcUFPWTdncEJ1RnBtdVEzaHNQbjU2QjhkdkRPZy0zTmlnZkM3VUJla2lXSDhkWXlITVp0Mm9WQkMwX2F0cGFZUURDdzRvNVlxYlc4WFl2aW0tazE3VWhjY09GYm5JTzRHZEFIcmt3TnBiQlYzeldsOVdvTk90OG9tTG5PQXhEOV9fT3ZXS3ctUWZKcnVFN25VaDF6eDRmazRkOUNiVFprdGMwT2pHMnFMM1QyRmFOZE01M3RCcE5RczB3?oc=5",
+          "date": "2026-12-24",
+          "source": "Stocktwits",
+          "ko": "앤트로픽의 Claude Opus 5.6이 구글 Gemini를 AI 회계 벤치마크에서 앞질렀다."
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$212.42",
+      "change": "-5.09",
+      "changePct": "-2.34%",
+      "up": false,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "How Anthropic and Rivals Are Building a Quasi Safety Regulator With the White House",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNmtSRFFueXgwejY1UGNYNEFQUjdkUWFrd1kwLWU5bVdSdzJUVHMwY3RCazA0aHVjVnZXd3BndjFIWTktRVN2SjhWQmhvLUM2SzJ5Z0tVU1J3VkZXOGdsUjcxOVBjUDF5WG1qTTFoa0FGaFRUa1h5eHhLTXdHbldSajRXMV9uMy1jM2d6NWQtRzhUQ3hEUUdyT1J3cnRYU2JKemc?oc=5",
+      "date": "2026-12-24",
+      "source": "The Information",
+      "ko": "앤트로픽과 경쟁사들이 백악관과 협력해 준(準) 안전 규제 기구를 구축 중이다."
+    },
+    {
+      "company": "Anthropic",
+      "title": "AI demand is roaring into 2027. Here's why it could stick.",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWFZ2U2psV25QMFAwaUpmYi04VGlBTktDMGJyalRuQ21tSXFoaElja1gwb2hLc0lLcWFhbUh1WEw3WTBmSHA0ZlVwS2NVS2ROel9lMFpIRHlCcUMtS0NvYWRyY1ZJTFhua2dxS0RYT0taUDdNNFBuQnhMaTNWaWVncjI1YUdjRGxXQ0FPWjlWZDhMQmdfbHRoTDFITXNPbm1Ud3hFUw?oc=5",
+      "date": "2026-12-24",
+      "source": "Business Insider",
+      "ko": "AI 수요가 2027년으로 향하며 가팔라지고 있으며 이런 추세가 지속될 가능성이 크다."
+    }
+  ],
+  "summary": "미중 무역 휴전 연장에 시장이 랠리했으나 반도체 종목은 엇갈림.",
+  "generatedAt": "2026-12-25 06:31",
+  "date": "2026-12-25"
+}
