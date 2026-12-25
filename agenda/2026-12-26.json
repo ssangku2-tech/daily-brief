@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26 06:01",
+  "events": [
+    {
+      "title": "상섭, 길호",
+      "start": "2026-12-26T17:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1241,
+  "importantMails": [
+    {
+      "from": "오명섭님(OMS) <oh.myeongseob@sk.com>",
+      "subject": "이작가님과 기한선임팀장님과의 만남",
+      "summary": "동료와의 미팅 일정 관련 메일"
+    },
+    {
+      "from": "Korean Air <koreanair@email.koreanair.com>",
+      "subject": "[대한항공] 스카이패스-아시아나클럽 계정 통합 완료 및 마일리지 전환 방법 안내",
+      "summary": "항공사 계정 통합 및 마일리지 전환 안내"
+    },
+    {
+      "from": "PhiljaCare <noreply@philjacare.com>",
+      "subject": "[PhiljaCare] 624681 is your sign-up code",
+      "summary": "서비스 가입 인증 코드"
+    }
+  ]
+}
