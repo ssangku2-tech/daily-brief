@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28 06:01",
+  "events": [
+    {
+      "title": "수영",
+      "start": "2026-12-28T11:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "HLP 모임_논현 카메",
+      "start": "2026-12-28T18:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "지민 이사",
+      "start": "2026-12-29T13:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "문부사장님, 심이사",
+      "start": "2026-12-29T18:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1245,
+  "importantMails": [
+    {
+      "from": "Google Calendar <calendar-notification@google.com>",
+      "subject": "알림: 상섭, 길호 - 2026. 12. 26. (토) 오후 5시 - 오후 6시 (GMT+9)",
+      "summary": "예정된 일정 알림"
+    },
+    {
+      "from": "오명섭님(OMS) <oh.myeongseob@sk.com>",
+      "subject": "이작가님과 기한선임팀장님과의 만남",
+      "summary": "동료로부터의 미팅 관련 메일"
+    },
+    {
+      "from": "Korean Air <koreanair@email.koreanair.com>",
+      "subject": "[대한항공] 스카이패스-아시아나클럽 계정 통합 완료 및 마일리지 전환 방법 안내",
+      "summary": "항공사 계정 통합 완료 및 마일리지 전환 안내"
+    },
+    {
+      "from": "PhiljaCare <noreply@philjacare.com>",
+      "subject": "[PhiljaCare] 624681 is your sign-up code",
+      "summary": "서비스 가입 인증 코드"
+    }
+  ]
+}
