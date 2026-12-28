@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-29",
+  "generatedAt": "2026-12-29 06:01",
+  "events": [
+    {
+      "title": "문부사장님, 심이사",
+      "start": "2026-12-29T18:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "지민 이사",
+      "start": "2026-12-30T13:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "양양 친구들",
+      "start": "2026-12-30T18:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1247,
+  "importantMails": [
+    {
+      "from": "오명섭님(OMS) <oh.myeongseob@sk.com>",
+      "subject": "이작가님과 기한선임팀장님과의 만남",
+      "summary": "개인적인 업무 미팅 일정 관련 메일"
+    },
+    {
+      "from": "Google Calendar <calendar-notification@google.com>",
+      "subject": "알림: 상섭, 길호 - 2026. 12. 26. (토) 오후 5시 - 오후 6시 (GMT+9)",
+      "summary": "예정된 개인 일정 알림"
+    },
+    {
+      "from": "Korean Air <koreanair@email.koreanair.com>",
+      "subject": "[대한항공] 스카이패스-아시아나클럽 계정 통합 완료 및 마일리지 전환 방법 안내",
+      "summary": "항공사 계정 통합 및 마일리지 전환 관련 중요 공지"
+    },
+    {
+      "from": "PhiljaCare <noreply@philjacare.com>",
+      "subject": "[PhiljaCare] 624681 is your sign-up code",
+      "summary": "서비스 가입 인증번호"
+    },
+    {
+      "from": "서울시청 <inews11@seoul.go.kr>",
+      "subject": "경험 쌓아 취업까지! '매력일자리' 참여 신청하세요",
+      "summary": "취업 관련 프로그램 참여 신청 안내"
+    }
+  ]
+}
