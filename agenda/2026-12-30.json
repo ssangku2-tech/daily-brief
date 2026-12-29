@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-30 06:01",
+  "events": [
+    {
+      "title": "양양 친구들",
+      "start": "2026-12-30T18:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    },
+    {
+      "title": "지민 이사",
+      "start": "2026-12-31T12:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1248,
+  "importantMails": [
+    {
+      "from": "오명섭님(OMS) <oh.myeongseob@sk.com>",
+      "subject": "이작가님과 기한선임팀장님과의 만남",
+      "summary": "개인적인 미팅 약속 관련 메일"
+    },
+    {
+      "from": "Google Calendar <calendar-notification@google.com>",
+      "subject": "알림: 상섭, 길호 - 2026. 12. 26. (토) 오후 5시 - 오후 6시 (GMT+9)",
+      "summary": "예정된 일정 알림"
+    },
+    {
+      "from": "PhiljaCare <noreply@philjacare.com>",
+      "subject": "[PhiljaCare] 624681 is your sign-up code",
+      "summary": "서비스 가입 인증코드"
+    }
+  ]
+}
