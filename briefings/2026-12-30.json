@@ -1,0 +1,233 @@
+{
+  "sessionDate": "2026-12-29",
+  "sessionDateLabel": "2026년 12월 29일(화) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,393.40",
+      "changePct": "-0.34%",
+      "up": false
+    },
+    {
+      "name": "나스닥종합",
+      "price": "24,936.33",
+      "changePct": "-0.61%",
+      "up": false
+    },
+    {
+      "name": "다우존스",
+      "price": "50,455.94",
+      "changePct": "-0.05%",
+      "up": false
+    }
+  ],
+  "news": [
+    {
+      "title": "Nvidia Stock Could Hit $400 by 2028. Here's What Has to Happen.",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYmU2Vmp4TVNMYVBjTk9WWXpvSHE0SWJ0UHVKVFJPZUlhYklTY1Z4VE9GRUNfdF9HNjhSbXhVUGFYMUFkajJQSzVHQTFLZl9lZGJveVQxSmttYzlpejgyMkIxaHZkaWtHcHlEX1NpbXA2dXN0UVhiMWxxU3pUcTVjOVlqUjdjOFVrR2plRENB?oc=5",
+      "date": "2026-12-29",
+      "source": "Nasdaq"
+    },
+    {
+      "title": "Will the stock market crash at last in 2027?",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXIyMEFoTzVMOTZWQzRMLUVqVGRZU3hKY18xZWJFQUhrenRKc0lIaUlmMnplUllCcTVDTUpGWE1oUVpLVlBmMnlHb3o3eFgtLVpMRTM0OW9QU3ZZSzM3d3YxTW5Ub2poRVZzZ1VNRFNSd2VYZktFUldtOHhLdFN5elhyb3BzMHhKNkMtNllWc0piQnpiY2hCbFFURGlPRGlGOXpzQg?oc=5",
+      "date": "2026-12-29",
+      "source": "The Economist"
+    },
+    {
+      "title": "A Stagflation Warning Just Hit the Stock Market. 1 Stock Better Built to Handle It, and 1 to Avoid Adding To",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN2xlcW83dTY5SGNzXzJNWTdqcDVPMzZQQmVPOVFYX2s0dlZlOTl6TG9qZ2dFVDRSV0kxOFVxM3ZRa0Rod04xM2h0aEZHakVGOE1rZGpCeFJnVlAxVk5PTDRDWUNOVlYyMFZHQzgteUQzMEZxbzB2QlhubmlwRjIwTUJZYU9UZ2pNb05UbWNJTlFQZ0FST053Z0RaaUJTc0FfU1hMc1JTT1VIeU1YcEhhOF9IdENtOHc?oc=5",
+      "date": "2026-12-29",
+      "source": "Nasdaq"
+    },
+    {
+      "title": "Stock Market News for Dec 29, 2026",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE41RjZPeV9OeEhDdzIzME0xRmdnUUVfT0RJSllxajI0Q01sa3NwNXJZYm95NUtySF9BMlRzVXBrS2F4eEJwMS1RdFIwMENMcGhackMwTGFJQ1ZuZWpmSnB4bUNKbldKbW1rRHZwZENn?oc=5",
+      "date": "2026-12-29",
+      "source": "Nasdaq"
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$140.11",
+      "change": "-1.74",
+      "changePct": "-1.23%",
+      "up": false
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$57.50",
+      "change": "-0.94",
+      "changePct": "-1.61%",
+      "up": false,
+      "news": [
+        {
+          "title": "Dear Intel Stock Fans, Mark Your Calendars for January 1",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSGVpdnR0Y2E5MzhISHFiZ3lpc3JRa2paODVNMkhlN1RBRnBCUm1fd0tkNEFvd2Voa2ctMU5MMjhEeVVvck9CdnlaNFpncHFxNENfR0hCZEIwYUNCekJYeGo1OXhTMUU4T05jdUxILVQ0VFcyemhzazJ4WGVvdzhVRVYzSnZxYU56RWRpSFpoZ1R3VnItY2VkYjFFM3o1RnQt?oc=5",
+          "date": "2026-12-29",
+          "source": "Barchart.com"
+        },
+        {
+          "title": "Intel (INTC) Stock Still Looks Undervalued On Its 59% Run",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTHFCTDdVVEVESk5PeHo3MXAxcDV2cnBBUHRPUWlBaFhxUmY0YzF3SHRaazdHNFlrbVd2RGNBMFJ0SURHZDNpYng3RmJUMDN5ZFYyMnFERG1JQXE5Y1ZVbjFYSnJtT1ZfSkVxRERaMWR1czlKSmRJN1Y0SmhxTU9zbnRNU2I2U0tEVV9qUnFydVc4VnFELTlsV2NkMDZvR1JuRkVGT2JZQ1lYMkctek8yaGJ1MlNxY01Ua1dnU3lySm1nd9IBxwFBVV95cUxQclMwR2xmd2hOS0RDcHJLa2s5MlQxVk9UYkU0YnVZYXFTZk4xLUc2T3lRVkxXeDR5UVNYcVFfdFlTVl9ybEhseTFEY2t2Z3lJSkN2UjZUR2s0Qk9XcnJTVmNoTm5kbnEyalh4VEo3NlkwNXd1ZHJaUmJDT2JEcHcxdGxpYjlzd1JHMGZSSXNwUE9CUnRRczJMWUtPTnlNUzEtaWhONnBfYXFBT3VXYVk3Nm9MaEtoYzNXdW1acUhHUXhPNDNGTEpR?oc=5",
+          "date": "2026-12-29",
+          "source": "Simply Wall St"
+        }
+      ]
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$342.59",
+      "change": "-5.44",
+      "changePct": "-1.56%",
+      "up": false,
+      "news": [
+        {
+          "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14?",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcmVRb0MzdEE4NlFfcUhjQTN6dlgwSnBGNHVQaFNTdDRfamU1UTEwcHJIY3UtX3g0UDdKalloRjJyY1JZbXE5WG9NX01GZHo2ZmlmWHRYMVFqenhvbDNLOHprTktCcmxwWjU4cHhnOUl1SzFCdVMtRU4tQWRzdWtweDNfNFpCUmcxX1p0YUV3R0VmRFBPaE0wRm1ZVlRMX1k?oc=5",
+          "date": "2026-12-29",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "Should You Buy Taiwan Semiconductor Stock Before Jan. 14?",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNk43ZWZCVC11RVJzU3JncFhHaWZyRjM5Sk9tbmhoYVpJNUllck5iWEdKU1M4anNNdHpEeVgzRXpHQnVyWXdIcFFiOUs5RGcxLWJZa2N2dnFxNktHeWxTXzEwWjVoRGh3M0tfeUlEd2MyTE5OV2w2djFsSWN1dUt5TFBwOG5HY0p3bG1KbmZvVWMwUFFBYXlmbjlOdnRESXNEX3ozMUUyU25YaTJJTzVncGZSa2RzbkE0Ul9WQ0lwdHl4akthOWVra2xDQWgybTRoV2VSb1dPWlJDUQ?oc=5",
+          "date": "2026-12-29",
+          "source": "The Globe and Mail"
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$712.35",
+      "change": "-33.91",
+      "changePct": "-4.54%",
+      "up": false,
+      "news": [
+        {
+          "title": "Micron Stock Slides Again Tuesday: What's Going On?",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcmJpcW41cjFfSDF1R216MnhLd1dpd3RNeHFJaVZIUkhCWjhiS1NmbWxqRUF4S0ZXa0Fsd1ZBdlc5ZEJPTGZNUlpWSDNpTVZWMUNmMGcyZjRKRUhjVXMxazZrcWNudFJkblFkY1Fxd19BYUVpbnltVG9CMUdtQ3FDazBPNkxTX1Bnbkl3SzBiaWRFLTluakhISUswdXBBb3hrVmlN?oc=5",
+          "date": "2026-12-29",
+          "source": "Benzinga"
+        },
+        {
+          "title": "Micron (MU) Stock $746: Seoul Rebounds After CXMT Drop",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY1VvV25ZTVJrdnM1MjV1N25yNllqSHIybkYxS3JaRmhLZTZpMmN0alU4aXhVQmhKRlpWeXF4ekhzQ0hYTnl1RWFDc0hFWVZhdERqbUVtRzN0VWl4OWdxYXdYdkJsWWxFc0w2Q1FPdmdTd1NBN2V2WjdGR2ozTVF5QmQ3SmpEQU4zN3J6c2hMSFY4NTFsXzZtN2xfZWhaNmJLN3o5WA?oc=5",
+          "date": "2026-12-29",
+          "source": "FinanceFeeds"
+        }
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$117.32",
+      "change": "-4.16",
+      "changePct": "-3.42%",
+      "up": false,
+      "news": [
+        {
+          "title": "SK hynix makes surprise chip move as memory shortage drags on",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdDJaUU1ZcUdaZWVEVE1hN1RZUXNvNWl0N1d0U050UmQ0eHVkU0hmSXBFWnBNY2xIV0xvNEw3VGluT01KVlB2cldrVXhqZDBQR3F6cHVQZGc2MEpOdEdZcGxIaTh0cHhCNFFyamtjVlVzMlhrS3Q0ZnpIVHRpRzhrYmFmS2JuS2M?oc=5",
+          "date": "2026-12-28",
+          "source": "TheStreet"
+        },
+        {
+          "title": "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
+          "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdzZjRjdWMmRJa0ZUcmFhbGJmVllsX29aUDNhdUtSVG01ZGZfZ2h0UGxLX1BOc2pwcVVKWm1nN3ZUOHhvekN4N2NaMU43ekJPUUo5QXVERmRFRnh1eXlkWW95QkhETHVkUGVSZFQzbXhyX05vM0dwMVVrbGNabFZESXhXUDJNZG50WGs1ZWRLVV9jelNpTmVWMXQxTXBLeUNsa2w5OGlyU3NYMkRTallOLUFPX21aZjJucEw5WFhpeXlzQW1oeVROaFc0ekt5d1Y0b0NqNTl3bXk2OGstTWtTYVJscmFMNXlhdHhPYkZBZEJmQ3NRVGFucXItT0xSRHQ1NmtkVHlRRQ?oc=5",
+          "date": "2026-12-29",
+          "source": "24/7 Wall St."
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$129.47",
+      "change": "-2.90",
+      "changePct": "-2.19%",
+      "up": false,
+      "news": [
+        {
+          "title": "Tower Semiconductor Ltd (TSEM) Stock Price and Data",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pc2lnaHhmc3NLX2dhb05WcHRIOU9nRVF2bGE0R1VFckFKZElITUJkZXYxNTJ6MmJ4NUxPSXBZdmU2OTdzNGVoQ3kweTFuSTUteWtfN1cwUjRKcEpWWVdNdzR5UVM2eDQz?oc=5",
+          "date": "2026-12-28",
+          "source": "Business Insider"
+        }
+      ]
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$208.53",
+      "change": "+1.71",
+      "changePct": "+0.83%",
+      "up": true,
+      "news": [
+        {
+          "title": "Palantir's Market Cap Has Reached $500 Billion. Could It Hit $1 Trillion in 2027?",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa0hNUDV4dUswZHhITkdIbkJUR09VRjc2Y2ZIVFliZWwxdnUySF80TlhlVV9Rd2ZVam9rRDYzR3FvSm5fYllfLU9ZRFlTYklpSUx5VTFwODZRb01IS3AxdmU0aVFEdm0tc0JMSFNsWWZPMTJTekFERTlpOVBIbXZ0QnhCQTZMMWxHR3Q2M1ZyTTBJLUgxeS1SR1FKSUVWaW5jcG9XNUFyN1lIZUIzaFRkdnpJWlJFNi04VFBTWnp6OVVlVFpz?oc=5",
+          "date": "2026-12-29",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "Palantir Stock Is Up About Twelvefold in 3 Years. Here's What I Think It Will Be Worth in 3 More.",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOcER1Y25RRXY1dDd0dHJObzk2bFllLXhoN29henItMlZGS2VfU2lOMGpLT3pPSnZFQlNlM1YxajJmbl8wMEV3YnZULXlhUnlHTk1EZ2NGcXdzZ05iOUJuYUh3dEs0S3dNa1lSa0tsZHJ4TzFjdUgxaFJqM205blV1SVhlRFRvT0tUWGRYZTFWSGxCOXZ1T1JHQjdDMkM1cmM1d0Q2WGpZME9MVTdUUGZpVjdENkM2Vk1wdjRQenFuYWFRWW5vb3dEYU5YUFRfZWNtckJMaw?oc=5",
+          "date": "2026-12-29",
+          "source": "The Motley Fool"
+        }
+      ]
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$150.34",
+      "change": "-3.82",
+      "changePct": "-2.48%",
+      "up": false,
+      "news": [
+        {
+          "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeFNHNm9wZ2hIVURKQU5FTFVXZXpCemVCbGJ6eDlPX2lIWVhaTlktVmRZN0xObTJVeFNyY29WNmZmQmY3d3NVWmFnbDhtMWNEeGkyYXQ1MElMY3hHMmFQYVowSVBZb1NzZU1wRm5ZNlAtX1VxN1dockYwdWtBRWlNaTNqeGFPbHR5SkFYS3pWVzhRaE1oZ1RpSWtGVHlyVUNpaEJ4UE1KaG5GYWQta3hIb1F3SEdGQWo1WVpPaDZhM013SUV0cFVhOHF6MU9wLW8zcml3?oc=5",
+          "date": "2026-12-29",
+          "source": "The Motley Fool"
+        },
+        {
+          "title": "Jim Cramer drops stunning verdict on SpaceX, Anthropic stocks",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMldMMFdZR09vRnNZc3RjNTNHdzQ0WHRsWE1wWkRYOWZiaHFzLWxQblo4b3o2cEdSSV9lRHZ5b1p0Z1hwVEJXVzF6REZ4OUNzaVg4RzRJU1h4OFp6Q0ZtWnRDSVczWXB0cjlkVHV3TXNrVk5ySjFTRVJxTGdLMmtvLUxudEsxcWRLWlZrQmNCak84V053bGFFZU93?oc=5",
+          "date": "2026-12-29",
+          "source": "TheStreet"
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$208.51",
+      "change": "-5.63",
+      "changePct": "-2.63%",
+      "up": false,
+      "news": [
+        {
+          "title": "What’s The Best Case For Bloom Energy Stock Now?",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZ1VVeGs2Rzh4RzlHNWRvSjdaNklYcVgyVmF5N3VabFB6TkEzeGI5dExneGs2LXRPaFJiS0VCdVdJeUNKSDNnT2tTNkVGRlBPSUZsZ2JXdUdlTWpVQklsNTJZR29TOHpNMjdYM2lySTVuYVR5aDVwdGdkSXEwTW0zM1RfZUw4V3NMUlIxYVltb1NYQV90bzVOUjJMU3lfTFZyTjNMSHd4bTN4dw?oc=5",
+          "date": "2026-12-29",
+          "source": "Trefis"
+        },
+        {
+          "title": "Mizuho Names Bloom Energy (BE) Its ‘Top Stock Pick’ for 2027 amid Early Nvidia, Apple and Micron Warning",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT1h1cVBJbXpLNFZNaTFNLUNYQjl1N1V0c3FaT2I4RWJ6SUNGWklTZjVwVEIxSXlEVE5YTndhWVQyUzU0ZjZXOXhrVXJJU0t5aGFvMGl5S25ia3VDQjg5S3VWRnhVYTNGNklxMXkxV2kyM2FRZ1lwclZRTFBFOXNDR1dHWHljZ0diaExHYW9DeHZjMTZHbXFlTWRMME5ObnhoM0xJTDRqbXc5OWppd19EMXhQOE1fdWlYLWw3RGZTTnpLbEtUQmxwVQ?oc=5",
+          "date": "2026-12-29",
+          "source": "TipRanks"
+        }
+      ]
+    }
+  ],
+  "aiNews": [],
+  "generatedAt": "2026-12-30 06:31",
+  "date": "2026-12-30"
+}
