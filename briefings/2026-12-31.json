@@ -1,0 +1,177 @@
+{
+  "sessionDate": "2026-12-30",
+  "sessionDateLabel": "2026년 12월 30일(수) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,331.44",
+      "changePct": "-0.84%",
+      "up": false
+    },
+    {
+      "name": "나스닥종합",
+      "price": "24,729.82",
+      "changePct": "-0.83%",
+      "up": false
+    },
+    {
+      "name": "다우존스",
+      "price": "49,962.51",
+      "changePct": "-0.98%",
+      "up": false
+    }
+  ],
+  "news": [
+    {
+      "title": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQTVVod1pCWnVxekZoektQdVFwZDdKU00yWVBFRFN6YnhlN2huNy1ldUhHeXVtMGltcm9lTHBpSlJuZkRPb1RpTDgwc01oU3FZdV9JQlRkY3NYWG5hYV9oYTJSaC13SUNWSnhXUk5rdkJHbVY1aVJMdjBKSFhLWHB2Qk9pVFpmUXV5dHdNc2lTczllVjhHM1NzOFc2c2xiZU5WYzNXcjlWcFI1X2NrSzdGYWU1dTB2WTBRcTY4TkFmbWRsa0RDbFhOZlNSSV9MZTJRcXRv?oc=5",
+      "date": "2026-12-30",
+      "source": "Yahoo Finance",
+      "ko": "2027년 시장이 약세장 위험에 직면할 가능성. 거시경제 요인들이 동시 작용."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$136.67",
+      "change": "-3.44",
+      "changePct": "-2.46%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$56.57",
+      "change": "-0.93",
+      "changePct": "-1.62%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$341.38",
+      "change": "-1.21",
+      "changePct": "-0.35%",
+      "up": false,
+      "news": [
+        {
+          "title": "'Almost All Chips Are Made in China (Taiwan!),' Says Donald Trump. TSMC Is Up 14% This Year as He Lets a China Chip Bill Move Forward",
+          "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdmRrZ0lDRkNST3hzOVhja0tDV0U2TlYyc0tERXowd0UwclV4RGV6aWh1N0FEVDI5cW1qT3Q4VzJ2Q29wQnJBdjQzS0htOXdWUngybFp2cnNUU0pFOUJqRjQweGlXOE5fQUloTm9VTGQwNlpZalBtd0xCVXRYOVNLMGVrVDRJRU5JaFJEeDZBMkZGU0pqUmw0aHRHMjFDUjlodVBPM1c0NmluTk9GWklxS3VPV0wya3ZJUXhNblJZcGloSl81cUltcnVuYXhlYjktd0hBU2hIekJ1dG55Q1VneVhqcm55NGJ3UDRFMWJoVHpvNXVIWFVTNjc0d2xJQQ?oc=5",
+          "date": "2026-12-30",
+          "source": "24/7 Wall St.",
+          "ko": "TSMC 올해 14% 상승. 트럼프 행정부가 대만 반도체 산업 지원 움직임."
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$698.22",
+      "change": "-14.13",
+      "changePct": "-1.98%",
+      "up": false,
+      "news": [
+        {
+          "title": "Micron Stock Slips for 8th Straight Day: What's Going On?",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa0lLRFF6V2s4cU1sdkd0VHBkcEN4TFV1YU1jUDVBcXdqZGYtZDVoWTJwZUdKRGp0aDdsOXoyQWtXMWJOYXdnNHlsbXBMcEpCMnJqSm15QTg3akh1WXZYNmNjYmpHeFpVSDFIQk16N2c3T19nZFU0Yjdwb1RpT1FBbGh6Yk9MUHhFdTVNMTJGNHVZeXFPRzhCWFFJcjdDN0V3ODJzd3Vncnc2RzNseFJWc3RncE94dw?oc=5",
+          "date": "2026-12-30",
+          "source": "Benzinga",
+          "ko": "마이크론 8거래일 연속 하락. AI 수요 불확실성과 마진율 악화 우려."
+        }
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$116.08",
+      "change": "-1.24",
+      "changePct": "-1.06%",
+      "up": false,
+      "news": [
+        {
+          "title": "SK Hynix To Spend $6.9 Billion on ASML Equipment as AI Chip Demand Surges",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbzRSa2xhN2J3dUhmLVNCcHRYV1NkU2ZYN3RWWTB5UzgzSEpqdmhyVVBrbTBZUjFLM296VFlFMHRRR2pQLXlnZ0ZQU2pRVEsxQUFRNjQwbUxjcDRUWFVjWkNEZFp0enY0SXN3R1FMbVBkdlB1UGVIOTNkNmhDWHBVcW5FbmhGUTVMRXQtd3RycVM0R0dGUUQ1eGY2dm9TQXVPMzRQS1NDZ2hKT2NUbTdKdW1DM3pVeWZzZjRzZkpMOFdZdUQ2dWF6Z19UQ2RUdw?oc=5",
+          "date": "2026-12-30",
+          "source": "Benzinga",
+          "ko": "SK하이닉스, AI 칩 수요 증가에 ASML 장비 69억 달러 투자 계획."
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$127.83",
+      "change": "-1.64",
+      "changePct": "-1.27%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$212.92",
+      "change": "+4.39",
+      "changePct": "+2.11%",
+      "up": true,
+      "news": [
+        {
+          "title": "Palantir Touches Record High as Defense and Cybersecurity Stocks Defy Market Sell-Off",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNV3UtRnN6TlFtcUJ4Z2E1NFZkVlRRcVRxdXM4UW5yUkJYMTFWTGJtUHdRWFlEQlJJRzU3N1NsSndPSnh6OEpJUWxIbVVQS1ZBZVFFVldkb1JoM2poRlpNRDA2T0FLUUcwQS0wREQ3cjEwbzhBRjJlWHR5R0ZJSldiNnpjamZJS3BMQ2U3NS1KYmVBZ0N2UVV0cWdpei10MG5OM2YzTTdMQUtPbFZWZlB5cDloQ1pGRW82Q2VtT19DeENjNVBoN1B4dkxVUGZNbUtxWENUN3FyQXRIdw?oc=5",
+          "date": "2026-12-30",
+          "source": "Benzinga",
+          "ko": "팔란티어 사상 최고가 경신. 국방·사이버보안 수요가 시장 약세를 견디어냈다."
+        }
+      ]
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$153.37",
+      "change": "+3.03",
+      "changePct": "+2.02%",
+      "up": true,
+      "news": [
+        {
+          "title": "Anthropic Just Joined Nasdaq-100: Implications For 2027",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQkMzRndSU09UbnZtdWdxZHlaaVRlNUxLOVhOdVd2Y3ZPWHhDMVA2R2MwekNOMXdJM1V3a3hqSHpRT0lucVFUeGdNMEUzbTU2blNhNWg0Y2N2a0FkaHRKcm1sXzNOdF95M0xrWUVKS3Vkd0F6RjZaVzBQTktmTU91MDlSUGFoZ0VfN2k5RERQTkc4N0h1UDJRWXAwZw?oc=5",
+          "date": "2026-12-30",
+          "source": "Seeking Alpha",
+          "ko": "앤트로픽 나스닥-100 편입. 2027년 성장성 평가."
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$210.36",
+      "change": "+1.85",
+      "changePct": "+0.89%",
+      "up": true,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "date": "2026-12-30",
+      "source": "Reuters",
+      "ko": "앤트로픽 구글 AI 유출사건과 같은 시기에 해킹 시도 받았다. 보안 위협 노출."
+    },
+    {
+      "company": "Anthropic",
+      "title": "Claude users are canceling in fury over Anthropic's hidden tracking tool",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTWh6MERXandLRWtJY0JUOC04X2hYS0lZT2xZbkE2NzFQeHVleHdSc0Q5R1lWd2dyQXhSTTBxLXphbFZsSXdsbW5NRnBDcTg0R0k2WWwwV1JzaGZyTVZmZklqaVcwblJJVnNHNXNueWRpVUE4b2NZXzBSUGRMTE5nelRqQndfUQ?oc=5",
+      "date": "2026-12-30",
+      "source": "Axios",
+      "ko": "Claude 사용자들 앤트로픽의 숨겨진 추적 도구 발견 후 대거 탈퇴 중."
+    }
+  ],
+  "summary": "반도체주 약세로 전 지수 하락. 중국 수출 규제 우려와 마이크론 약세가 압박.",
+  "generatedAt": "2026-12-31 06:31",
+  "date": "2026-12-31"
+}
