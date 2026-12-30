@@ -1,0 +1,35 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31 06:01",
+  "events": [
+    {
+      "title": "상섭",
+      "start": "2026-12-31T17:00:00+09:00",
+      "allDay": false,
+      "location": ""
+    }
+  ],
+  "unreadCount": 1251,
+  "importantMails": [
+    {
+      "from": "Google Calendar <calendar-notification@google.com>",
+      "subject": "알림: 상섭, 길호 - 2026. 12. 26. (토) 오후 5시 - 오후 6시 (GMT+9) (ssangku2@gmail.com)",
+      "summary": "2026년 12월 26일 오후 5시에 상섭, 길호와의 일정이 예정되어 있습니다."
+    },
+    {
+      "from": "Google Play <googleplay-noreply@google.com>",
+      "subject": "Google One 정기 결제가 취소됩니다",
+      "summary": "Google One 정기 결제가 곧 취소될 예정입니다."
+    },
+    {
+      "from": "Zoom <billing@zoom.us>",
+      "subject": "월간 AI 사용 한도가 재설정되었습니다",
+      "summary": "Zoom 월간 AI 사용 한도가 재설정되었습니다."
+    },
+    {
+      "from": "서울시청 <inews11@seoul.go.kr>",
+      "subject": "경험 쌓아 취업까지! '매력일자리' 참여 신청하세요",
+      "summary": "서울시의 매력일자리 프로그램 참여 신청을 안내합니다."
+    }
+  ]
+}
