@@ -1,0 +1,28 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2027-01-01 06:01",
+  "events": [],
+  "unreadCount": 1252,
+  "importantMails": [
+    {
+      "from": "Google Calendar <calendar-notification@google.com>",
+      "subject": "알림: 상섭, 길호 - 2026. 12. 26. (토) 오후 5시 - 오후 6시 (GMT+9)",
+      "summary": "예정된 일정 알림"
+    },
+    {
+      "from": "Zoom <billing@zoom.us>",
+      "subject": "월간 AI 사용 한도가 재설정되었습니다",
+      "summary": "Zoom AI 사용 한도 변경 안내"
+    },
+    {
+      "from": "Google Play <googleplay-noreply@google.com>",
+      "subject": "Google One 정기 결제가 취소됩니다",
+      "summary": "Google One 구독 취소 예정 안내"
+    },
+    {
+      "from": "서울시청 <inews11@seoul.go.kr>",
+      "subject": "경험 쌓아 취업까지! '매력일자리' 참여 신청하세요",
+      "summary": "서울시 매력일자리 프로그램 참여 신청 안내"
+    }
+  ]
+}
