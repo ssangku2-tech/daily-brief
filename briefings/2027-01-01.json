@@ -1,0 +1,184 @@
+{
+  "sessionDate": "2026-12-31",
+  "sessionDateLabel": "2026년 12월 31일(목) 미국 동부시간 정규장 마감",
+  "indices": [
+    {
+      "name": "S&P 500",
+      "price": "7,265.61",
+      "changePct": "-0.90%",
+      "up": false
+    },
+    {
+      "name": "나스닥종합",
+      "price": "24,493.17",
+      "changePct": "-0.96%",
+      "up": false
+    },
+    {
+      "name": "다우존스",
+      "price": "49,520.78",
+      "changePct": "-0.88%",
+      "up": false
+    }
+  ],
+  "news": [
+    {
+      "title": "Is a Stock Market Crash Coming After the Nasdaq's 16% Slide?",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOOGU0THZiVlZjRFlHdU91R19ncnRUcnRobWY1ZVJwRFIzanVvU0taa0hhTUJjemxCcEg0VW9mMzlnWFh0eXk5cU41eS1MeVpMeDFvbnRBNVhfclRTcWlkN3pGd2dULVdoV1pIbHpRYjdQQklZWm9vLXRmdVZPU0JrSF9aRmYxcHhjQjkwalNLdXBzZmM2X3VWTkcwTmRjQUkzTmdj?oc=5",
+      "date": "2026-12-31",
+      "source": "The Motley Fool",
+      "ko": "나스닥 16% 낙폭 후 추가 하락 우려. 과거 사례 분석으로 시장 조정 가능성 검토."
+    }
+  ],
+  "stocks": [
+    {
+      "name": "엔비디아",
+      "ticker": "NVDA",
+      "price": "$134.85",
+      "change": "-1.82",
+      "changePct": "-1.33%",
+      "up": false,
+      "news": [
+        {
+          "title": "NVIDIA Is Down 27% in 2026 as the Megaspeed Chip Probe Hangs Over the Stock. What Will It Take to Get NVDA Stock Back to $175?",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPaUJpVVl6Z3RWbVpvajhhdG1oUlRsdTJIRVl5djVia2V0WnZ6RDdyTlZ4MGlNd2ZHa0ZaX0RybmhFN1l6dXA2dU5YMHNQX2JSdDBUWi1vUUgxS1B5aWl4aUxWMTM5WTNjUzJiTGljZWdNeGdqaElPOHc3YkRHOG5sOXJ6aGhrazl2TGZoVTJYZmxJZ2JCazZpMTRtMlVmN0RkLUdkelVuZ3pHRmk4Q1pXanBudG0wSE1QclZTN29MMm1oazN5X3hBUDE1eVlUWk9pdlZPelFkTEZtd2VUUDhBWlBvdzFaS25PX2ZWN2N2VGxoU3JZWmFwcnFn?oc=5",
+          "date": "2026-12-31",
+          "source": "24/7 Wall St.",
+          "ko": "엔비디아 2026년 27% 하락. 칩 성능 조사가 주가 회복의 걸림돌."
+        },
+        {
+          "title": "Nvidia: The Center Of The AI Trade Going Into 2027 (NASDAQ:NVDA)",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdFNkTnJydE1yNUR1ZEt6XzJRNm1mYUhhWGE2RUJBc1J1QlRhc3F3NXFTX1hnOVotS000Rk5QYmEzOVBUdW10RDVfVlUwRTQ4ajFCNDBPNHVVdWc2Qlk1Tl9wSDVJTUZuQ2hrWHRvcjEtSm1YQkdRMU5mMzYxSnpWQ1p1TkhuUHZucERMOS1RN1F3MDRY?oc=5",
+          "date": "2026-12-31",
+          "source": "Seeking Alpha",
+          "ko": "2027년 AI 트레이드의 중심은 여전히 엔비디아. GPU·소프트웨어 경호 확대 평가."
+        }
+      ]
+    },
+    {
+      "name": "인텔",
+      "ticker": "INTC",
+      "price": "$55.52",
+      "change": "-1.05",
+      "changePct": "-1.86%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "TSMC",
+      "ticker": "TSM",
+      "price": "$339.09",
+      "change": "-2.29",
+      "changePct": "-0.67%",
+      "up": false,
+      "news": [
+        {
+          "title": "TSM Stock Needs a Nearly 5% Gain on the Last Day of 2026 to Avoid Its Worst Quarter Since 2002",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lajdIeEpRSDJsdWRtOC1zUVM5RjFrUWFIZjI5eVR0VHRDMFlYOVd3RERHY1JVeTV1OVR6UVVabDZ1RGNuT3ltMG5aTXppRWFfSWpsbEJPSkN3Q1ZrZVEwXzVNRi1sSEQ1LU9GZg?oc=5",
+          "date": "2026-12-31",
+          "source": "FinanceFeeds",
+          "ko": "TSMC 2026년 최악의 분기 피하려면 연말 5% 상승 필요. 작년 2002년 이후 최악 분기 직전."
+        }
+      ]
+    },
+    {
+      "name": "마이크론",
+      "ticker": "MU",
+      "price": "$680.03",
+      "change": "-18.19",
+      "changePct": "-2.61%",
+      "up": false,
+      "news": [
+        {
+          "title": "Micron stock on track for first 9-day losing streak since 2015 (MU)",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdHFpS25UeGhJblNHeEZKcTU5ajdHTi1lTGNCZjlzaTlhR1oxcklDX2pHLThYZVNtekNHZGJ2N0pXVmlvTEd5U00tQWhGM0puQ3dfSGFyV0F6ZENtWE1zd2ZOVU9vRXU0cHlMR3VEcVRSOFFnM19NS1FWdHcwa0g1TGtvM3FCUzdyUGt5dU04RGxVV3pqN3pVbE5COWswaTUyRUE?oc=5",
+          "date": "2026-12-31",
+          "source": "Seeking Alpha",
+          "ko": "마이크론 2015년 이후 처음 9거래일 연속 하락 기록. 메모리 수급 약세 반영."
+        }
+      ]
+    },
+    {
+      "name": "SK하이닉스",
+      "ticker": "SKHY",
+      "price": "$115.24",
+      "change": "-0.84",
+      "changePct": "-0.72%",
+      "up": false,
+      "news": [
+        {
+          "title": "SK hynix to Buy ASML Chipmaking Tools in $6.9 Billion Deal",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZVBQTzFZUUItM1lTS1I3VXVfVkFuZkRjeHRiWW5IYUNFREtEMWxKZWQ0dFBEXzZ2dWdQSEVyMHdxZ3Vtdmh3UF81ODJNYVpQZGVJTEhYZVVwMUVVbVhxOTRtNlFaLXp0eWphdzhMaVhISl95WmRlang1TEZObk1hSk5jUUlGTld3eVk0YldrejUxZVZSalNKd0l4WUNpUk1r?oc=5",
+          "date": "2026-12-31",
+          "source": "The Defiant",
+          "ko": "SK하이닉스, ASML에 69억 달러 규모 반도체 장비 발주. 3D DRAM 경쟁력 강화 움직임."
+        }
+      ]
+    },
+    {
+      "name": "타워세미",
+      "ticker": "TSEM",
+      "price": "$125.28",
+      "change": "-2.55",
+      "changePct": "-1.99%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "팔란티어",
+      "ticker": "PLTR",
+      "price": "$210.54",
+      "change": "-2.38",
+      "changePct": "-1.12%",
+      "up": false,
+      "news": []
+    },
+    {
+      "name": "앤트로픽",
+      "ticker": "ANT",
+      "price": "$144.70",
+      "change": "-8.67",
+      "changePct": "-5.65%",
+      "up": false,
+      "news": [
+        {
+          "title": "ANT Stock Alert: What to Know as Dario Amodei Says Anthropic Just Defeated Hacking Attempts",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQN3ZhcXBFX083S2lQQmg2YnVZRXJ0NVZ0VmdOZWdqZEpSMktpbmhPenQ4aWNrM3JNT0pzaTlHTnJrU1dwQUxHMXZRM1ZEYUhkV1IyRkZJU3Z4T1RoekRrX18wOVY5UHg2aEFONFdSelMzU0xJaW9jUFVVZ1NYOWlweXV0czBiM1ItZFhVS0xlYmtYS1dubE13OW5XejRFaEY4OVN4cHhfNmt6X043Q3A5bjI1RWJ3R3dvMU5rLTdiSmFoVUlWTEJUWm1yUkc3Vzg?oc=5",
+          "date": "2026-12-31",
+          "source": "Barchart.com",
+          "ko": "앤트로픽, 해킹 시도 격퇴 발표. 보안 강화 메시지로 신뢰도 제고 시도."
+        }
+      ]
+    },
+    {
+      "name": "블룸에너지",
+      "ticker": "BE",
+      "price": "$205.54",
+      "change": "-4.82",
+      "changePct": "-2.29%",
+      "up": false,
+      "news": []
+    }
+  ],
+  "aiNews": [
+    {
+      "company": "Anthropic",
+      "title": "Anthropic Stock Loses $144 Billion Amid Claude Privacy Scandal",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSlE4SXdrUWpZSkJtcWNRY25MbFhTdFlySGx3WWwyR0JRMHYtajZVa2FLUERsZFdJdVByMWxmOUQtNVN6aUYyNTR0NmRjZ05QRFpXUF9ocGFJRFlqSHVpX2F0YVA4UGxNQ3kwejJSNm9UTGtOVENzdUg3OFEwSU41TVdXa3VaZlkwT2VEWlVldE1KYXNKcWRRd05vbGlDREU?oc=5",
+      "date": "2026-12-31",
+      "source": "Yahoo Finance",
+      "ko": "앤트로픽 개인정보 유출 스캔들로 1,440억 달러 시가총액 감소. 보안 위기 심화."
+    },
+    {
+      "company": "Anthropic",
+      "title": "Anthropic gives Microsoft a new kind of rival",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzhxeTdXeGxQRXptb3pWNW0yYk1xZFNncUZrSlg2eVgxNFdydzBwNTdLeEtFM0ZyQTdmNWlscFJGamd6Q2hybkxTaVJSYWRtdExFQ25hcGI0MU91WVY4V0paQ3ZCLURNOC1RVGxwbTVlX0NRVUhqMHNkY3F3NE1IeDh1TlluUGZmM3ZHeXpmOGdoay1ZckdIcG1jbnJldw?oc=5",
+      "date": "2026-12-31",
+      "source": "Business Insider",
+      "ko": "앤트로픽, 마이크로소프트에 새로운 경쟁자로 부상. AI 시장 판도 변화."
+    }
+  ],
+  "summary": "반도체주 약세를 중심으로 전 지수 하락. 연말 시장 변동성과 2027년 전망 불확실성이 영향.",
+  "generatedAt": "2027-01-01 06:30",
+  "date": "2027-01-01"
+}
