@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02 06:01",
+  "events": [],
+  "unreadCount": 1260,
+  "importantMails": [
+    {
+      "from": "Google <noreply-accounts@google.com>",
+      "subject": "Google 계정 데이터 일부를 Desktop Commander에 공유하셨습니다",
+      "summary": "Google 계정 데이터가 Desktop Commander 앱과 공유됨"
+    },
+    {
+      "from": "Microsoft 계정 팀 <account-security-noreply@accountprotection.microsoft.com>",
+      "subject": "새 앱이 Microsoft 계정에 연결되었습니다.",
+      "summary": "Microsoft 계정에 새로운 앱이 연결됨"
+    },
+    {
+      "from": "Google <no-reply@accounts.google.com>",
+      "subject": "보안 알림",
+      "summary": "Google 계정 보안 관련 알림"
+    },
+    {
+      "from": "Google Play <googleplay-noreply@google.com>",
+      "subject": "Google One 정기 결제가 취소됩니다",
+      "summary": "Google One 구독 정기 결제 취소 예정"
+    },
+    {
+      "from": "Zoom <billing@zoom.us>",
+      "subject": "월간 AI 사용 한도가 재설정되었습니다",
+      "summary": "Zoom AI 사용 한도가 재설정됨"
+    }
+  ]
+}
